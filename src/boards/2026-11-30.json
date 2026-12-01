@@ -1,0 +1,667 @@
+{
+  "date": "2026-11-30",
+  "label": "Mon, Nov 30",
+  "minutes": 10,
+  "poolSize": 175,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-01T03:54:32.464Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2611.35081",
+      "arxivId": "2611.35081",
+      "url": "https://arxiv.org/abs/2611.35081",
+      "topic": "AI",
+      "reported": "The authors report that EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO.",
+      "metrics": [
+        "91.9 PDMS on NAVSIM v1",
+        "92.5 PDMS after GRPO",
+        "91.8 EPDMS on navtest"
+      ],
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "authors": "Mingxiao Li, Zhijian Shu, Wei Yin, Jiawei Xu, Mingkai Jia, Alan Liang, Zhizhou Zhong, Shiyao Li, Dongyue Lu, Liang Yue, Zeyuan Xu, Kaicheng Zhang, Xiao-Xiao Long, Lingdong Kong, Qian Zhang",
+      "takeaway": "EponaX scales world-action modeling by rethinking how driving evidence is represented and converted into action for real-world deployment.",
+      "brief": "The authors propose EponaX, a system that compresses multi-camera driving observations and jointly models visual features with structured navigation to generate driving trajectories. They report high scores on NAVSIM benchmarks and sustained onboard planning at 10 Hz over urban routes. The listing does not establish specific failure modes or unresolved limits beyond the reported intervention rates.\n\nThe strongest reported evidence is 92.5 PDMS on NAVSIM v1 after GRPO and 91.8 EPDMS on NAVSIM v2 navtest. The authors also report averaging 3-5 safety-related driver interventions per 100 km across four urban routes. The listing does not specify the exact composition of the 35K hours of training data or the specific hardware constraints of the onboard computation budget.\n\nResearchers working on autonomous driving perception, trajectory planning, or onboard model deployment may find the architectural details relevant. Those focused solely on simulation-only benchmarks without real-world deployment constraints may find the specific hardware and intervention metrics less applicable.",
+      "abstract": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view representation, and jointly models these visual features with semantically aligned structured navigation. Predicting future appearance, geometry, and semantics during training encourages the shared backbone to encode long-horizon scene dynamics, while deployment retains only the trajectory pathway. For action generation, EponaX couples a compact trajectory latent with the complete backbone hierarchy, while TrajLoop updates block-local conditions as the trajectory hypothesis evolves. Trained on approximately 35K hours of real-world driving data, EponaX achieves 91.9 PDMS on NAVSIM v1 before GRPO and 92.5 PDMS after GRPO. On NAVSIM v2, it achieves 91.8 EPDMS on navtest after GRPO and a combined 48.3 EPDMS on navhard. EponaX sustains onboard planning at 10 Hz over approximately 240 km across four urban routes, averaging 3-5 safety-related driver interventions per 100 km.",
+      "takeaways": [
+        "The object is a world-action model architecture designed for real-vehicle deployment with multi-camera context.",
+        "A visible limit is the reliance on a specific benchmark suite (NAVSIM) and a reported range of driver interventions rather than a zero-intervention guarantee.",
+        "The artifact status is established by the provided GitHub repository URL, though the listing does not confirm the completeness of the code release."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, EponaX, scores 91.9 on the NAVSIM v1 benchmark before a specific training step and 92.5 after that step.",
+        "brief": "The authors created a computer system called EponaX that helps self-driving cars make decisions by looking at video from multiple cameras and map data. They say the system works well in tests and can run on the car's computer fast enough for real driving. The text does not say what happens when the system fails or what specific problems remain unsolved.\n\nThe best test score they show is 92.5 on a standard driving test called NAVSIM v1. They also say the car needed a human driver to take over 3 to 5 times for every 100 kilometers driven in real city streets. The text does not explain exactly what kind of driving data was used to train the system or what specific computer parts were used in the car.\n\nPeople who build self-driving cars or study how computers process video for driving might find this useful. People who only care about computer simulations and not real cars might not find the details about real driving helpful.",
+        "takeaways": [
+          "The thing being described is a computer program that helps cars drive by watching the road and using maps.",
+          "One clear limitation is that the system still needed a human to help 3 to 5 times every 100 kilometers in real tests.",
+          "The authors say the code is available online, but the text does not say if all the necessary files are included."
+        ]
+      },
+      "actions": [
+        "Verify the specific hardware specifications and latency breakdowns in the full PDF to confirm the 10 Hz planning claim.",
+        "Check the GitHub repository to confirm whether the trained weights and data processing scripts are included in the release."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/GarlicBa/EponaX",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-25",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2611.35081",
+            "upvotes": 108
+          }
+        ]
+      },
+      "trend": {
+        "votes": 108,
+        "rank": 1,
+        "of": 50,
+        "perDay": 22
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 108,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.24578",
+      "arxivId": "2611.24578",
+      "url": "https://arxiv.org/abs/2611.24578",
+      "topic": "AI",
+      "reported": "The authors report that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks, measured across ten visual reasoning benchmarks.",
+      "metrics": [],
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "authors": "Mingda Zhang, Yuanhao Dong, Qiang Huang, Rui Qian, Yanjin Li, Zhenyu Liu, Xiao Huang, Zihao Yang, Jian Wang, Pinjia He, Xiaoying Tang",
+      "takeaway": "The paper claims to introduce BaseRSI, a training-free paradigm where a base vision-language model internalizes its own recursive self-improvement harness into its weights via block-level edits.",
+      "brief": "The authors propose BaseRSI, a method for recursive harness internalization where a base vision-language model writes improvements from its external prompt and tool harness into its own weights without additional training. They introduce ReGap to supervise transformer blocks using high-dimensional activation differences and ReKey to apply these edits to key-value neurons, measuring edit site and strength on the model's own responses.\n\nThe authors state that experimental results on ten visual reasoning benchmarks show consistent improvements both in distribution and on held-out benchmarks. The listing does not specify the magnitude of these improvements, the specific base model used, or the computational cost of the training-free edits, leaving the practical efficiency and generalization limits unresolved.\n\nResearchers working on model editing, vision-language alignment, or training-free adaptation may find the mechanism relevant. Those requiring specific performance deltas or code verification should note that the listing provides a repository link but no quantitative performance figures.",
+      "abstract": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-box supervision that reads only the model's outputs, and imprecise edits whose site and strength are fixed in advance. To address these challenges, we propose BaseRSI, a new paradigm of Recursive Harness Internalization: the base model improves its harness, then writes what the harness adds into its own weights through training-free edits, round after round on its own responses. To support this paradigm, we introduce ReGap, a mechanism that supervises every transformer block with the high-dimensional activation difference that the harness makes at that block alone, and updates the block's weights along this signal in a low-dimensional subspace. Building on this mechanism, we further propose ReKey, an algorithm that writes this signal by regression into a few key-value neurons of every block, and measures the site and strength of each edit on the model's own responses. Moreover, the base model fills every role of this recursion with forward passes alone, and its edits, written at different sites, compose in one checkpoint without refitting. Experimental results on ten visual reasoning benchmarks show that BaseRSI consistently improves a base vision-language model both in distribution and on held-out benchmarks. Our code is available at https://github.com/beita6969/BaseRSI.",
+      "takeaways": [
+        "The object is a training-free weight-editing method for vision-language models that internalizes external harness logic.",
+        "A visible limit is the absence of reported performance magnitudes or specific base model details in the listing, making the scale of improvement unclear.",
+        "The artifact status is declared as available code at a specific GitHub URL, though the listing does not confirm the repository's current accessibility or completeness."
+      ],
+      "plain": {
+        "reported": "The authors report that their method, BaseRSI, consistently makes a basic image-and-text AI model perform better on tasks it was trained for and on new tasks it had not seen, measured across ten different visual reasoning tests.",
+        "brief": "The authors propose a method called BaseRSI. It allows a basic AI model that understands images and text to improve itself without needing new training data. It does this by taking the helpful instructions and tools it uses externally and writing those improvements directly into its internal settings, or weights, using a process that does not require standard training.\n\nThey say their tests on ten different visual reasoning tasks show the model gets better at both familiar and new tasks. However, the summary does not say how much better it gets, which specific base model was used, or how much computer power the process takes, so the practical benefits and limits are not fully clear from this text.\n\nPeople who study how to tweak AI models without retraining them, or how to connect image and text understanding, might find this useful. People who need to know exactly how much performance improves or want to check the code should look further, as the summary gives a link but no specific numbers.",
+        "takeaways": [
+          "The thing being described is a way to update an AI model's internal settings without retraining it, specifically for models that handle both images and text.",
+          "A clear limitation is that the summary does not say how much the model actually improves or which specific starting model was used, so the size of the benefit is unknown.",
+          "The authors say the code is available at a specific website address, but the summary does not confirm if that link currently works or if the code is complete."
+        ]
+      },
+      "actions": [
+        "Verify the existence and functionality of the code repository at https://github.com/beita6969/BaseRSI to confirm the implementation matches the described ReGap and ReKey mechanisms.",
+        "Consult the full PDF to identify the specific base vision-language model used and the exact performance deltas on the ten visual reasoning benchmarks."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/beita6969/BaseRSI",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-18",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2611.24578",
+            "upvotes": 89
+          }
+        ]
+      },
+      "trend": {
+        "votes": 89,
+        "rank": 2,
+        "of": 50,
+        "perDay": 7
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 89,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.36088",
+      "arxivId": "2611.36088",
+      "url": "https://arxiv.org/abs/2611.36088",
+      "topic": "AI",
+      "reported": "The authors report that evaluating 12 interactive world models reveals distinct capability profiles.",
+      "metrics": [
+        "300 tasks",
+        "60-180 seconds",
+        "12 interactive world models"
+      ],
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "authors": "Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai, Ziming Pan, Yanghai Wang, Fangqi Zhu, Chengting Yu, Liangyu Yuan, Qinghe Wang, Jiaxin Xie, Wenbo Su, Zhaoxiang Zhang, Jiaheng Liu",
+      "takeaway": "The paper introduces LongWM-Bench, a benchmark of 300 tasks designed to evaluate persistent and navigable worlds over long-horizon interaction.",
+      "brief": "The authors propose LongWM-Bench to test interactive world models beyond short-term visual quality, focusing on sustained control and revisit memory over extended durations.\n\nThey report that 12 evaluated models show distinct capability profiles, where similar appearance consistency does not guarantee strong revisit retention or physical validity. Coherent scene evolution remains a common weakness across the evaluated systems.\n\nResearchers working on interactive world models or long-horizon video generation should examine this benchmark. Those focused solely on short-term visual fidelity may find the specific long-horizon metrics less relevant to their immediate goals.",
+      "abstract": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.",
+      "takeaways": [
+        "The object is a benchmark of 300 tasks with target rollout durations of 60-180 seconds.",
+        "A visible limit is that coherent scene evolution remains a common weakness in the authors' evaluation.",
+        "The artifact status is established by the declared code repository URL provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors state that they tested 12 different computer programs that create interactive virtual worlds and found that these programs have different strengths and weaknesses.",
+        "brief": "The creators of this new test suite want to check if computer programs that create interactive virtual worlds stay accurate and consistent when used for a long time, not just for a few seconds.\n\nThey found that programs that look good visually might still forget things they showed earlier or break the rules of physics. Keeping the world consistent over time is a hard problem for all the programs they tested.\n\nPeople who build these interactive world programs should look at this test. People who only care about making short videos look pretty might not need this specific test right now.",
+        "takeaways": [
+          "The main thing here is a set of 300 tests that run for 60 to 180 seconds each.",
+          "One clear problem is that the programs often fail to keep the world consistent over time.",
+          "The authors say the code for this test is available at a specific website link."
+        ]
+      },
+      "actions": [
+        "Verify the specific task suite definitions and checklist criteria by reviewing the full PDF.",
+        "Check the declared GitHub repository to confirm the availability of the benchmark code and data."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/NJU-LINK/LongWM-Bench",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-26",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2611.36088",
+            "upvotes": 59
+          }
+        ]
+      },
+      "trend": {
+        "votes": 59,
+        "rank": 3,
+        "of": 50,
+        "perDay": 15
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 59,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-26"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.32172",
+      "arxivId": "2611.32172",
+      "url": "https://arxiv.org/abs/2611.32172",
+      "topic": "AI",
+      "reported": "The authors report that across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve.",
+      "metrics": [
+        "Across 11 models"
+      ],
+      "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "authors": "Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao, Qiyi Wang, Fangrui Zhang, Zhiqian Lai, Shanxin Guan, Haoyi Pei, Hongan Chen, Rui Gong",
+      "takeaway": "The paper introduces MediaStormBench-CameraLog, a benchmark testing whether multimodal models can identify a camera's Log curve from footage without metadata.",
+      "brief": "The authors propose a benchmark for identifying camera Log curves in film and television footage, addressing a task where metadata is often lost during production hand-offs.\n\nThey report that models rely heavily on scene and brand priors rather than photometric measurement, as accuracy barely exceeds guessing the most frequent curve and models rarely abstain when the correct option is removed. The listing does not establish specific performance thresholds or generalization limits beyond the tested models and footage types.\n\nResearchers working on multimodal video understanding, color science, or benchmark design may find the controls and probe methodology relevant, while those seeking general-purpose image recognition tools may find the narrow domain focus limiting.",
+      "abstract": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, easily lost in transcoding and team hand-offs. A colorist then has to try candidate curves one by one against a waveform scope, and a wrong choice shifts the tones and colors of the whole clip. Recovering the curve from the image alone is challenging, because vendor curves cluster tightly in code value and are coupled with unknown exposure. CameraLogBench is built on professionally shot footage and tests whether multimodal models can identify the curve, with a probe that removes the correct option to expose guessing from priors. Because every candidate curve is strictly defined by a published vendor formula, we derive four controls from one implementation of these formulas: graded negatives, synthetic frames of identical scenes, in-context specification digests, and a training-free formula baseline, which together decouple semantic priors from photometric measurement. Across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve; when the correct option is removed, models almost never abstain, revealing heavy reliance on scene and brand priors. Supplying the vendor specification sharply improves recognition on calibrated charts but hardly helps on natural images without a photometric reference, exposing a gap between reading a specification and measuring pixels.",
+      "takeaways": [
+        "The object is a specialized benchmark for identifying vendor-defined logarithmic curves in professional video footage.",
+        "A visible limit is the heavy reliance on semantic priors, as models fail to measure pixels accurately without photometric references.",
+        "The artifact status is established as a released benchmark subset with a public code repository provided by the authors."
+      ],
+      "plain": {
+        "reported": "The authors report that across 11 models, real-footage accuracy barely exceeds always guessing the most frequent curve.",
+        "brief": "The authors propose a test set for identifying specific mathematical curves used in professional video cameras, a problem that arises when technical data files are lost during editing.\n\nThey report that artificial intelligence models guess based on the type of scene or camera brand rather than analyzing the actual pixel data, as their success rate is only slightly better than random guessing. The provided text does not specify exact numerical performance scores or how well the models would perform on different types of video content.\n\nPeople studying how AI understands video, color processing, or creating new tests for AI might find the specific testing methods useful, while those looking for general image recognition tools might find the specific focus on video production too narrow.",
+        "takeaways": [
+          "The subject is a specific test set for identifying mathematical curves in professional video files.",
+          "A clear limitation is that the AI models guess based on context clues rather than measuring the actual image data.",
+          "The status of the tool is confirmed as a released test set with a public code link provided by the creators."
+        ]
+      },
+      "actions": [
+        "Verify the specific accuracy figures and model list by reading the full PDF, as the abstract only provides qualitative comparisons.",
+        "Inspect the provided GitHub repository to confirm the availability of the benchmark data and the implementation of the four controls."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/MediaStorm-Tech/MediaStormBench",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-24",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2611.32172",
+            "upvotes": 51
+          }
+        ]
+      },
+      "trend": {
+        "votes": 51,
+        "rank": 4,
+        "of": 50,
+        "perDay": 9
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 51,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.34959",
+      "arxivId": "2611.34959",
+      "url": "https://arxiv.org/abs/2611.34959",
+      "topic": "Health",
+      "reported": "The authors report that a compressed delayed covariance using twelve fixed modes ranked first on every dataset, achieving 0.912, 0.847, and 0.735 ROC-AUC on the three public datasets.",
+      "metrics": [
+        "0.912, 0.847, 0.735 ROC-AUC",
+        "169 participants",
+        "73,920 coordinates"
+      ],
+      "title": "Fixed modal compression makes delay-augmented covariance estimable for motor-imagery EEG decoding: a cross-disciplinary benchmark",
+      "authors": "Paul Barbaste, Xavier Vasques, Olivier Oullier",
+      "takeaway": "Projecting a delay-augmented covariance matrix onto a small fixed set of scalp-mesh modes makes the estimator usable for motor-imagery EEG decoding when training trials are scarce.",
+      "brief": "The authors claim that fixed modal compression enables estimation of delay-augmented covariance matrices in low-trial EEG settings. They report that this approach outperformed raw and broadband covariance baselines across three public datasets, with the strongest result being 0.912 ROC-AUC on the first dataset. The listing does not establish whether the performance gains hold in unseen clinical populations or with different hardware configurations.\n\nThe evidence comes from within-session cross-validation on 169 participants across three datasets. The authors attribute the performance gain to the delay embedding and modal compression rather than trace normalization. The listing does not specify the exact computational cost or latency of the proposed method compared to standard baselines.\n\nResearchers working on EEG signal processing or motor-imagery decoding may find the benchmark results relevant. Those focused on real-time clinical deployment should verify the computational requirements and generalizability beyond the specific datasets used in the study.",
+      "abstract": "Motor-imagery EEG decoders usually rely on spatial filters, band powers or covariance matrices. A delay-augmented covariance matrix (ACM) adds short-lag dynamics to that object but grows quadratically with channel count and becomes hard to estimate from few trials. We show that projecting the delayed state onto a small fixed set of scalp-mesh modes makes the augmented covariance usable in that regime. Ten closed-form representations adapted from meteorology, quantum information, seismology, cosmology and related fields were benchmarked against four controls on three public datasets (BNCI2014-001, Lee2019-MI, PhysionetMI; 169 participants; 22, 62 and 64 channels) under leakage-safe within-session cross-validation. A raw six-delay ACM reached 0.910, 0.827 and 0.657 ROC-AUC, falling below broadband covariance (0.678) on the 64-channel Physionet cohort, where it carries 73,920 coordinates for 36 training trials per fold. The same delayed covariance compressed to twelve fixed modes ranked first on every dataset (0.912, 0.847, 0.735 versus 0.868, 0.834, 0.678 for broadband covariance) and beat raw ACM by 0.020 on Lee and 0.077 on Physionet. A fixed geometric basis also outperformed a learned one: twelve mesh modes (0.911, 0.849, 0.739) exceeded sixteen data-adaptive EOFs (0.895, 0.805, 0.711), with the gap widening as trials per session fell. On Physionet the compressed delayed covariance and two other delay-embedded features cleared Holm correction over all thirty candidate-dataset tests. A per-step ablation attributes the gain to the delay embedding and its modal compression, not to trace normalization: the trace-normalized density tangent and its trace-free variant perform equally. The transferable ingredient is therefore a fixed modal compression that renders a delay-augmented covariance estimable when trials are scarce, rather than any disciplinary analogy.",
+      "takeaways": [
+        "The object is a fixed modal compression method for delay-augmented covariance matrices in EEG decoding.",
+        "A visible limit is that the evaluation relies on within-session cross-validation, which may not reflect cross-session or cross-subject generalization.",
+        "The artifact status is unclear as no code repository is declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their method using twelve fixed patterns achieved the highest accuracy scores (0.912, 0.847, and 0.735) on three different brainwave datasets.",
+        "brief": "The authors claim that using a fixed set of patterns helps estimate a complex brainwave measure when there is little data. They report that this method worked better than standard methods on three public datasets, with the best score being 0.912. The listing does not say if this works for new patients or different equipment.\n\nThe evidence comes from testing on 169 people across three datasets. The authors say the improvement comes from the specific way they handle the data, not from other adjustments. The listing does not say how much computer power or time the method needs compared to standard methods.\n\nPeople studying brainwaves or brain-computer interfaces might find these results useful. Those interested in using this in hospitals should check how much computing power it needs and if it works on different types of data.",
+        "takeaways": [
+          "The object is a method for simplifying a complex brainwave measure using fixed patterns.",
+          "A visible limit is that the testing was done within the same session, which might not show how well it works across different days or people.",
+          "The artifact status is unknown because no code link is provided in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the computational complexity and real-time feasibility of the proposed method by reviewing the full PDF.",
+        "Check the supplementary materials for details on the specific scalp-mesh modes used and their derivation."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG",
+        "eess.SP"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2611.34959"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.34963",
+      "arxivId": "2611.34963",
+      "url": "https://arxiv.org/abs/2611.34963",
+      "topic": "Econ",
+      "reported": "The authors report that they coupled emIAM with the reduced-complexity climate model ACC2 to generate a suite of internally consistent scenarios extending to 2300.",
+      "metrics": [],
+      "title": "Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300",
+      "authors": "Katsumasa Tanaka, Weiwei Xiong, Leon Merfort, Nico Bauer",
+      "takeaway": "The paper presents emIAM, an emulator of the REMIND-MAgPIE integrated assessment model, to generate long-term emissions and carbon dioxide removal scenarios extending to 2300.",
+      "brief": "The authors developed emIAM, an emulator of the REMIND-MAgPIE integrated assessment model, to generate long-term emissions and carbon dioxide removal scenarios extending to 2300. This emulator uses marginal abatement cost curves for three major greenhouse gases, two sectors, and five carbon dioxide removal techniques.\n\nThe authors state that they coupled emIAM with the reduced-complexity climate model ACC2 to generate a suite of internally consistent scenarios extending to 2300. These scenarios target a range of temperature stabilization levels with varying overshoot profiles. The listing does not specify quantitative validation metrics or error bounds for the emulator’s accuracy against the full model.\n\nResearchers needing long-term climate-economic scenarios beyond 2100 for Earth System Model inputs may find this relevant. Those requiring high-fidelity economic modeling without emulation approximations may look elsewhere.",
+      "abstract": "Integrated Assessment Models (IAMs) are essential tools for exploring climate change mitigation pathways, but they typically generate emission scenarios only until 2100. To address the growing need for longer-term scenarios beyond 2100, we developed an emulator of the IAM REMIND-MAgPIE. This emulator, emIAM, captures the behavior of the IAM by using marginal abatement cost (MAC) curves for three major greenhouse gases (GHGs), two sectors, and five carbon dioxide removal (CDR) techniques. We coupled emIAM with the reduced-complexity climate model ACC2 to generate a suite of internally consistent scenarios extending to 2300, targeting a range of temperature stabilization levels with varying overshoot profiles. These scenarios go beyond previously employed idealized approaches by incorporating the emulated dynamic response of the IAM and by explicitly characterizing CDR deployment pathways. Our scenarios serve as input to Earth System Models (ESMs) investigating the long-term consequences of climate change mitigation strategies, particularly the implications of CDR deployment and associated Earth system dynamics over centennial timescales. Furthermore, the modular design of the IAM emulator facilitates coupling with other reduced-complexity climate models, broadening its applicability for exploring climate-economic interactions.",
+      "takeaways": [
+        "The object is an emulator of the REMIND-MAgPIE integrated assessment model designed to extend scenario generation to 2300.",
+        "A visible limit is that the listing does not establish the emulator’s quantitative accuracy or error margins relative to the full IAM.",
+        "The artifact status is not established in the listing, as no code repository or data availability statement is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that they connected their simplified model, emIAM, with a simpler climate model called ACC2 to create a set of consistent future climate and economic scenarios that last until the year 2300.",
+        "brief": "The authors created a simplified version of a complex climate-economic computer model called REMIND-MAgPIE. They named this simplified version emIAM. It uses cost curves for reducing three main greenhouse gases, in two economic sectors, and for five methods of removing carbon dioxide from the air.\n\nThe authors say they connected emIAM with a simpler climate model called ACC2. This connection allowed them to create a set of consistent future scenarios that last until the year 2300. These scenarios look at different levels of temperature stability and different patterns of temperature overshoot. The provided text does not say how accurate the simplified model is compared to the original complex model.\n\nPeople who need long-term climate and economic data for other complex climate models might find this useful. People who need the most detailed economic calculations without any simplifications might need to look for other tools.",
+        "takeaways": [
+          "The main thing described is a simplified version of a complex climate-economic computer model, designed to make predictions up to the year 2300.",
+          "A clear limitation is that the provided text does not say how accurate the simplified model is compared to the original complex model.",
+          "It is not stated in the provided text whether the code or data for this model is available for public use."
+        ]
+      },
+      "actions": [
+        "Verify the emulator’s fidelity by checking the full PDF for validation results comparing emIAM outputs to REMIND-MAgPIE runs.",
+        "Confirm the availability of the generated scenario datasets and the emIAM code by checking the paper’s supplementary materials or repository links."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "physics.ao-ph",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2611.34963"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.35001",
+      "arxivId": "2611.35001",
+      "url": "https://arxiv.org/abs/2611.35001",
+      "topic": "Engineering",
+      "reported": "The authors report that PRISM achieves an overall F1 score of 0.8802 under default inference on Blender-based digital twins with NVIDIA Sionna RT ray tracing.",
+      "metrics": [
+        "overall F1 score of 0.8802",
+        "0.9822 using class-specific confidence thresholds",
+        "99.3% detection accuracy"
+      ],
+      "title": "PRISM: Propagation-based RF Indoor Sensing and Material Detection using Mobile Transmitter",
+      "authors": "Wentao Gao, Sunday Amatare, Xiaojun Shang, Debashri Roy",
+      "takeaway": "PRISM is a lightweight, edge-friendly framework for propagation-based RF indoor sensing and material detection that supports mobile transmitters and open-set anomaly rejection.",
+      "brief": "The authors propose PRISM, a framework combining a Vision Transformer backbone with a DETR-style set-prediction head to locate indoor objects and identify materials using RF propagation maps. It introduces location-invariant feature learning for mobile transmitters and open-set anomaly rejection via a modified bipartite matching loss.\n\nThe authors report an overall F1 score of 0.8802 under default inference and 0.9822 using class-specific confidence thresholds on Blender-based digital twins with NVIDIA Sionna RT ray tracing. They state it rejects 100% of unknown materials and maintains 99.3% detection accuracy on unseen synthetic scenarios in a sim-to-real study. The listing does not establish whether these results transfer to physical RF environments beyond the specified synthetic and co-trained conditions.\n\nResearchers working on RF-based indoor sensing, digital twin simulation, or edge-computing applications for material detection may find the framework relevant. Those requiring hardware-validated results in uncontrolled physical environments without synthetic co-training should note the evaluation relies on Blender-based digital twins and Sionna RT ray tracing.",
+      "abstract": "Accurately locating indoor objects and identifying their materials is essential for applications such as 6G networked robotics, mobile healthcare, pervasive security, and mobile edge computing (MEC). Camera-based methods raise privacy concerns and struggle in non-line-of-sight (NLoS) conditions. Radio frequency (RF) propagation maps and digital twins offer an alternative, but prior approaches assume fixed transmitter locations, rely on heavy models, and treat material recognition as a closed-set problem. We present PRISM (Propagation-based RF Indoor Sensing and Material Detection), a lightweight, edge-friendly framework that addresses these limitations. PRISM combines a Vision Transformer (ViT) backbone with a Detection Transformer (DETR)-style set-prediction head. Its global self-attention captures long-range dependencies arising from multipath propagation beyond image-like representations. PRISM introduces location-invariant feature learning for mobile transmitters, few-shot adaptation to new environments using as few as 25 samples, and open-set anomaly rejection through a modified bipartite matching loss that assigns out-of-distribution materials to the background class. Evaluated on Blender-based digital twins with NVIDIA Sionna RT ray tracing, PRISM achieves an overall F1 score of 0.8802 under default inference and 0.9822 using class-specific confidence thresholds selected on independent validation data across concrete, glass, metal, and wood. It rejects 100% of unknown materials. A sim-to-real study shows that co-training with eight real and 40 synthetic maps correctly localizes and identifies all eight objects in two held-out real maps, while maintaining 99.3% detection accuracy on unseen synthetic scenarios. These results demonstrate PRISM's potential for privacy-preserving, resource-efficient RF sensing in MEC-driven indoor environments.",
+      "takeaways": [
+        "The object is a software framework for RF indoor sensing that uses a Vision Transformer and DETR-style head to process propagation maps.",
+        "A visible limit is that the primary evaluation uses Blender-based digital twins and NVIDIA Sionna RT ray tracing, with real-world validation limited to a specific sim-to-real co-training setup.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their system achieves a performance score of 0.8802 on computer-generated indoor environments simulated with specific ray-tracing software.",
+        "brief": "The authors created a system called PRISM that uses radio waves to find objects and identify what they are made of inside buildings. It uses a type of AI model that looks at how radio waves bounce around a room, rather than using cameras which can invade privacy or fail when objects are hidden.\n\nThe authors say their system works well in computer simulations, getting a high accuracy score of 0.8802. They also claim it can correctly identify when it sees a material it has never seen before, and it works well when trained on a mix of real and fake data. However, the listing does not say if this works in real-world buildings with unpredictable conditions.\n\nPeople who build systems that use radio signals to sense the environment or who work with computer simulations of buildings might find this useful. People who need a system that is already proven to work in real, messy physical spaces without any computer simulation training should be cautious because the tests were mostly done in digital twins.",
+        "takeaways": [
+          "The thing being described is a computer program that analyzes radio wave patterns to detect objects and materials.",
+          "A clear limitation is that the main tests were done in computer-generated environments, not in real physical rooms.",
+          "It is not stated in the listing whether the code or software is available for download or use."
+        ]
+      },
+      "actions": [
+        "Verify the specific configuration of the modified bipartite matching loss and the class-specific confidence thresholds by reviewing the full PDF.",
+        "Check the full PDF for details on the sim-to-real study, specifically how the eight real and 40 synthetic maps were selected and processed."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "eess.IV"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2611.35001"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.35031",
+      "arxivId": "2611.35031",
+      "url": "https://arxiv.org/abs/2611.35031",
+      "topic": "Security",
+      "reported": "The authors report that their layered defense records the lowest attack success on both models, measured under an adaptive attacker allowed ten attempts.",
+      "metrics": [
+        "8 to 40 percentage points",
+        "10 to 18 points",
+        "45.0% of behaviors"
+      ],
+      "title": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
+      "authors": "Yousef Bayoumi, Roozbeh Razavi-Far, Ehsan Hallaji",
+      "takeaway": "The paper claims a layered input-output defense that hardens every request and checks every response before release for open-weight language models.",
+      "brief": "The authors propose a layered defense combining input and output checks for open-weight models. They report it achieves the lowest attack success on two models under adaptive attacks, though false refusal rises by 10 to 18 points. An adaptive attacker still defeats it on up to 45.0% of behaviors, and the listing does not establish whether the code is available.\n\nThe strongest reported result is the lowest attack success on both models, measured under an attacker allowed ten attempts. The authors note that fixed benchmarks overstate defense effectiveness and can rank defenses incorrectly. The listing does not specify the exact benchmark name or the specific open-weight models beyond mentioning Qwen.\n\nResearchers evaluating jailbreak defenses should verify the adaptive attack protocol and the specific model versions used. Those relying on fixed benchmark evaluations for security assurance should note the reported discrepancy in ranking. The listing does not confirm code release, so implementation details must be verified against the full paper.",
+      "abstract": "Defenses that rewrite a language model's prompt or check its response are cheap and usually evaluated against a fixed set of attack prompts. That leaves out the attacker who tries again. We compare training-free defenses on two open-weight models under a fixed benchmark and under an attacker allowed ten attempts. Attack success rises by 8 to 40 percentage points once the attacker may try again, so a fixed benchmark overstates what these defenses provide, and on one model it ranks two of them in the wrong order. On Qwen, most of that rise remains when the attacker never sees the responses. We also combine existing input and output defenses into a layered defense that hardens every request and checks every response before release. It records the lowest attack success on both models and leaves refusal of unsafe requests unchanged, though false refusal rises by 10 to 18 points. An adaptive attacker still defeats it on up to 45.0% of behaviors. We release 664 attacks that succeeded against defended models.",
+      "takeaways": [
+        "The object is a training-free, layered input-output defense for open-weight language models.",
+        "A visible limit is that an adaptive attacker still defeats the defense on up to 45.0% of behaviors.",
+        "The artifact status is unconfirmed; the listing states no code is declared, and the 664 released attacks are mentioned but not linked."
+      ],
+      "plain": {
+        "reported": "The authors say their combined safety check works best on two AI models when an attacker is allowed to try ten times to break the rules.",
+        "brief": "The authors created a safety system that checks both the question and the answer for AI models that are free to download. They say this system stops the most attacks when an attacker tries multiple times, but it also wrongly blocks safe questions more often. An attacker can still break through on 45.0% of topics, and the listing does not say if the code is available.\n\nThe best result they report is that their system stops the most attacks on two models when the attacker gets ten tries. They say standard tests are too easy and can give the wrong impression of safety. The listing does not name the specific test or the exact models used, except for one named model.\n\nPeople testing AI safety should check how the attackers were allowed to try again and which models were used. People who trust standard safety tests should know the authors say these tests can be misleading. The listing does not confirm if the code is public, so you must check the full paper for details.",
+        "takeaways": [
+          "The thing being studied is a safety filter for free AI models that checks both input and output.",
+          "A clear weakness is that a persistent attacker can still break the safety filter on 45.0% of topics.",
+          "It is not confirmed if the code is available; the listing says no code is declared, though 664 attack examples are mentioned."
+        ]
+      },
+      "actions": [
+        "Verify the specific open-weight models and benchmark names used in the evaluation by reading the full PDF.",
+        "Check the paper for the release location of the 664 successful attacks and any code repository details."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2611.35031"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.35063",
+      "arxivId": "2611.35063",
+      "url": "https://arxiv.org/abs/2611.35063",
+      "topic": "Stats",
+      "reported": "The authors propose using the likelihood directly as a vehicle for coherent learning instead of Bayesian updating.",
+      "metrics": [],
+      "title": "Frequentist Analogues of Priors and Posteriors",
+      "authors": "Tore Schweder, Nils Lid Hjort",
+      "takeaway": "The paper proposes frequentist analogues to Bayesian priors and posteriors using confidence distributions and likelihoods.",
+      "brief": "The authors propose a frequentist framework where confidence distributions serve as analogues to Bayesian priors and posteriors. They suggest integrating past data via likelihoods rather than Bayesian updating.\n\nThe abstract describes a method for converting confidence distributions to likelihoods for integration with new data. It states that a new version of the Neyman--Pearson lemma is provided. No empirical results or numerical benchmarks are reported in the listing.\n\nResearchers interested in frequentist alternatives to Bayesian inference may find this relevant. Those requiring empirical validation or specific numerical results should note the listing lacks them.",
+      "abstract": "Independent data are efficiently integrated by adding their respective log-likelihoods. Instead of Bayesian updating of information, we propose to use the likelihood directly as a vehicle for coherent learning. If past data are summarised in a likelihood, it might be termed a prior likelihood component when integrated with new data. In the frequentist tradition, statistical reporting is often done in the format of confidence intervals. The confidence distribution, with quantiles specifying all possible confidence intervals provides a more complete report than a 95\\% interval, say. The concept of confidence distribution is discussed, and a new version of the Neyman--Pearson lemma is provided. Confidence distributions based on prior data represent frequentist analogues to Bayesian priors. These confidence distributions need to be converted to likelihoods before they can be integrated with the new data likelihood. This can be done if their probability bases are reported. Confidence distributions resulting from the integrated analysis, along with their probability bases, represent the frequentist analogue to the Bayesian posterior distributions.",
+      "takeaways": [
+        "The object is a theoretical framework linking confidence distributions to likelihoods for coherent learning.",
+        "A visible limit is the absence of reported empirical results or numerical benchmarks in the abstract.",
+        "The artifact status is theoretical, with no code or datasets declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors suggest a way to combine statistical information from different datasets without using Bayesian methods.",
+        "brief": "The paper suggests a new way to handle statistical data that avoids traditional Bayesian methods. It uses a concept called confidence distributions to represent past data. This allows new data to be combined with old data in a consistent way.\n\nThe authors explain how to turn these confidence distributions into a form that can be mathematically combined with new data. They also mention a new version of a famous statistical theorem. The abstract does not include any test results or numbers showing how well this method works in practice.\n\nPeople studying statistical theory might find this useful. People looking for practical tools with proven performance should note that the summary does not show any real-world tests.",
+        "takeaways": [
+          "The paper presents a new mathematical approach to combining statistical data.",
+          "The summary does not show any real-world tests or numerical results.",
+          "No computer code or data files are mentioned in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the mathematical derivation of the new Neyman--Pearson lemma in the full PDF.",
+        "Check the full text for any empirical examples or simulations not mentioned in the abstract."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2611.35063"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    },
+    {
+      "id": "2611.35078",
+      "arxivId": "2611.35078",
+      "url": "https://arxiv.org/abs/2611.35078",
+      "topic": "Physics",
+      "reported": "The authors report that HDH converts quantum computations into hypergraphs that capture every way the computation could be split across devices, including hard constraints such as per-device qubit limits.",
+      "metrics": [],
+      "title": "HDH: A Python Library for Hypergraph-Based Distributed Quantum Computing Partitioning",
+      "authors": "Maria Gragera Garces",
+      "takeaway": "HDH is a Python library that provides a common hypergraph representation for developing and comparing distributed quantum computing partitioning strategies.",
+      "brief": "The paper presents HDH, a Python library that translates quantum computations into hypergraphs to support partitioning strategies for distributed quantum computing. It claims to handle hard constraints like per-device qubit limits that prior abstractions treat as soft penalties.\n\nThe authors state that the library supports inputs from circuits, measurement-based patterns, quantum walks, and cellular automata, and integrates with Qiskit, Cirq, PennyLane, and Amazon Braket. No quantitative performance results, benchmarks, or specific experimental outcomes are provided in the supplied abstract.\n\nResearchers working on distributed quantum computing partitioning may find the representation useful for comparing heuristics. Those seeking immediate performance metrics or specific algorithmic improvements should note the absence of reported results in this listing.",
+      "abstract": "Today's quantum computers are limited by how many qubits a single device can hold. Distributed quantum computing (DQC) works around this by linking multiple smaller devices together so they can jointly run computations too large for any one of them alone, which first requires deciding how to split, or partition, a computation across those devices. HDH (Hybrid Dependency Hypergraphs) is a Python library that gives researchers a common representation to develop and compare partitioning strategies against. It converts a quantum computation -- expressed as a circuit, a measurement-based quantum computing (MBQC) pattern, a quantum walk, or a quantum cellular automaton -- into a hypergraph that captures every way the computation could be split across devices, including hard constraints such as per-device qubit limits that prior abstractions treat as soft penalties rather than requirements. Researchers can run their own partitioning heuristics directly on this representation, or use HDH's built-in capacity-aware baseline, and compare results on a consistent, model-agnostic footing. HDH also imports circuits from popular quantum SDKs (Qiskit, Cirq, PennyLane, Amazon Braket) and exports back to Qiskit and PennyLane, so partitioned results can be turned back into runnable circuits.",
+      "takeaways": [
+        "The object is a Python library providing a hypergraph representation for partitioning quantum computations across multiple devices.",
+        "A visible limit is the absence of quantitative benchmarks or performance comparisons in the supplied abstract, leaving the practical efficacy of the representation unverified.",
+        "The artifact status is a software library with SDK integrations, but no code repository URL or specific version details are provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors say their tool turns quantum computer programs into a specific type of network diagram that shows all possible ways to divide the work among multiple smaller computers, including strict rules about how many components each computer can hold.",
+        "brief": "The paper introduces a software tool called HDH that helps split up quantum computer tasks across several machines. It claims this method treats strict hardware limits as absolute rules rather than flexible suggestions, which previous methods did not.\n\nThe authors explain that the tool can take different types of quantum programs and connect them to common software platforms used in the field. However, the summary does not include any numbers showing how fast or efficient the tool is compared to other methods.\n\nPeople studying how to split quantum tasks among multiple computers might find this tool helpful for testing different splitting strategies. People looking for proof that this method is faster or better should note that no performance data is included in this summary.",
+        "takeaways": [
+          "The main item is a software program that creates a network diagram to help divide quantum computer tasks among multiple devices.",
+          "A clear limitation is that the summary does not show any numbers or tests proving the tool works well or is faster than other options.",
+          "The item is a software library that works with other quantum software, but the summary does not provide a link to download it or specific version details."
+        ]
+      },
+      "actions": [
+        "Verify the existence and functionality of the HDH library by checking the arXiv PDF for code availability or repository links.",
+        "Review the full paper to determine if any quantitative comparisons or case studies are presented beyond the abstract's descriptive claims."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cs.DC"
+      ],
+      "listing": {
+        "listedOn": "2026-11-30",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2611.35078"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-01T03:54:32.464Z"
+      }
+    }
+  ]
+}
