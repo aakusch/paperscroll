@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-02",
+  "label": "Wed, Dec 2",
+  "minutes": 10,
+  "poolSize": 155,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-02T11:51:46.854Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.02442",
+      "arxivId": "2612.02442",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "topic": "AI",
+      "reported": "The authors report that Freehand outscores the first-party harness of every model in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average.",
+      "metrics": [
+        "5.1 points on average",
+        "49% lower cost",
+        "17-62% longer"
+      ],
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo",
+      "takeaway": "Freehand is a general-purpose agent harness that gives the model a shell, memory, and a meter, letting it decide everything else, which the authors argue is superior as models grow stronger.",
+      "brief": "The authors propose Freehand, a harness that minimizes fixed decisions to let the model control its own workflow, memory, and tool use. They report it outperforms first-party and third-party harnesses across five domains and three frontier model families, with lower cost and faster execution. The listing does not establish specific limitations beyond noting that first-party harnesses win with lower-tier models.\n\nThe strongest reported result is a 5.1-point average improvement at 49% lower cost across 11 settings, with other harnesses taking 17-62% longer in a controlled rerun. The authors attribute this to the \"Bitter Lesson\" principle, where general methods outgrow hand-built knowledge. The listing does not specify the exact benchmarks or task definitions used for the five domains.\n\nResearchers building agent systems or evaluating frontier model capabilities may find this relevant. Those working with lower-tier models or requiring strict workflow control may find the first-party harnesses more suitable, as the authors note they win in those cases.",
+      "abstract": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+      "takeaways": [
+        "The object is a general-purpose agent harness that delegates decision-making to the model rather than fixing prompts, tools, and timeouts.",
+        "A visible limit is that first-party harnesses outperform Freehand when used with lower-tier models, suggesting the benefit is contingent on model strength.",
+        "The artifact status is established by the provided GitHub repository URL, though the listing does not confirm code completeness or reproducibility."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, Freehand, performs better than the default systems provided by the model creators in all 11 test scenarios, improving scores by an average of 5.1 points while reducing costs by 49%, and it runs the fastest.",
+        "brief": "The authors created a system called Freehand that gives an AI model basic tools (a command line, memory, and a cost tracker) and lets the model decide how to use them, instead of the system deciding for it. They say this works better than other systems when used with the most advanced AI models, saving money and time. The text does not list specific problems with the system other than saying it is worse when used with less advanced models.\n\nThe best result they report is that their system scored 5.1 points higher on average and cost 49% less than the default systems from the model creators. They also say the other systems took 17 to 62 percent more time to finish tasks. They believe this happens because advanced models can figure out how to work better on their own than when given strict rules.\n\nPeople who build AI assistants or test how well top AI models work might find this useful. People who use less advanced AI models or need strict control over how the AI works might prefer the default systems, because the authors say those work better for less advanced models.",
+        "takeaways": [
+          "The thing they built is a system that lets the AI model make its own decisions about how to solve problems, rather than following a fixed set of instructions.",
+          "A clear limitation is that their system does not work as well as the default systems when used with less advanced AI models.",
+          "They provide a link to the code, but the text does not say if the code is complete or if anyone else has tested it."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmarks and task definitions for the five domains by reading the full PDF.",
+        "Check the GitHub repository to confirm the code matches the described harness architecture and test it on a lower-tier model to validate the reported limitation."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/microsoft/FreeHand",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-01",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.02442",
+            "upvotes": 123
+          }
+        ]
+      },
+      "trend": {
+        "votes": 123,
+        "rank": 1,
+        "of": 50,
+        "perDay": 123
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 123,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.02428",
+      "arxivId": "2612.02428",
+      "url": "https://arxiv.org/abs/2612.02428",
+      "topic": "AI",
+      "reported": "The authors report synthesizing over 340 works and comparing 72 representative systems across tiers 1-3.",
+      "metrics": [
+        "over 340 works",
+        "72 representative systems"
+      ],
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "authors": "Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, Zirui Lang, Guian Fang, Haoqin Hong, Xuyang Liu, Yuxuan Tian, Chaoran Feng, Yue Su, Enjun Du, Shihong Huang, Yuzhe Chen, Jiarui Chen, Jiaxin Fang, Kexu Cheng, Hanqing Wang, Xiangnan Wu, Jingwen Wu, Haojing Chen, Ye Huang, Zhenhao Zhang, Siyuan Li, Dengpeng Wu, Haodong Chen, Disen Lan, Yuanlei Wang, Tinghe Zhang, Wulin Xie, Shu Wu, Yan Huang, Yanbiao Ma, Shaofeng Zhang, Yuchao Gu, Kevin Qinghong Lin, Zhijie Deng, Fangqiang Ding, Linfeng Zhang, Wai Lam",
+      "takeaway": "The paper argues that video generation is shifting from open-ended content invention toward faithful conditional rendering, which the authors term generative renderers.",
+      "brief": "The authors define video models as generative renderers when external inputs specify content and structure, leaving the model to preserve specifications and fill in visual detail. They organize these inputs into a four-tier specification ladder ranging from text prompts to externally constructed structure.\n\nThe listing reports a synthesis of over 340 works and a comparison of 72 representative systems across tiers 1-3. The authors identify persistent programmatic state, native clay references, and real-time streaming as factors separating 2026 systems from 2023 pipelines. The abstract does not state specific quantitative performance benchmarks or error rates for the compared systems.\n\nResearchers working on video generation interfaces, computer graphics pipelines, or conditional rendering may find the taxonomy useful. Those seeking specific model weights or benchmark scores for a single video generator should look elsewhere, as this is a survey.",
+      "abstract": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
+      "takeaways": [
+        "The object is a survey and taxonomy of video models used as generative renderers, not a new model architecture.",
+        "The visible limit is that the abstract describes a comparative analysis of 72 systems but does not specify the exact metrics used for that comparison.",
+        "The artifact status is a survey with a declared code repository for the associated resource list."
+      ],
+      "plain": {
+        "reported": "The authors report synthesizing over 340 works and comparing 72 representative systems across tiers 1-3.",
+        "brief": "The authors define video models as generative renderers when external inputs specify content and structure, leaving the model to preserve specifications and fill in visual detail. They organize these inputs into a four-tier specification ladder ranging from text prompts to externally constructed structure.\n\nThe listing reports a synthesis of over 340 works and a comparison of 72 representative systems across tiers 1-3. The authors identify persistent programmatic state, native clay references, and real-time streaming as factors separating 2026 systems from 2023 pipelines. The abstract does not state specific quantitative performance benchmarks or error rates for the compared systems.\n\nResearchers working on video generation interfaces, computer graphics pipelines, or conditional rendering may find the taxonomy useful. Those seeking specific model weights or benchmark scores for a single video generator should look elsewhere, as this is a survey.",
+        "takeaways": [
+          "The object is a survey and taxonomy of video models used as generative renderers, not a new model architecture.",
+          "The visible limit is that the abstract describes a comparative analysis of 72 systems but does not specify the exact metrics used for that comparison.",
+          "The artifact status is a survey with a declared code repository for the associated resource list."
+        ]
+      },
+      "actions": [
+        "Verify the specific evaluation metrics and comparison criteria used for the 72 systems by reading the full PDF.",
+        "Check the declared GitHub repository to confirm the current status and scope of the curated resource list."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-01",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.02428",
+            "upvotes": 110
+          }
+        ]
+      },
+      "trend": {
+        "votes": 110,
+        "rank": 2,
+        "of": 50,
+        "perDay": 110
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 110,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2611.41901",
+      "arxivId": "2611.41901",
+      "url": "https://arxiv.org/abs/2611.41901",
+      "topic": "AI",
+      "reported": "The authors report that their framework yields substantial improvements in the target model's performance on τ^2-Bench, BFCL-v4, and AppWorld, while the vanilla agent baseline shows no consistent improvement trend.",
+      "metrics": [
+        "τ^2-Bench",
+        "BFCL-v4"
+      ],
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang, Muzhao Tian, Xuemei Gao, Qi Dai, Bei Liu, Kai Qiu, Dongdong Chen, Xiaoqing Zheng, Chong Luo",
+      "takeaway": "The paper introduces EnvOpt, a framework that organizes environment evolution around traceable training targets to enable closed-loop data improvement for agent post-training.",
+      "brief": "The authors propose EnvOpt to address failures in recursive self-improvement where agents lose the connection between observed behavior and training intent. The framework uses a traceable behavioral map, iterative environment construction, and target-conditioned context refinement to maintain this link.\n\nExperiments on τ^2-Bench, BFCL-v4, and AppWorld show substantial performance improvements for the target model compared to a vanilla agent baseline that showed no consistent improvement trend. The listing does not specify the magnitude of these improvements or the specific failure rates of the baseline.\n\nResearchers working on agent post-training, data-centric recursive self-improvement, or executable environment generation may find the traceable training target mechanism relevant. Those not focused on iterative environment optimization for tool-using agents may find the specific application scope narrow.",
+      "abstract": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce , a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on τ^2-Bench, BFCL-v4, and AppWorld show that yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
+      "takeaways": [
+        "The core object is a closed-loop framework for generating executable training environments that remain aligned with specific behavioral targets.",
+        "The listing identifies a visible limit in current RSI methods: the loss of coherent connection from behavior to training intent across iterations.",
+        "The artifact status is established by the declared code repository URL, though the listing does not confirm the repository's completeness or current availability."
+      ],
+      "plain": {
+        "reported": "The authors report that their system significantly boosts the performance of the AI model being trained on three specific test suites, while a standard version of the AI without their system did not show steady progress.",
+        "brief": "The authors created a system called EnvOpt to fix a problem where AI agents stop learning effectively because they lose track of what they are supposed to be learning. The system uses a map of behaviors, builds test environments step-by-step, and refines the context to keep the learning on track.\n\nTests on three specific benchmarks showed that the model using this system performed much better. The standard model without the system did not show a consistent pattern of getting better. The summary does not say exactly how much better the performance was or how often the standard model failed.\n\nPeople who build AI agents that use tools and want to improve them automatically might find this useful. People who do not work on this specific type of AI training might not find it relevant.",
+        "takeaways": [
+          "The main thing being built is a loop that creates practice environments for AI agents that stay focused on specific goals.",
+          "A clear problem shown is that current methods for self-improving AI often lose the link between what the AI does and what it is trying to learn.",
+          "The authors say the code is available online, but the summary does not say if the code is complete or working right now."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative performance gains and baseline failure rates by reading the full PDF, as the abstract only states 'substantial improvements' without numbers.",
+        "Check the declared GitHub repository to confirm the availability of the EnvOpt code and any associated benchmark scripts."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/microsoft/EnvOpt",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2611.41901",
+            "upvotes": 80
+          }
+        ]
+      },
+      "trend": {
+        "votes": 80,
+        "rank": 3,
+        "of": 50,
+        "perDay": 40
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 80,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.02431",
+      "arxivId": "2612.02431",
+      "url": "https://arxiv.org/abs/2612.02431",
+      "topic": "AI",
+      "reported": "The authors report that EvalOpt achieves 69.6% held-out decisive-pair accuracy across 19 domains, outperforming the initial Seed evaluator and GEPA by 8.0 and 5.5 percentage points respectively under matched feedback and search budgets.",
+      "metrics": [
+        "69.6% held-out decisive-pair accuracy",
+        "8.0 and 5.5 percentage points",
+        "60.8% for critique-guided refinement"
+      ],
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao, Zisu Huang, Jingwen Xu, Mingxi Cheng, Bei Liu, Kai Qiu, Qi Dai, Dong Chen, Yue Dong, Xiaoqing Zheng, Chong Luo",
+      "takeaway": "EvalOpt is a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed.",
+      "brief": "The authors propose EvalOpt, a framework that evolves evaluators for open-ended tasks using human feedback without altering base-model weights. It combines disagreement-based preference mining with depth-first evaluator evolution to maintain improvement directions until diagnostics support moving on or limits are reached.\n\nThe strongest reported result is 69.6% held-out decisive-pair accuracy across 19 domains, outperforming the initial Seed evaluator and GEPA by 8.0 and 5.5 percentage points under matched budgets. Independent blinded judgments favor EvalOpt-guided outputs at tie-aware preference rates of 60.8% for critique-guided refinement and 59.1% for reward-guided training. The listing does not establish specific computational costs or failure modes beyond the stated resource limits.\n\nResearchers working on automated evaluation for open-ended generation tasks may find the framework relevant. Those focused solely on fixed-metric benchmarking or closed-ended tasks may find the specific human-feedback evolution mechanism less applicable.",
+      "abstract": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution. It maintains a promising improvement direction across revisions until diagnostics support moving on or a rejection or resource limit is reached, while unsuccessful candidates guide further revisions without replacing the best evaluator retained on validation data. Across 19 domains, EvalOpt achieves 69.6% held-out decisive-pair accuracy, outperforming the initial Seed evaluator and GEPA, the strongest baseline, by 8.0 and 5.5 percentage points under matched feedback and search budgets. On four analysis domains, it exceeds fixed-patience continuation by 3.9 points, while preference mining improves over random sampling by 1.8 points in existing-label replay at the same feedback budget. Independent blinded judgments favor EvalOpt-guided over Seed-guided outputs at tie-aware preference rates of 60.8% for critique-guided refinement and 59.1% for reward-guided training.",
+      "takeaways": [
+        "The object is an evaluator evolution framework that uses human feedback to refine evaluation procedures for open-ended tasks.",
+        "A visible limit is that the method requires human feedback and operates under matched feedback and search budgets, which may constrain scalability.",
+        "The artifact status is indicated by a declared code repository URL, though the listing does not confirm its completeness or current availability."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, EvalOpt, gets 69.6% correct on pairs of outputs where a clear winner exists, across 19 different task areas. This is 8.0 and 5.5 percentage points better than two other methods they compared it to, when given the same amount of human feedback and search time.",
+        "brief": "The authors created a system called EvalOpt that improves how we judge open-ended answers, like essays or creative writing, by learning from human opinions. It does this without changing the main AI model, instead tweaking the rules used to score the answers.\n\nThe best result they show is that their system correctly identifies the better answer in 69.6% of clear-cut cases across 19 different topics. This beats two other methods by 8.0 and 5.5 points. Human judges also preferred the answers guided by their system 60.8% of the time in one test and 59.1% in another. The text does not say how much computer power or time this takes to run.\n\nPeople who build AI systems that need to judge creative or open-ended outputs might find this useful. People who only care about multiple-choice questions or fixed math problems might not find it relevant.",
+        "takeaways": [
+          "The thing they built is a tool that learns to judge open-ended answers better by using human feedback.",
+          "A clear limitation is that it needs human feedback to work, which might make it hard to use at a large scale without many people.",
+          "They say the code is available on a website, but the listing doesn't confirm if the code is complete or works right now."
+        ]
+      },
+      "actions": [
+        "Verify the reported 69.6% accuracy and baseline comparisons by examining the full PDF and experimental setup details.",
+        "Check the declared GitHub repository for code availability, documentation, and reproducibility instructions."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/microsoft/EvalOpt",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-01",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.02431",
+            "upvotes": 58
+          }
+        ]
+      },
+      "trend": {
+        "votes": 58,
+        "rank": 4,
+        "of": 50,
+        "perDay": 58
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 58,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.00039",
+      "arxivId": "2612.00039",
+      "url": "https://arxiv.org/abs/2612.00039",
+      "topic": "Physics",
+      "reported": "The authors report that for three bases, $q_{IFH} = 3$ for every $\\theta$, and for five bases, $4 \\le q \\le 7$ with $q = 4$ exactly on four tori.",
+      "metrics": [
+        "$q_{IFH} = 3$",
+        "$4 \\le q \\le 7$",
+        "$64$ points"
+      ],
+      "title": "Entropic uncertainty for three, four and five bases of the Brierley-Weigert-Bengtsson family in dimension four",
+      "authors": "Stefano Scacchetti",
+      "takeaway": "The paper derives minimum Shannon entropy sums for subsets of mutually unbiased bases in the Brierley-Weigert-Bengtsson family in dimension four by varying seven independent angles.",
+      "brief": "The authors analyze the minimum sum of Shannon entropies for subsets of mutually unbiased bases in dimension four, specifically within the Brierley-Weigert-Bengtsson family. They vary seven angles independently to study these minima across three, four, and five bases.\n\nThe strongest reported result is that for three bases, the minimum entropy sum is exactly 3 for all angle configurations. For five bases, they prove the sum lies between 4 and 7, identifying specific geometric conditions where the minimum is 4. The listing does not establish computational limits or experimental artifacts.\n\nResearchers studying entropic uncertainty relations in finite-dimensional quantum systems may find the explicit minimizer classifications useful. Those not working on mutually unbiased bases in dimension four may ignore this work.",
+      "abstract": "Brierley, Weigert and Bengtsson showed that every set of mutually unbiased bases (MUBs) in $\\mathbb{C}^4$ is equivalent to a subset of a triple $\\{I, F_4(x), H_4(y,z)\\}$ or of a complete set $\\{I, F_4, H_4, J_4, K_4\\}$, where $F_4(x)$, $H_4(y,z)$, $J_4(r,s)$, $K_4(t,u)$ depend on seven angles $\\theta = (x,y,z,r,s,t,u)$, all equal to $\\pi/2$ for the complete set. We let the seven angles vary independently and study the minimum $q_T(\\theta)$ over pure states of the sum of the Shannon entropies in the bases of a subset $T$ (writing $I, F, H, J, K$ for the bases given by the columns of the five matrices, $q_{IFH}$ is the minimum for $T = \\{I, F, H\\}$ and $q$ the minimum for all five bases). There is a fixed real orthonormal basis, drawn as the vertices of a tetrahedron, such that the two columns of $H_4$, $J_4$ or $K_4$ in the plane of an edge are obtained from the two vertices of that edge by a rotation fixed by the angle of the edge. Where we determine the minimising states, they are, with one exception, vertices of this tetrahedron or midpoints of its edges. For three bases we show that $q_{IFH} = 3$ for every $\\theta$, classify the minimisers, and give sharp bounds with equality conditions for the triples containing exactly two of $H_4, J_4, K_4$. For four bases we give lower bounds that are attained on explicit sets of parameters; for $\\{I, F, J, K\\}$ the bound valid for every $\\theta$ is only $3$. For five bases we prove $4 \\le q \\le 7$, show that $q = 4$ exactly on four tori, and prove $q = 5$ on explicit families and $q = 6$ at explicit points; at the $64$ points where $x = \\pi/2$ and the other six angles lie in $\\frac{\\pi}{2}\\mathbb{Z}$, these results prove cases of the conjecture that $q$ equals the smallest entropy sum at a vertex.",
+      "takeaways": [
+        "The object is the minimum Shannon entropy sum for subsets of mutually unbiased bases in the Brierley-Weigert-Bengtsson family in dimension four.",
+        "A visible limit is that the five-base lower bound of 4 is only attained on specific four tori, not universally across all angle configurations.",
+        "The artifact status is not established in the listing, as no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that for three measurement bases, the minimum total uncertainty is 3 for all settings, and for five bases, the minimum total uncertainty is between 4 and 7, with 4 occurring on specific geometric shapes.",
+        "brief": "The authors look at how uncertain quantum measurements are when using specific sets of measurement tools in a four-dimensional system. They change seven settings independently to see how the minimum uncertainty changes for groups of three, four, or five tools.\n\nThe main finding is that for three tools, the minimum uncertainty is always 3. For five tools, the minimum is between 4 and 7, and it hits 4 only on specific curved surfaces. The text does not say if there are limits to their calculations or any experimental errors.\n\nPeople studying how uncertainty works in small quantum systems might find the detailed lists of where the minimum occurs helpful. People not working on these specific measurement tools in four dimensions might not need this paper.",
+        "takeaways": [
+          "The subject is the minimum total uncertainty when measuring quantum states using specific sets of measurement tools in a four-dimensional space.",
+          "A visible limit is that the lowest possible uncertainty for five tools is only reached on specific curved surfaces, not everywhere.",
+          "It is not stated whether the authors shared their code or data, so the artifact status is unknown."
+        ]
+      },
+      "actions": [
+        "Verify the geometric characterization of the tetrahedron vertices and edge midpoints as minimizers by checking the full PDF.",
+        "Confirm the explicit parameter sets where the four-base lower bounds are attained by reviewing the detailed proofs in the paper."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "math-ph",
+        "math.MP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.00039"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.00061",
+      "arxivId": "2612.00061",
+      "url": "https://arxiv.org/abs/2612.00061",
+      "topic": "Security",
+      "reported": "The authors report that in a small-scale evaluation, some LLMs assessed multiple items derived from the same root as multiple independent sources when common-root provenance was not provided.",
+      "metrics": [],
+      "title": "Provenance Laundering in AI-to-AI Information Circulation",
+      "authors": "Kazumasa Omote",
+      "takeaway": "The paper presents a threat model for intentional provenance laundering attacks where AI systems treat multiple derivatives of a single information item as independent sources.",
+      "brief": "The authors propose a threat model for provenance laundering in AI-to-AI information circulation, where repeated transformations obscure the original source. They argue that downstream AI systems may incorrectly identify multiple derivatives of a single item as independent sources.\n\nThe authors report a small-scale evaluation using three LLMs and ten cases. They found that without common-root provenance, some LLMs treated derived items as independent sources. The listing does not establish specific performance metrics or broader generalizability beyond this small evaluation.\n\nResearchers studying AI security, information provenance, and LLM reliability may find this relevant. Those focused on large-scale empirical validation or specific countermeasure implementations may find the current scope limited.",
+      "abstract": "With the spread of generative AI, AI systems are becoming not only information generators but also information intermediaries that search for, retrieve, and transform information on the Web and social media before providing it to humans or other AI systems. In this AI-to-AI information circulation, repeated summarization, translation, and regeneration may make the provenance chain to the original source difficult to trace. This study reexamines the existing concept of information laundering from the perspective of an AI-mediated information ecosystem and focuses on the difficulty of tracing derivation relationships to a common root through AI-based information transformation. We present a threat model for an intentional provenance laundering attack, in which an attacker generates and redistributes multiple derivatives of a single item of information so that downstream AI systems recognize them as independent sources. A small-scale evaluation using three LLMs and ten cases also showed that, when common-root provenance was not provided, some LLMs assessed multiple items derived from the same root as multiple independent sources. We further distinguish this attack from retrieval-augmented generation (RAG) poisoning, indirect prompt injection, and provenance neglect, and discuss provenance-aware retrieval and evaluation using technologies such as C2PA as a possible countermeasure.",
+      "takeaways": [
+        "The paper defines a specific attack vector where AI intermediaries obscure information provenance through repeated transformation.",
+        "The evidence is limited to a small-scale evaluation with three LLMs and ten cases, lacking broader statistical validation.",
+        "No code or dataset is declared in the listing, so reproducibility depends on the full PDF."
+      ],
+      "plain": {
+        "reported": "The authors say that in a small test with three AI models and ten examples, some models thought different versions of the same information came from different places when they were not told they were related.",
+        "brief": "The paper describes a way attackers can hide where information comes from by letting AI systems copy and change it many times. The authors say this can make AI systems think the copies are from different, unrelated sources.\n\nThe authors tested this with three AI models and ten examples. They found that if the models were not told the copies were related, some models treated them as separate sources. The paper does not say how well this works in larger, real-world situations.\n\nPeople who study how to keep AI systems safe or how to track where information comes from might find this useful. People who need proof that this works in large, complex systems might find the test too small.",
+        "takeaways": [
+          "The paper describes a specific way attackers can hide the origin of information using AI systems.",
+          "The test was small, using only three AI models and ten examples, so it may not show how this works in bigger systems.",
+          "The listing does not say if code or data are available, so you cannot check the work without the full paper."
+        ]
+      },
+      "actions": [
+        "Verify the specific LLMs and case details in the PDF to assess the evaluation's rigor.",
+        "Check the PDF for details on the C2PA countermeasure discussion to evaluate its practical applicability."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.00061"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.00110",
+      "arxivId": "2612.00110",
+      "url": "https://arxiv.org/abs/2612.00110",
+      "topic": "Engineering",
+      "reported": "The authors report introducing a new publicly available Wi-Fi dataset covering Fine Time Measurements and Round Trip Time across multiple scenarios, collected using three devices.",
+      "metrics": [],
+      "title": "UVIndoorLoc-RTT&RSSI: A New Multi-Scenario Dataset for Wi-Fi Fine Time Measurements Indoor Localization Problems",
+      "authors": "Miguel Matey-Sanz, Sara Mart\\'in-Frechina, Juan Carlos Santamar\\'ia-Pedr\\'on, Ignacio Miralles, Esther Dura, Jose M. Claver, Raul Montoliu, Antoni P\\'erez-Navarro, Joaqu\\'in Torres-Sospedra",
+      "takeaway": "The paper claims to introduce a new publicly available Wi-Fi dataset for Fine Time Measurements and Round Trip Time indoor localization covering multiple scenarios.",
+      "brief": "The authors present a new Wi-Fi dataset for indoor localization using Fine Time Measurements and Round Trip Time, collected across multiple scenarios with three devices.\n\nThey state it is the largest dataset of its kind and enables reproducible evaluation, but the listing provides no quantitative accuracy metrics, specific scenario counts, or baseline comparisons.\n\nResearchers needing RTT-based Wi-Fi localization benchmarks may find this useful; those requiring immediate performance metrics or non-Wi-Fi modalities may look elsewhere.",
+      "abstract": "Indoor localization remains a fundamental challenge in mobile computing, yet the huge progress in the last years is hindered by the lack of extensive shared benchmark datasets for fair comparison of state-of-the-art methods. To address this gap, we introduce a new publicly available Wi-Fi dataset, now for Fine Time Measurements and Round Trip Time, covering multiple scenarios. The dataset includes rich measurements collected using three devices, offering a comprehensive and diverse foundation for developing and benchmarking indoor localization techniques. Moreover, it serves as a basis for further releases including more environments, scenarios, and devices. As the largest dataset of its kind, it enables reproducible evaluation and accelerates research on RTT-based positioning considering multiple set-ups.",
+      "takeaways": [
+        "The object is a multi-scenario Wi-Fi RTT/RSSI dataset collected with three devices.",
+        "The visible limit is the absence of reported localization accuracy or comparison results in the listing.",
+        "The artifact status is a publicly available dataset, with no code repository URL provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors say they made a new free Wi-Fi data collection for finding where people are inside buildings, using timing signals and signal strength, gathered in several different places with three different gadgets.",
+        "brief": "The authors made a new free collection of Wi-Fi data for finding locations inside buildings. They used timing signals and signal strength, gathered in several different places with three different gadgets.\n\nThey say it is the biggest collection like this and helps researchers test their methods fairly, but the short description does not say how accurate the location finding is or how it compares to other methods.\n\nPeople who need data to test Wi-Fi location systems might find this helpful. People who need to know the accuracy right away or who use other types of signals might need to look at other papers.",
+        "takeaways": [
+          "The thing they made is a collection of Wi-Fi timing and strength data from several indoor places, recorded with three gadgets.",
+          "The clear limit is that the short description does not say how well the location finding works or how it compares to other methods.",
+          "The thing is a free data collection, but the short description does not give a link to download it or the code."
+        ]
+      },
+      "actions": [
+        "Verify the dataset size, scenario details, and device specifications in the full PDF.",
+        "Check the authors' repository or data portal for the actual download link and license terms."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.00110"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.00203",
+      "arxivId": "2612.00203",
+      "url": "https://arxiv.org/abs/2612.00203",
+      "topic": "Stats",
+      "reported": "The authors report that a formal development of approximately 1,700 lines with no unproved assertions is publicly available.",
+      "metrics": [
+        "approximately 1,700 lines"
+      ],
+      "title": "Stochastic order symbols form a ring that Lean verifies",
+      "authors": "Carlos Garc\\'ia Meixide",
+      "takeaway": "The paper claims that stochastic order symbols form a commutative ring structure that can be formally verified in the Lean 4 proof assistant.",
+      "brief": "The author argues that standard asymptotic statistics notation corresponds to the closure structure of an algebraic object, specifically a commutative ring and its ideals. This algebraic interpretation allows asymptotic equalities to be treated as equalities in a quotient ring.\n\nThe authors state that they verified this structure and a standard application regarding M-estimators in Lean 4. They report a complete formal development of approximately 1,700 lines containing no unproved assertions. The listing does not specify computational benchmarks or empirical dataset performance for the statistical methods themselves.\n\nResearchers working on formal verification of statistical theory or algebraic foundations of asymptotics may find the ring structure relevant. Those seeking empirical performance comparisons of machine learning estimators should note the paper focuses on formal proof structure rather than numerical optimization.",
+      "abstract": "The calculus of stochastic order symbols is used on nearly every page of asymptotic statistics, yet it is invariably presented as a list of conveniences. We observe that it is the closure structure of an algebraic object: the stochastically bounded sequences form a commutative ring, the sequences vanishing in probability form an ideal of that ring, and every asymptotic equality between stochastically bounded sequences is an equality in the quotient ring. We then report what happened when this observation, and a standard application, asymptotic linearity of M-estimators as proved in a set of lecture notes on empirical process theory, were verified in the proof assistant Lean 4. We further show that risk bounds for finite samples are statements of membership in rate classes, which for positive rates are principal ideals, so that arguments composing such bounds, including the product rate condition of double machine learning, reduce to ideal arithmetic. In the formal development the closure rules are proved once, and the asymptotic arguments become chains of these rules. The complete development (approximately 1,700 lines, no unproved assertions) is publicly available.",
+      "takeaways": [
+        "The object is a formal algebraic characterization of stochastic order symbols as a ring and ideal structure.",
+        "A visible limit is the absence of reported empirical statistical performance metrics or dataset evaluations in the listing.",
+        "The artifact status is a publicly available Lean 4 formal development of approximately 1,700 lines."
+      ],
+      "plain": {
+        "reported": "The authors report that a formal development of approximately 1,700 lines with no unproved assertions is publicly available.",
+        "brief": "The author argues that standard math symbols used in statistics to describe how numbers behave as data grows correspond to a specific algebraic structure called a ring. This structure allows complex statistical proofs to be broken down into simpler algebraic steps.\n\nThe authors state that they used a computer program called Lean 4 to check that these algebraic rules are correct. They report that their code has about 1,700 lines and contains no unproven claims. The listing does not say how well these methods work on real-world data or how fast they run.\n\nPeople who use computers to check mathematical proofs or study the algebra behind statistics might find this useful. People looking for results on how well machine learning models predict data should note this paper is about proof checking, not model accuracy.",
+        "takeaways": [
+          "The main idea is treating statistical limit symbols as parts of an algebraic ring.",
+          "The listing does not include any measurements of statistical accuracy or speed on real data.",
+          "The code is available publicly and has about 1,700 lines with no unproven parts."
+        ]
+      },
+      "actions": [
+        "Verify the Lean 4 repository URL and line count by inspecting the public codebase directly.",
+        "Check the lecture notes on empirical process theory cited to confirm the specific M-estimator application verified."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.00203"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.00224",
+      "arxivId": "2612.00224",
+      "url": "https://arxiv.org/abs/2612.00224",
+      "topic": "Econ",
+      "reported": "The authors state that their model replicates the empirical evidence regarding aggregate dynamics during conflicts.",
+      "metrics": [],
+      "title": "Defense Dynamics: A Quantitative Model of War",
+      "authors": "Galo Nuno, Philipp Renner, Dominic Rohner, Simon Scheidegger",
+      "takeaway": "The paper presents the first computational general-equilibrium framework of defensive war to track and quantify the joint evolution of key macroeconomic and military variables during and after conflict.",
+      "brief": "The authors propose a computational general-equilibrium framework for defensive war, aiming to quantify the joint evolution of macroeconomic and military variables during and after conflict. They identify an inter-temporal trade-off where governments sacrifice consumption to produce weapons, reducing wartime damage. The listing states the model replicates empirical evidence regarding aggregate dynamics during conflicts, but provides no specific quantitative metrics or named datasets for verification.\n\nThe strongest reported result is the replication of empirical evidence on aggregate dynamics during conflicts. The listing does not specify the exact empirical benchmarks, data sources, or statistical measures used to establish this replication. No numerical performance indicators or error bounds are provided in the abstract.\n\nResearchers studying macroeconomic impacts of war or general-equilibrium models of conflict may find this framework relevant. Those requiring specific quantitative benchmarks or immediate code access should note the absence of declared code and detailed metrics in this listing.",
+      "abstract": "It is hard to think of shocks more consequential in the long run than major interstate wars. Yet, while past research has documented reduced-form effects of war exposure on a series of specific dimensions, we lack an overall understanding of how all bits and pieces fit together. For gaining this big-picture understanding of the short- and long-run macroeconomic effects of interstate war, we build the first computational general-equilibrium framework of defensive war, allowing us to track and quantify the joint evolution of key macroeconomic and military variables during and after conflict. We identify an inter-temporal ``guns versus butter'' trade-off, which forces the government to sacrifice consumption by producing weapons in order to reduce wartime damage. Our model replicates the empirical evidence regarding aggregate dynamics during conflicts.",
+      "takeaways": [
+        "The object is a computational general-equilibrium framework specifically modeling defensive war and its macroeconomic effects.",
+        "A visible limit is the lack of specific quantitative metrics or named empirical benchmarks in the listing to verify the claimed replication of aggregate dynamics.",
+        "The artifact status is unclear as no code repository or data availability statement is provided in the supplied metadata."
+      ],
+      "plain": {
+        "reported": "The authors state that their model matches existing data on overall economic trends during wars.",
+        "brief": "The authors created a mathematical model to simulate how countries manage their economies and militaries during defensive wars. They suggest that governments must choose between spending on consumer goods and weapons, with the latter helping to reduce damage from war. The listing claims the model matches real-world data on overall economic trends during wars, but it does not list specific numbers or data sources to prove this match.\n\nThe main result reported is that the model matches real-world data on overall economic trends during wars. The listing does not say which specific data sources or statistical tests were used to show this match. There are no specific numbers or error rates given in the abstract.\n\nPeople studying how wars affect economies or how to model conflict might find this useful. People who need specific numbers or immediate access to the computer code should note that the listing does not provide these details.",
+        "takeaways": [
+          "The model is a computer simulation of how countries balance spending on weapons and consumer goods during defensive wars.",
+          "The listing does not show specific numbers or data sources to prove the model matches real-world economic trends.",
+          "It is not stated whether the computer code or data used in the study is available for public use."
+        ]
+      },
+      "actions": [
+        "Verify the specific empirical datasets and statistical benchmarks used to claim replication of aggregate dynamics by consulting the full PDF.",
+        "Check the paper's supplementary materials or author websites for any code or data releases not listed in the arXiv metadata."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.00224"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    },
+    {
+      "id": "2612.00791",
+      "arxivId": "2612.00791",
+      "url": "https://arxiv.org/abs/2612.00791",
+      "topic": "Health",
+      "reported": "The authors report that on QM9, the same multiMFM sampler achieves lower mean absolute error than the published TFG-Flow reference on all six properties, counting all generated molecules.",
+      "metrics": [],
+      "title": "Inference-time Steering in Biological Design with Multimodal Meta Flow Maps",
+      "authors": "Ulrik Unneberg, Shiyi Wang, Dinko Franceschi, Ziyu Xiong, Boris Kozinsky, Ellen D. Zhong, Michael S. Albergo",
+      "takeaway": "The paper claims to adapt Meta Flow Maps to biological domains by developing discrete and multimodal frameworks that enable inference-time steering toward new design objectives without retraining.",
+      "brief": "The authors propose dMFM and multiMFM frameworks to adapt Meta Flow Maps for biological design, allowing a single distilled sampler to steer base generators toward new objectives without retraining.\n\nThey report that on QM9, multiMFM achieves lower mean absolute error than TFG-Flow on all six properties, and on a 400-base-pair DNA task, dMFM meets Feynman-Kac steering thresholds in about one-third of the sampling time. The listing does not establish specific failure modes or generalization limits beyond these reported benchmarks.\n\nResearchers working on multimodal biological generation or inference-time control may find the framework relevant. Those not focused on molecular or DNA design constraints may ignore it.",
+      "abstract": "Biological design problems naturally have continuous (e.g. molecular structures), discrete (e.g. DNA residue types) and often both modalities (e.g. protein structure-sequence co-design). Diffusion and CTMC-based methods have been developed for multimodal generation, and, for cross-modal tasks, the two are typically combined. However, it remains challenging to adapt these methods at inference-time to fulfill design constraints. Recent developments of one-shot samplers such as Meta Flow Maps (MFM) have demonstrated high controllability for image generation, showcasing the power of inference-time steering with accurately estimated reward gradients. Here, we adapt Meta Flow Maps to biological domains, and develop an MFM framework both in discrete (dMFM) and multimodal settings (multiMFM). We demonstrate dMFM by designing DNA sequences with a target mechanical property. MultiMFM trained on the molecular datasets QM9 and GEOM-Drugs are applied to design molecules of a given physical property. Once distilled, a single sampler can steer its base generator toward new design objectives without retraining. On QM9, the same multiMFM sampler achieves lower mean absolute error than the published TFG-Flow reference on all six properties, counting all generated molecules. On a four-motif design task with 400-base-pair DNA sequences, dMFM meets the same accuracy, diversity, and uniqueness thresholds as Feynman-Kac steering in about one-third of the sampling time.",
+      "takeaways": [
+        "The object is a discrete and multimodal Meta Flow Map framework for biological design.",
+        "A visible limit is that the reported comparisons are restricted to specific datasets like QM9 and GEOM-Drugs and a specific DNA task.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors state that their method produced smaller average errors than a previous method called TFG-Flow for six different chemical properties in the QM9 dataset, considering every molecule they generated.",
+        "brief": "The researchers created new tools called dMFM and multiMFM to help computer models design biological things like DNA and molecules. These tools let the model adjust its design goals during the creation process without needing to be taught again from scratch.\n\nThey say their tool made fewer mistakes than an older tool when designing molecules in the QM9 dataset. For designing DNA sequences, their tool reached the same quality standards as another method but did it in roughly one-third of the time. The provided text does not say if the method fails in other situations or what its weaknesses are.\n\nPeople who build computer models for creating drugs or DNA might find this useful. People who do not work on designing molecules or DNA can likely skip this paper.",
+        "takeaways": [
+          "The main thing being built is a computer framework for designing biological structures like molecules and DNA.",
+          "A clear limitation is that the tests were only done on specific datasets like QM9 and GEOM-Drugs, so it is unknown how it works elsewhere.",
+          "It is not known if the code is available because the listing does not mention any code or website."
+        ]
+      },
+      "actions": [
+        "Verify the exact mean absolute error values and sampling time measurements in the PDF to confirm the reported improvements.",
+        "Check the PDF for details on the specific mechanical property targets for DNA and physical property targets for molecules to assess task scope."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-02",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.00791"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-02T11:51:46.854Z"
+      }
+    }
+  ]
+}
