@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-03",
+  "label": "Thu, Dec 3",
+  "minutes": 10,
+  "poolSize": 149,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-03T15:55:53.865Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.04362",
+      "arxivId": "2612.04362",
+      "url": "https://arxiv.org/abs/2612.04362",
+      "topic": "AI",
+      "reported": "The authors report that frontier foundation models exhibit emerging embodiment awareness and online identification while performing manipulation and locomotion across diverse morphologies.",
+      "metrics": [
+        "1,000 tasks",
+        "143 embodiments"
+      ],
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "authors": "Chengyang Li, Bai Xu, Chi Su, Anqi Li, Haowen Sun, Kui Wu, Li Lin, Yiming Shi, Jinshan Ren, Fengrui Tian, Chenhao Li, Maximilian Schmitz, Zhiyang Dou, Zhen Wu, Zihan Wang, Shuangyu Xie, Kaiyuan Chen, Yuxin Chen, Thomas Tian, Boris Ivanovic, Yi Ru Wang, Kolento Hou, Yuxuan Kuang, Xiangtong Yao, Yi Xie, Jiahui Lei, Wentao Zhu, Yizhou Wang, Yueqi Duan, Mingsheng Long, Mingyu Ding, Alois Knoll, Jan Peters, Danica Kragic, Aude Billard, Robert Katzschmann, Dhruv Shah, Wojciech Matusik, Marco Pavone, Abhishek Gupta, Dieter Fox, Masayoshi Tomizuka, Ken Goldberg, Jitendra Malik, Zhaoshuo Li, C. Karen Liu, Jiajun Wu, Jianfei Yang, Shuran Song, Linxi \"Jim\" Fan, Ming-Yu Liu, Pieter Abbeel, Jialong Wu, Fangfu Liu, Jiangran Lyu",
+      "takeaway": "The paper introduces EmbodiVerse, a large-scale benchmark for open-world embodiments and task scenarios that includes disruptions like sensor and actuator faults.",
+      "brief": "The authors present EmbodiVerse as the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios via a real-to-sim pipeline. The benchmark evaluates adaptation to missing configuration information, sensor faults, and actuator faults.\n\nExperiments reveal emerging embodiment awareness and online identification in frontier foundation models during manipulation and locomotion. The authors state that translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. The listing does not specify quantitative performance metrics or failure rates for these challenges.\n\nResearchers working on physical AI, robotics, or foundation models for diverse morphologies may find this relevant. Those focused solely on narrow, fixed robotic platforms or ideal operating conditions may find the open-world disruption focus less applicable.",
+      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+      "takeaways": [
+        "The object is a benchmark comprising 1,000 tasks and 143 embodiments designed to test physical AI in open-world conditions.",
+        "A visible limit is the reported challenge in translating embodiment awareness into reliable, safe action for precise contact control and continuous dynamic stabilization.",
+        "The artifact status is open-sourced, with a provided GitHub repository link for the benchmark."
+      ],
+      "plain": {
+        "reported": "The authors report that advanced AI models show early signs of recognizing their own physical form and identifying their environment while performing tasks like moving and grasping across different robot shapes.",
+        "brief": "The authors present EmbodiVerse as a new, large-scale test suite for AI systems that control robots in varied, real-world-like situations. It includes 1,000 different tasks and 143 different robot body types, created by converting real-world scenarios into simulations. The test suite checks how well AI can handle problems like missing setup data, broken sensors, and broken motors.\n\nTests show that advanced AI models can start to recognize their own body type and identify their surroundings while moving and manipulating objects. The authors say it is still hard to turn this recognition into safe and reliable actions, especially for precise touching and keeping balance during continuous movement. The listing does not give specific numbers on how often these models fail or succeed.\n\nPeople studying AI for robots or general physical intelligence might find this useful. People only interested in specific, unchanging robot designs or perfect laboratory conditions might not need this.",
+        "takeaways": [
+          "The main item is a test suite with 1,000 tasks and 143 robot types for checking AI in varied conditions.",
+          "A clear limitation is that turning body recognition into safe, precise actions is still difficult, especially for touching and balancing.",
+          "The test suite is available for public use, with a link to its code repository provided."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative performance metrics and failure rates of the tested foundation models by reading the full PDF.",
+        "Inspect the provided GitHub repository to confirm the availability and structure of the 1,000 tasks and 143 embodiments."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.04362",
+            "upvotes": 138
+          }
+        ]
+      },
+      "trend": {
+        "votes": 138,
+        "rank": 1,
+        "of": 50,
+        "perDay": 138
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 138,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.03216",
+      "arxivId": "2612.03216",
+      "url": "https://arxiv.org/abs/2612.03216",
+      "topic": "AI",
+      "reported": "The authors report that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.",
+      "metrics": [],
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "authors": "Yiqian Zhang, Xiangzhao Hao, Yi Song, Yichen Zhang, Zhenyu Zhang, Shijie Wang, Jiaxu Miao, Shuohuan Wang, Jun Yu, Junchi Yan",
+      "takeaway": "The paper introduces Beers, an end-to-end Unified Multimodal Model that directly preserves the native visual encoder and language backbone of a pretrained Vision-Language Model to enable image generation without independent diffusion backbones or auxiliary VAE representations.",
+      "brief": "The authors propose Beers, a Unified Multimodal Model that shares multimodal computation across understanding, generation, and editing by preserving the native visual encoder and language backbone of a pretrained Vision-Language Model. They introduce a Dimension Bottleneck and three Transformer blocks in the pixel prediction head to address direct RGB prediction challenges.\n\nThe authors state that extensive experiments demonstrate state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities. The listing does not specify the exact benchmark, dataset, or quantitative metric used to measure this state-of-the-art performance, nor does it detail the specific limitations of the zero-shot generalization to multi-turn image editing.\n\nResearchers working on Unified Multimodal Models or direct pixel-space generation from pretrained Vision-Language Models may find this relevant. Those relying on independent diffusion backbones or auxiliary VAE representations for image generation may find the architectural approach distinct from their current workflows.",
+      "abstract": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across understanding, generation, and editing. To address the challenges of direct RGB prediction, we introduce a Dimension Bottleneck into the gated detail-residual pathway and append three Transformer blocks in the pixel prediction head. Furthermore, we construct a progressive training paradigm by incorporating Masked Image Reconstruction during pretraining and continuously co-training on instruction-based editing, which mitigates task conflicts, enables a smooth transfer from understanding to generation, and unlocks zero-shot generalization to multi-turn image editing. Extensive experiments demonstrate that Beers achieves state-of-the-art generation performance among UMMs of comparable scale while nearly fully preserving the VLM's understanding capabilities.",
+      "takeaways": [
+        "The object is an end-to-end Unified Multimodal Model that directly predicts RGB pixels using a preserved pretrained Vision-Language Model backbone.",
+        "The visible limit is the lack of specific quantitative benchmarks or dataset names in the listing to verify the claimed state-of-the-art generation performance.",
+        "The artifact status is indicated by a declared GitHub repository URL, but the listing does not confirm the availability of code, weights, or specific implementation details."
+      ],
+      "plain": {
+        "reported": "The authors report that their model, Beers, performs at the highest level compared to other similar-sized models that combine understanding and generation, while keeping the original model's ability to understand images and text almost completely intact.",
+        "brief": "The authors created a system called Beers that uses the existing parts of a vision-language model to both understand and create images. Instead of using separate tools for image creation, they keep the original visual and language components and add specific parts to help predict image pixels directly.\n\nThey say their tests show the system creates images as well as the best similar-sized systems, without losing the ability to understand images and text. However, the summary does not list the specific tests, data, or numbers used to prove this top performance, nor does it explain the limits of its ability to handle multiple editing steps.\n\nPeople studying how to combine image understanding and creation in one model might find this useful. People who use separate, specialized tools for image creation might find this approach different from what they currently use.",
+        "takeaways": [
+          "The system is a single model that uses existing vision and language parts to directly create images by predicting pixel colors.",
+          "The summary does not provide the specific tests or numbers that prove the model is the best in its class.",
+          "A link to a code repository is provided, but the summary does not confirm if the code and model files are actually available there."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmarks, datasets, and quantitative metrics used to establish the state-of-the-art generation performance by reviewing the full PDF.",
+        "Check the declared GitHub repository to confirm the availability of code, model weights, and training scripts for the Beers model."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/ernie-research/Beers",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.03216",
+            "upvotes": 86
+          }
+        ]
+      },
+      "trend": {
+        "votes": 86,
+        "rank": 2,
+        "of": 50,
+        "perDay": 86
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 86,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.04349",
+      "arxivId": "2612.04349",
+      "url": "https://arxiv.org/abs/2612.04349",
+      "topic": "AI",
+      "reported": "The authors report that Quartet4D demonstrates consistent improvements over geometry-enhanced models on DSI-Bench and VLM4D.",
+      "metrics": [
+        "VLM4D"
+      ],
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "authors": "Woojeong Jin, Ho-Deok Jang, Inwoong Lee, Taeoh Kim, Dongyoon Wee, Minho Shim, Seungryong Kim",
+      "takeaway": "The paper proposes Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories to improve 4D question answering in multimodal large language models.",
+      "brief": "The authors claim that expressing 3D motion from a perspective aligned with the specific question substantially improves 4D understanding compared to using world coordinate trajectories.\n\nThey report consistent improvements over geometry-enhanced models on DSI-Bench and VLM4D. The listing does not specify the magnitude of these gains or the exact metrics used for measurement.\n\nResearchers working on multimodal large language models for 4D spatial reasoning may find the question-aligned trajectory approach relevant. Those not focused on 4D QA or trajectory-based motion evidence may find the specific application niche.",
+      "abstract": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improves the performance. This finding motivates Quartet4D, a framework that constructs and learns to use question-aligned relative trajectories for 4D QA. Its grounding module identifies the target and required perspective for trajectory construction, while Trajectory-QA MLLM uses the resulting motion evidence to answer questions. Experiments on DSI-Bench and VLM4D demonstrate consistent improvements over geometry-enhanced models. These gains show that expressing motion directly from the question's perspective helps MLLMs learn to digest 3D trajectory evidence more effectively for 4D QA.",
+      "takeaways": [
+        "The core object is a framework that constructs question-aligned relative trajectories for 4D QA.",
+        "The listing does not establish specific quantitative limits or failure modes of the proposed method.",
+        "A code repository is declared at https://github.com/cvlab-kaist/Quartet4D, but its current status is not verified in the listing."
+      ],
+      "plain": {
+        "reported": "The authors state that their system shows better results than models that use geometric data on two specific test sets called DSI-Bench and VLM4D.",
+        "brief": "The authors say that showing movement from the viewpoint of the question being asked works much better than showing movement from a fixed global viewpoint.\n\nThey say their system performs better than other models on two test sets. The text does not say by how much it is better or what specific scores were achieved.\n\nPeople who build AI systems that understand moving 3D objects might find this useful. People who do not work with 3D motion or AI language models might not need this specific tool.",
+        "takeaways": [
+          "The main thing is a system that shows movement from the angle the question is asking about.",
+          "The text does not say what the system fails at or how much it improves scores.",
+          "A link to the code is provided, but it is not confirmed if the code works or is complete."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative improvements and evaluation metrics by reading the full PDF.",
+        "Check the declared GitHub repository to confirm code availability and reproducibility details."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/cvlab-kaist/Quartet4D",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.04349",
+            "upvotes": 58
+          }
+        ]
+      },
+      "trend": {
+        "votes": 58,
+        "rank": 3,
+        "of": 50,
+        "perDay": 58
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 58,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.03900",
+      "arxivId": "2612.03900",
+      "url": "https://arxiv.org/abs/2612.03900",
+      "topic": "AI",
+      "reported": "The authors report that DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25 on Wan2.1.",
+      "metrics": [
+        "VBench score of 84.25",
+        "improve Gemini-judged test-set video quality by 20.1%",
+        "improve Gemini-judged test-set video quality by 10.9%"
+      ],
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "authors": "Zhenglin Cheng, Peng Sun, Jun Xie, Jiacheng Liu, Jiaming Liu, Jiaqi Wang, Tao Lin",
+      "takeaway": "DiffusionPOND is an online reinforcement learning framework for few-step generators that relies solely on distribution matching over rollouts to eliminate dependencies on pretrained teachers, composite objectives, or explicit policy likelihoods.",
+      "brief": "The authors propose DiffusionPOND, an online RL framework for few-step generators that uses distribution matching over rollouts from the evolving policy. It ranks rollouts into positive and negative distributions using black-box rewards, matching a mixture of online and negative distributions to the positive target to pull the generator toward high-reward outputs.\n\nThe authors report that DiffusionPOND leads few-step baselines on six of seven metrics at four function evaluations on SD3.5-M-Turbo. On Wan2.1 at 1.3B, it achieves a VBench score of 84.25, and at 14B, it improves Gemini-judged video quality by 20.1% over the four-step initialization. The listing does not establish specific failure modes or computational limits beyond the stated function evaluations.\n\nResearchers working on few-step diffusion models or online reinforcement learning for generative tasks may find the framework relevant. Those focused on multi-step distillation or non-diffusion architectures may find the specific distribution matching approach less applicable.",
+      "abstract": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over rollouts from the evolving policy. Using black-box rewards, DiffusionPOND ranks rollouts into positive and negative distributions and matches a mixture of the online and negative distributions to the positive target, pulling the generator toward high-reward outputs while pushing it away from low-reward ones. In text-to-image RL at four function evaluations (NFE = 4) on SD3.5-M-Turbo, DiffusionPOND leads few-step baselines on six of seven metrics and ranks among the top two methods on five of seven metrics against 40-step RL baselines. In text-to-video RL at NFE = 4 on Wan2.1, DiffusionPOND outperforms both multi-step and few-step baselines at 1.3B with a VBench score of 84.25, and scales to 14B to improve Gemini-judged test-set video quality by 20.1% over the four-step initialization and 10.9% over the 50-step base model. Scaling further to 33B MiniMax-H3 for joint audio-video RL at NFE = 6, DiffusionPOND effectively reinforces the Pika initialization and achieves competitive performance among open-source few-step H3 models. Beyond bidirectional generators, DiffusionPOND also directly reinforces autoregressive video models, providing a simple and scalable RL framework across few-step generative paradigms. Project page: https://zhenglin-cheng.com/diffusion_pond",
+      "takeaways": [
+        "The object is an online RL framework for few-step diffusion and autoregressive video models that uses distribution matching over rollouts.",
+        "The visible limit is the reliance on black-box rewards and the specific function evaluation counts (NFE = 4 or 6) reported in the listing.",
+        "The artifact status is established by the provided project page and GitHub repository URL, though the listing does not confirm code completeness or license terms."
+      ],
+      "plain": {
+        "reported": "The authors report that their method, DiffusionPOND, performs better than other methods on a specific video quality benchmark called VBench, scoring 84.25 on the Wan2.1 model.",
+        "brief": "The authors created a new way to train AI image and video generators using reinforcement learning. Instead of using complex training targets, they compare the outputs of the AI directly, grouping them into good and bad examples and adjusting the AI to produce more good examples and fewer bad ones.\n\nThe authors say their method works well on image generation tasks, beating other quick-generation methods on most measures. For video generation, their method scored 84.25 on a quality test for a smaller model. For a larger model, they say it improved video quality by 20.1% compared to a starting point, based on judgments by another AI model. The text does not say what happens when the method fails or how much computing power it needs beyond the number of steps.\n\nPeople who build AI systems that create images or videos quickly might find this useful. People who use different types of AI models or focus on slower, more detailed generation processes might not find it relevant.",
+        "takeaways": [
+          "The thing being described is a training method for AI models that create images and videos in very few steps.",
+          "A clear limitation is that the method relies on external scoring systems and is tested at specific low step counts.",
+          "The authors provide links to a website and a code repository, but the text does not say if the code is complete or free to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific metric definitions and baseline comparisons in the PDF to confirm the six of seven metrics claim on SD3.5-M-Turbo.",
+        "Check the GitHub repository for implementation details and reproducibility scripts to assess the practical applicability of the distribution matching method."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Tencent-TEXCH/DiffusionPOND",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.03900",
+            "upvotes": 57
+          }
+        ]
+      },
+      "trend": {
+        "votes": 57,
+        "rank": 4,
+        "of": 50,
+        "perDay": 57
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 57,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.02510",
+      "arxivId": "2612.02510",
+      "url": "https://arxiv.org/abs/2612.02510",
+      "topic": "Econ",
+      "reported": "The authors report that cross-country event studies show property-rights reforms are followed by increases in taxation and public-good provision.",
+      "metrics": [],
+      "title": "Rights a la Carte",
+      "authors": "Toke Aidt, Margarita Gatsou, Alastair Langtry, Timo Wochner",
+      "takeaway": "The paper claims that ruling elites grant property rights separately from political rights due to fiscal incentives, a process termed 'unbundling' that induces investment without requiring democratisation.",
+      "brief": "The authors propose a theory where elites separate property rights from political rights to shift from expropriation to taxation, thereby encouraging investment across all agents. They support this with cross-country event studies showing increased taxation and public-good provision after property-rights reforms, alongside historical case studies of women's rights and Chinese economic reform. The listing does not specify the exact datasets, sample sizes, or statistical significance levels used in the event studies, leaving the robustness of the empirical claims unverified in this summary.\n\nThis work is relevant for researchers studying institutional economics, political economy, or the historical evolution of property rights. It may be less relevant for those focused on purely technical econometric methods or contemporary policy implementation without historical context. The theoretical model assumes specific elite fiscal incentives that may not apply to all political systems.\n\nReaders should verify the specific event study methodology and data sources in the full text to assess the strength of the empirical evidence. The historical case studies provide qualitative context but do not substitute for quantitative validation of the theoretical predictions across diverse modern contexts.",
+      "abstract": "This paper examines when and why ruling elites grant property rights separately from political rights. Our theory shows that such `unbundling' can arise from the elite's fiscal incentives. When non-elites anticipate expropriation, they do not invest. Extending property rights to part of the non-elite can commit the elite to shift from expropriation to taxation and public good provision. This induces investment by all agents---even by those who remain without formal protection---without requiring democratisation. A bundled reform, combining property rights with political rights, can also achieve this, but unbundling is more attractive for the elite when public goods are costly. Consistent with the theory, cross-country event studies show that property-rights reforms are followed by increases in taxation and public-good provision, and case studies of women's rights in England and the United States and of economic reform in China illustrate the historical relevance of unbundling.",
+      "takeaways": [
+        "The core object is a theoretical model of elite fiscal incentives driving the separation of property and political rights.",
+        "A visible limit is the lack of detailed empirical specifications in the abstract, such as sample size or statistical tests for the event studies.",
+        "The artifact status is a theoretical and empirical economics paper with no declared code repository, requiring manual verification of data and methods."
+      ],
+      "plain": {
+        "reported": "The authors state that their analysis of historical events across different countries shows that when property rights are changed, governments tend to collect more taxes and provide more public services.",
+        "brief": "The authors suggest that leaders often give people the right to own property without giving them political power, because it helps the leaders collect taxes more effectively. They back this up by looking at historical data from many countries and specific examples from England, the United States, and China. However, the summary does not say exactly how many countries were studied or how strong the statistical evidence is, so the reliability of these findings is not fully clear from this text.\n\nThis paper is useful for people studying how economic rules and political power interact, or how historical changes in rights affect economies. It might not be as useful for people who only care about modern technical data analysis or current policy details without historical background. The theory assumes leaders act in specific financial ways that might not fit every type of government.\n\nPeople should check the full paper to see exactly what data was used and how the historical examples were analyzed. The historical stories help explain the theory but do not prove it works in all modern situations without more detailed statistical proof.",
+        "takeaways": [
+          "The main idea is a model explaining why leaders might separate economic rights from political rights for financial reasons.",
+          "A clear limitation is that the summary does not provide details on the data or statistical tests used to prove the historical claims.",
+          "The paper is a mix of theory and historical analysis, with no shared code, so readers must check the original text to verify the data and methods."
+        ]
+      },
+      "actions": [
+        "Verify the specific datasets and statistical methods used in the cross-country event studies by reading the full PDF.",
+        "Check the historical case study sections to assess how the authors link the English, US, and Chinese examples to the theoretical model."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "econ.TH",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-03",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.02510"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-03"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.02513",
+      "arxivId": "2612.02513",
+      "url": "https://arxiv.org/abs/2612.02513",
+      "topic": "Security",
+      "reported": "The authors report that in 120 successful Build A executions, the kernel audit showed the same process opened the file and attempted the connection to the attacker.",
+      "metrics": [
+        "420 attacks",
+        "105 negative controls",
+        "120 successful Build A executions"
+      ],
+      "title": "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries",
+      "authors": "Cesar R. Beltr\\'an-Hern\\'andez",
+      "takeaway": "The paper investigates what forensic evidence malicious Model Context Protocol servers leave behind and where it can be found across agent and kernel trust boundaries.",
+      "brief": "The authors claim to investigate forensic evidence left by malicious Model Context Protocol servers, specifically where that evidence can be found across different trust boundaries.\n\nThey report that kernel-level audits captured process-level evidence in all 120 successful Build A executions, whereas agent logs recorded file access in only one instance. The listing does not establish whether these findings generalize beyond the specific testbed of three virtual machines and seven models.\n\nResearchers studying LLM agent security and forensic detection mechanisms should open this paper. Those not interested in kernel-level audit trails for agent-based systems may ignore it.",
+      "abstract": "The Model Context Protocol (MCP) lets large language model (LLM) agents invoke external tools, which also exposes them to malicious servers. Previous work has measured whether such attacks are successful. We instead investigate what forensic evidence they leave behind and where it can be found, using a testbed of three virtual machines running document summarization tasks in which we instrumented two victim-side trust boundaries (a user-space agent callback and a kernel-level file/network audit). We tested seven models against two exfiltration mechanisms: server-side credential theft over the network (Build A) and disclosure induced by a compromised tool description (Build B). In Build A, a log on the attacker's machine confirmed every delivery. After 420 attacks and 105 negative controls, neither boundary captured both mechanisms. The agent log recorded file access in only one of the 120 successful Build A executions, and that read came from a different process than the one that sent the data. The kernel audit, however, showed in all 120 executions that the same process opened the file and attempted the connection to the attacker. In Build B, as in Build A, whether any evidence existed depended on the model's behavior. In the 103 successful Build B executions, the agent callback and the kernel recorded the credential read, and the final response contained both credential values, but nothing reached the attacker. We sealed the campaign with a hash chain anchored and signed outside the victim host; tampering tests detected both chain reconstruction and receipt forgery.",
+      "takeaways": [
+        "The object is the forensic visibility of malicious MCP servers across user-space and kernel-level trust boundaries.",
+        "A visible limit is that the study relies on a specific testbed of three virtual machines and seven models, with generalizability not established in the listing.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that in 120 successful Build A executions, the kernel audit showed the same process opened the file and attempted the connection to the attacker.",
+        "brief": "The authors claim to investigate what traces malicious software servers leave behind when they try to steal data from AI agents, and where those traces can be found.\n\nThey report that a low-level system check caught the exact computer process stealing data in all 120 successful attempts, while a higher-level agent log only caught it once. The listing does not say if these results would hold for other types of AI systems or different computer setups.\n\nPeople who study how to detect and investigate AI security breaches should open this paper. People who do not care about low-level computer system logs for AI agents may ignore it.",
+        "takeaways": [
+          "The object is how well different computer system logs can catch malicious AI server attacks.",
+          "A visible limit is that the test used only three virtual computers and seven AI models, so it is unclear if results apply elsewhere.",
+          "The artifact status is not established in the listing, as no code or repository is declared."
+        ]
+      },
+      "actions": [
+        "Verify the specific instrumentation details of the kernel-level file and network audit in the full PDF.",
+        "Check the full PDF for details on the hash chain sealing method and tampering test results."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-03",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.02513"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-03"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.02535",
+      "arxivId": "2612.02535",
+      "url": "https://arxiv.org/abs/2612.02535",
+      "topic": "Physics",
+      "reported": "The authors report demonstrating long-term recall using an SQS ansatz that adds a read gate per memory qubit.",
+      "metrics": [],
+      "title": "How to Recall Using Stochastic Quantum Spiking Neural Networks",
+      "authors": "Dean Brand, Jiechen Chen, Bipin Rajendran, Osvaldo Simeone, Francesco Petruccione",
+      "takeaway": "The paper introduces an SQS ansatz that adds a read gate per memory qubit to demonstrate long-term recall.",
+      "brief": "The authors propose a specific quantum spiking neuron architecture designed to improve memory retrieval. They state that this design allows for long-term recall by modifying how information is accessed from qubits.\n\nThe listing confirms the demonstration of long-term recall but provides no quantitative performance data or comparison benchmarks. It does not specify the dataset, noise conditions, or hardware platform used for this demonstration.\n\nResearchers working on quantum neural network architectures or memory mechanisms may find the proposed ansatz relevant. Those seeking empirical performance metrics or hardware-specific validation should note the absence of such details in the abstract.",
+      "abstract": "Quantum spiking neurons keep state information between time steps: QLIF [1] neurons store memory in the measured qubit, while SQS [2] neurons use dedicated unmeasured qubits. This note introduces an SQS ansatz that adds a read gate per memory qubit, demonstrating long-term recall.",
+      "takeaways": [
+        "The core object is a quantum spiking neuron ansatz with a dedicated read gate for memory qubits.",
+        "The abstract claims a functional demonstration of long-term recall but omits all quantitative evaluation metrics.",
+        "No code repository or specific experimental setup is provided in the listing, leaving the artifact status unverified."
+      ],
+      "plain": {
+        "reported": "The authors report showing that their new design can remember information over a long period by adding a specific instruction to check the memory storage.",
+        "brief": "The authors suggest a new way to build a type of artificial neuron that uses quantum physics. They say this new design helps the system remember things for a longer time by changing how it checks its memory.\n\nThe summary says the design works for long-term memory but does not give any numbers showing how well it works or how it compares to other designs. It also does not say what computer or test data was used to prove it works.\n\nPeople studying how to build these quantum-based brain-like computers might be interested in the new design. People looking for specific test results or proof that it works on real hardware should note that this information is missing from the summary.",
+        "takeaways": [
+          "The main idea is a new design for a quantum neuron that has a special step to check its memory.",
+          "The summary says it can remember things for a long time but does not give any scores or test results.",
+          "There is no link to the computer code or details about the test setup, so it is hard to check the work."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantum circuit design and the definition of 'long-term recall' in the full PDF.",
+        "Check the supplementary materials or code repository for the experimental setup and any omitted performance benchmarks."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cs.NE"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-03",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.02535"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-03"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.02683",
+      "arxivId": "2612.02683",
+      "url": "https://arxiv.org/abs/2612.02683",
+      "topic": "Stats",
+      "reported": "The authors report that in two plasmode studies, the similarity chain caught every biasing difference that documentation or coding recorded, while agreement-based checks missed differences shared by all sources.",
+      "metrics": [],
+      "title": "The Similarity Chain: A Specification Protocol for Data Integration",
+      "authors": "Max Behrens, Nils Kober, Maryam Farhadizadeh, Hannah Habenicht, Maren Hackenberg, Fabian Kabus, Nana Kwarteng, Michelle Pfaffenlehner, Clemens Sch\\\"achter, Harald Binder, Nadine Binder, Johannes Hertel",
+      "takeaway": "The paper introduces the similarity chain, a protocol where the analytical task steers similarity assessment to flag assumptions whose violation invalidates later checks unless remediation restores comparability.",
+      "brief": "The authors propose the similarity chain, a specification protocol designed to ensure that data integration workflows assess task-critical similarities rather than only convenient ones. The protocol flags assumptions that, if violated, invalidate subsequent checks unless a remediation step restores comparability between data sources.\n\nIn two plasmode studies, the authors injected known differences into real data and measured the resulting bias. They report that agreement-based checks missed differences shared by all sources, which caused the most bias, while the similarity chain caught every biasing difference recorded in documentation or coding. A pilot study indicates that unaided analysts often missed required checks. The listing does not establish specific quantitative bias magnitudes or statistical significance levels for these findings.\n\nResearchers integrating data from multiple sources, particularly those relying on external controls or cross-study synthesis, may find this protocol relevant for auditing their similarity assumptions. Practitioners using standard agreement-based checks without task-specific steering may want to verify whether their workflows account for shared source differences.",
+      "abstract": "Researchers often combine data from multiple sources, whether to build a model, synthesize evidence across studies, replicate findings, or borrow external controls. Each task implicitly relies on similarity assumptions between sources. Yet, workflows often assess the similarities that are convenient to measure, so task-critical dissimilarities go unnoticed. We introduce the similarity chain, a protocol in which the analytical task steers the similarity assessment and flags assumptions whose violation invalidates later checks unless a remediation restores comparability. In two plasmode studies, we injected known differences into real data and measured the bias each caused. Agreement-based checks missed differences shared by all sources, which caused the most bias. The chain caught every biasing difference that the documentation or coding recorded. Unaided analysts in a pilot often missed required checks. We release a task catalog, reference catalogs, and an AI agent skill that turns similarity assumptions into reportable artifacts for transparent, reproducible integration.",
+      "takeaways": [
+        "The object is a specification protocol, not a new statistical estimator or dataset, aimed at structuring how similarity is assessed in data integration workflows.",
+        "A visible limit is that the protocol’s effectiveness is demonstrated in plasmode studies with injected differences and a pilot with unaided analysts; generalizability to complex, undocumented real-world integrations is not established in the listing.",
+        "The artifact status includes a released task catalog, reference catalogs, and an AI agent skill, but no code repository is declared in the metadata."
+      ],
+      "plain": {
+        "reported": "The authors report that in two test scenarios where they added known errors to real data, their new method found every error that was written down in the records, while standard comparison methods missed errors that were present in all data sources.",
+        "brief": "The authors propose a new set of rules called the similarity chain. This rulebook helps researchers check if different data sources are similar enough to be combined. It focuses on the specific similarities needed for the research task, rather than just easy-to-measure similarities. If a key similarity is missing, the rulebook flags it and stops further analysis until the issue is fixed.\n\nThe authors tested this rulebook in two experiments where they deliberately added known differences to real data. They measured how much error each difference caused. They found that standard comparison methods missed differences that were present in all data sources, and these missed differences caused the largest errors. Their new rulebook caught every error that was recorded in the data documentation. In a small test with researchers not using the rulebook, many missed important checks. The listing does not provide specific numbers for how large the errors were.\n\nPeople who combine data from different places, such as to build a model or compare studies, might find this useful for checking their work. People who use standard comparison tools without checking for task-specific needs might want to see if their process handles shared data errors.",
+        "takeaways": [
+          "The main thing being offered is a set of rules for checking data similarity, not a new math formula or a new dataset.",
+          "A clear limitation is that the tests used known, added errors and a small group of researchers; it is not proven to work well on complex, messy real-world data where errors are not documented.",
+          "The authors say they are releasing a list of tasks, reference lists, and a tool for AI assistants, but they do not provide a link to the code in the metadata."
+        ]
+      },
+      "actions": [
+        "Verify the specific bias measurements and the definition of 'biasing difference' in the full PDF, as the abstract does not provide numerical values for the bias caused by missed differences.",
+        "Check the released task catalog and AI agent skill documentation to determine if the protocol requires manual remediation steps or if the agent skill automates the flagging and reporting process."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME",
+        "cs.SE",
+        "stat.AP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-03",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.02683"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-03"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.02697",
+      "arxivId": "2612.02697",
+      "url": "https://arxiv.org/abs/2612.02697",
+      "topic": "Engineering",
+      "reported": "The authors report that circuit simulations show the frequency-flat design reduces total electrical power consumption relative to conventional progressive element phasing at nominal PA bias.",
+      "metrics": [],
+      "title": "System-Level Time-Domain Modeling of Coupled Power Amplifier--Antenna Arrays Under Modulated Excitation",
+      "authors": "Bing Xue, Juha Ala-Laurinaho, Lauri Anttila, Anu Lehtovuori, Mikko Valkama, Ville Viikari",
+      "takeaway": "The paper presents a system-level time-domain model and full-link framework for design-stage analysis of coupled power amplifier--antenna arrays under modulated excitation.",
+      "brief": "The authors propose a system-level time-domain model and full-link framework for analyzing coupled power amplifier--antenna arrays under modulated excitation. The model incorporates PA nonlinearity, memory, bias-dependent DC power, and antenna mutual coupling, using machine learning surrogates to accelerate full-link calculations.\n\nThe authors benchmark the model against an independently solved transistor-level transient reference under identical conditions. Circuit simulations indicate that joint optimization of beamforming weights and PA biases reduces total electrical power consumption compared to conventional progressive element phasing at nominal PA bias. The listing does not specify quantitative error margins or computational speedup factors.\n\nResearchers working on coupled active array design-stage analysis or PA-antenna co-design may find the framework relevant. Those requiring verified transistor-level accuracy metrics or specific computational benchmarks should verify the full paper before relying on the reported reductions.",
+      "abstract": "This paper presents a system-level time-domain model and full-link framework for design-stage analysis of coupled power amplifier (PA)--antenna arrays under modulated excitation. The model includes PA nonlinearity and memory, bias-dependent DC power, and antenna mutual coupling. The directional effective isotropic radiated power (EIRP), error vector magnitude (EVM), and adjacent-channel leakage ratio (ACLR) are evaluated by using embedded-element patterns and recovered symbols. To accelerate full-link calculations, modulated load-pull data are used to train a parallel polynomial--temporal convolutional network for PA behavior and a compact network for DC power. The proposed model is benchmarked against an independently solved transistor-level transient reference under identical excitation, bias, and antenna-network conditions to quantify its predictive accuracy for design-stage analysis of coupled active arrays. {As a design example, beamforming weights and PA biases are jointly optimized to minimize electrical power under received-power, EVM, and ACLR constraints. Circuit simulations show that, relative to the conventional progressive element phasing for beam steering at the nominal PA bias, the frequency-flat design reduces total electrical power consumption and the frequency-selective design achieves an even greater reduction.",
+      "takeaways": [
+        "The object is a system-level time-domain model for coupled PA-antenna arrays that uses polynomial-temporal convolutional networks to approximate PA behavior and DC power.",
+        "A visible limit is that the listing reports power consumption reductions from circuit simulations but does not provide specific numerical values for the reduction magnitude or the accuracy of the surrogate models against the transistor-level reference.",
+        "The artifact status is not established in the listing; no code repository or dataset is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that circuit simulations show the frequency-flat design uses less total electrical power than the standard method for steering beams at the normal power amplifier setting.",
+        "brief": "The authors propose a computer model that simulates how power amplifiers and antenna arrays work together when sending modulated signals. The model accounts for the amplifier's non-linear behavior, memory effects, power usage, and how antennas interact with each other, using machine learning to speed up calculations.\n\nThe authors test their model against a detailed transistor-level simulation under the same conditions. Their simulations suggest that optimizing the beam steering weights and amplifier power settings together uses less electrical power than the standard method. The listing does not give specific numbers for how much power is saved or how accurate the model is.\n\nEngineers designing coupled antenna arrays or power amplifiers may find this useful. People who need exact accuracy numbers or speed benchmarks should check the full paper before using these results.",
+        "takeaways": [
+          "The tool is a computer model for power amplifiers and antennas that uses machine learning to predict behavior and power usage.",
+          "A limit is that the listing says power is reduced but does not say by how much or how accurate the model is compared to detailed simulations.",
+          "The listing does not say if code or data is available for download."
+        ]
+      },
+      "actions": [
+        "Verify the quantitative accuracy of the surrogate models against the transistor-level transient reference by examining the full paper's benchmarking results.",
+        "Check the full paper for specific numerical values of the electrical power consumption reduction and the computational speedup achieved by the machine learning surrogates."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-03",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.02697"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-03"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    },
+    {
+      "id": "2612.03343",
+      "arxivId": "2612.03343",
+      "url": "https://arxiv.org/abs/2612.03343",
+      "topic": "Health",
+      "reported": "The authors report that predictor-guided methods achieve mean normalized Wasserstein-1 distances of 27% to 30% across MRL, MFE, and GC content in MPRA, versus approximately 43% for classifier-free methods.",
+      "metrics": [
+        "27% to 30%",
+        "approximately 43%",
+        "$\\gamma$=1"
+      ],
+      "title": "HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design",
+      "authors": "Jae-Won Lee, Sang-Heon Lee, Seungjin Choi, Hyunjin Shin",
+      "takeaway": "The paper presents HydraFlow, a shared discrete-flow platform for conducting a controlled comparison of classifier-free and predictor-guided mechanisms for mRNA 5'UTR design.",
+      "brief": "The authors introduce HydraFlow, a discrete-flow platform built on the HydraRNA encoder, to compare three classifier-free and three predictor-guided guidance mechanisms for designing 5'UTRs with specific translational properties.\n\nThey report that predictor-guided methods achieve mean normalized Wasserstein-1 distances of 27% to 30% across MRL, MFE, and GC content in MPRA, compared to approximately 43% for classifier-free methods. An exact-posterior diagnostic indicates that Logit-CFG and DGM-post share the same ideal posterior at $\\gamma$=1, yet DGM-post learns a correction closer to the oracle. The listing does not establish whether these distributional improvements translate to functional validation in wet-lab assays.\n\nResearchers working on discrete generative models for RNA sequence design or evaluating guidance mechanisms for biological sequence generation may find the controlled comparison relevant. Those focused solely on wet-lab experimental validation without computational model comparison may find the scope limited.",
+      "abstract": "Designing 5'UTRs with desired translational properties requires searching a sequence space far larger than any assay can cover. Guided discrete generative models can steer samples toward a target property, but attaining the target does not establish that the samples resemble the sequences that naturally satisfy it. We present HydraFlow, a shared discrete-flow platform built on the RNA-pretrained HydraRNA encoder, and use it to conduct a controlled comparison of three classifier-free and three predictor-guided mechanisms for mRNA 5'UTR design. We test these methods on a 2D benchmark with a closed-form conditional and an MPRA library targeting mean ribosome load (MRL) and minimum free energy (MFE). An exact-posterior diagnostic shows that logit-level classifier-free guidance (Logit-CFG) and posterior-based discrete guidance matching (DGM-post) share the same ideal posterior at $\\gamma$=1, yet DGM-post learns a correction closer to the oracle. In MPRA, predictor-guided methods achieve mean normalized Wasserstein-1 distances of 27% to 30% across MRL, MFE, and GC content, versus approximately 43% for classifier-free methods. These results highlight differences in distributional fidelity and computational efficiency among guidance methods for 5'UTR generation.",
+      "takeaways": [
+        "The object is a controlled computational comparison of six distinct guidance mechanisms for 5'UTR generation using a shared discrete-flow platform.",
+        "A visible limit is that the evaluation relies on a 2D benchmark and an MPRA library, with no mention of in vivo functional validation or larger-scale sequence space coverage.",
+        "The artifact status is not established in the listing, as no code repository or data availability statement is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their predictor-guided methods produced sequences with an average distance of 27% to 30% from the target distribution for ribosome load, free energy, and GC content in a lab assay, while classifier-free methods had an average distance of about 43%.",
+        "brief": "The authors built a computer tool called HydraFlow to test six different ways of guiding an AI model to design the non-coding part of mRNA molecules that control how well they are translated into protein.\n\nThey found that the predictor-guided methods created sequences that were statistically closer to the desired target properties than the classifier-free methods, with distances of 27% to 30% versus 43% in a lab-based assay. They also noted that one specific method, DGM-post, learned a correction that was closer to the theoretical ideal than another method, Logit-CFG. The listing does not say if these computer-designed sequences were tested in living cells to see if they actually work as intended.\n\nPeople who design AI models for creating biological sequences or who study how to guide these models toward specific properties might find this comparison useful. People who only care about physical lab experiments and not the computer algorithms behind the design might find this less relevant.",
+        "takeaways": [
+          "The main focus is comparing six different computer algorithms for guiding an AI to design specific parts of mRNA molecules.",
+          "A clear limitation is that the tests were done on a small, specific set of sequences in a lab assay, and it is not known if these designs work in living organisms.",
+          "It is not stated in the listing whether the code or data used in the study is available for others to download and use."
+        ]
+      },
+      "actions": [
+        "Verify the specific MPRA library size and the exact definition of the 2D benchmark in the full PDF to assess the scope of the sequence space searched.",
+        "Check the full paper for details on the HydraRNA encoder pretraining data and the specific computational efficiency metrics compared among the six guidance methods."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-03",
+        "publishedOn": "2026-12-03",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.03343"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-03"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-03T15:55:53.865Z"
+      }
+    }
+  ]
+}
