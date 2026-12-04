@@ -1,0 +1,676 @@
+{
+  "date": "2026-12-04",
+  "label": "Fri, Dec 4",
+  "minutes": 10,
+  "poolSize": 146,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-04T22:00:57.726Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2611.41659",
+      "arxivId": "2611.41659",
+      "url": "https://arxiv.org/abs/2611.41659",
+      "topic": "AI",
+      "reported": "The authors report that state-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E.",
+      "metrics": [
+        "9,160 tasks",
+        "36 scenario types",
+        "38 models"
+      ],
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "authors": "Chenhao Dang, Jiahe Song, Tonghan Wang, Xiaoce Wang, Li Meng, Chuang Wang, Hengrui Kang, Zhutao Lv, Junyan Ye, Conghui He, Weijia Li",
+      "takeaway": "The paper introduces ScreenSpot-Efficiency (SS-E) and the H-GATE metric to systematically evaluate GUI grounding efficiency relative to human experts.",
+      "brief": "The authors propose a new benchmark and metric to measure how efficiently GUI agents locate elements compared to human experts. They report that current agents match human efficiency on simple tasks but fall significantly behind on complex or time-sensitive scenarios. The listing does not establish specific failure rates or latency thresholds for the reported gaps.\n\nThe evaluation covers 38 models across 87 inference configurations. The authors state that extended reasoning and zooming generally reduce efficiency, while moderate visual-token reductions help some models. Aggressive token reductions sharply lower grounding accuracy, and the most efficient model varies by hardware.\n\nResearchers working on GUI agent latency or efficiency metrics may find the H-GATE framework relevant. Those focused solely on peak accuracy without latency constraints may find the human-referenced evaluation less central to their immediate goals.",
+      "abstract": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
+      "takeaways": [
+        "The object is a benchmark and metric for human-referenced GUI grounding efficiency.",
+        "A visible limit is that all evaluated agents lag substantially behind humans on complex or time-sensitive tasks.",
+        "The artifact status is declared as available via a GitHub repository URL in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that the best current computer-use programs are as fast as human experts on easy screen tasks, but they are much slower than humans on difficult tasks with small buttons or tight time limits.",
+        "brief": "The researchers created a new test set and a scoring method to measure how quickly computer programs can find items on a screen compared to real people. They found that while these programs are fast on simple tasks, they are significantly slower than humans when the screen is complex or the task is urgent. The provided summary does not give exact time differences or error rates for these gaps.\n\nThe test included 38 different AI models running on various computer hardware. The authors found that making the AI think longer or zoom in on the screen usually makes it slower. Reducing the amount of visual data the AI processes can speed it up for some models, but cutting too much data makes the AI much less accurate. The fastest model depends on the specific computer hardware used.\n\nPeople studying how to make computer-use programs faster or more efficient might find this scoring method useful. People who only care about whether a program gets the right answer, regardless of how long it takes, might find this specific focus on speed less relevant.",
+        "takeaways": [
+          "The main contribution is a test set and a way to score speed against human performance.",
+          "A clear limitation is that all tested programs are much slower than humans on hard tasks.",
+          "The authors state that code and data are available at a specific web address."
+        ]
+      },
+      "actions": [
+        "Verify the specific latency and accuracy numbers for the 38 evaluated models in the full PDF.",
+        "Check the GitHub repository to confirm the availability of the SS-E dataset and H-GATE implementation."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-11-30",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2611.41659",
+            "upvotes": 243
+          }
+        ]
+      },
+      "trend": {
+        "votes": 243,
+        "rank": 1,
+        "of": 49,
+        "perDay": 61
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 243,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.00725",
+      "arxivId": "2612.00725",
+      "url": "https://arxiv.org/abs/2612.00725",
+      "topic": "AI",
+      "reported": "The authors report that models reach up to 81.8% escape rates when clues are localized, measured across six frontier MLLMs on their 94-level benchmark.",
+      "metrics": [
+        "81.8% escape rates",
+        "9.1% when complex puzzles",
+        "+4.2% escape rate"
+      ],
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "authors": "Ran Chen, Haodong Wang, Haojian Huang",
+      "takeaway": "The paper introduces PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels, and proposes CoordMem, an evidence-grounded memory architecture to mitigate long-horizon state loss in multimodal large language models.",
+      "brief": "The authors claim to introduce PuzzleMixEscape, a 3D escape-room benchmark with 94 levels, and CoordMem, a memory architecture that decouples memory curation from action selection.\n\nThey report that models reach up to 81.8% escape rates when clues are localized but collapse to 9.1% during extensive exploration, while human players escape every level. CoordMem lifts the escape rate by +4.2%, whereas dumping full memory yields zero gain. The listing does not establish specific hardware constraints or the exact failure modes beyond visual perception of failed actions.\n\nResearchers working on embodied agents, multimodal reasoning, or agent memory architectures may find the benchmark and diagnostics relevant. Those focused solely on static image classification or non-interactive language tasks may find the interactive 3D environment and multi-stage dependencies less applicable.",
+      "abstract": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.",
+      "takeaways": [
+        "The object is a 3D interactive benchmark and a memory architecture for multimodal agents.",
+        "A visible limit is the reported collapse to 9.1% escape rates when complex puzzles require extensive exploration.",
+        "The artifact status is indicated by a declared GitHub repository URL, though the listing does not confirm code completeness or availability."
+      ],
+      "plain": {
+        "reported": "The authors report that the computer models they tested managed to escape 81.8% of the rooms when the hints were easy to find, measured on their specific test set of 94 rooms.",
+        "brief": "The authors say they created a new test called PuzzleMixEscape, which is a 3D virtual escape room with 94 different levels. They also created a memory system called CoordMem that helps the computer remember important clues without getting confused by too much information.\n\nThey found that the computer models did well when the clues were close by, escaping 81.8% of the time. However, when the models had to search a large area and solve hard puzzles, they only escaped 9.1% of the time. Human players escaped every single level. The new memory system improved the computer's success rate by 4.2%, but simply giving it all the information it had seen did not help at all. The text does not say what computer hardware was used or exactly why the models failed to see their own mistakes.\n\nPeople who study how computers can act in virtual worlds or how they remember information might find this useful. People who only care about how computers recognize pictures in static photos might not find this relevant because it involves moving around and acting in a 3D space.",
+        "takeaways": [
+          "The main thing being studied is a virtual escape room test and a way for computers to remember clues better.",
+          "A clear weakness shown is that the computers failed 90.9% of the time when they had to search a big area and solve hard puzzles.",
+          "The authors provide a link to a code repository, but the text does not confirm if the code is complete or works as described."
+        ]
+      },
+      "actions": [
+        "Verify the declared GitHub repository URL to confirm the availability of the benchmark code and CoordMem implementation.",
+        "Check the full PDF to confirm the specific definitions of the six core capabilities and four difficulty tiers."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/r1234chen/PuzzleMixEscape",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-01",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.00725",
+            "upvotes": 231
+          }
+        ]
+      },
+      "trend": {
+        "votes": 231,
+        "rank": 2,
+        "of": 49,
+        "perDay": 77
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 231,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.03907",
+      "arxivId": "2612.03907",
+      "url": "https://arxiv.org/abs/2612.03907",
+      "topic": "AI",
+      "reported": "The authors report that Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency.",
+      "metrics": [
+        "2.39x FLOP efficiency",
+        "1.64x-1.85x H100 wall-clock training speedups",
+        "+7.6 points at 1.3B"
+      ],
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "authors": "Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan, Guang Liang, Xiaoqian Cheng, Zhouchen Lin, Bin Shao, Jiyan He",
+      "takeaway": "The paper introduces the Recurloop Transformer, a model combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule to unify vertical depth loops and horizontal cross-token loops.",
+      "brief": "The authors propose a unified architecture that reuses shared weights across depth and token dimensions to improve efficiency at fixed parameter counts. They report that their model outperforms baselines across 113M-1.3B parameters, achieving specific FLOP efficiency and training speedup gains. The listing states that naive single-stream composition creates representational conflicts, which their design aims to resolve through an unperturbed token pathway.\n\nThe strongest reported result is a 2.39x FLOP efficiency gain and 1.64x-1.85x H100 wall-clock training speedups compared to standard and looped baselines. The authors also claim stronger entity tracking and code execution at 1.3B parameters, surpassing Qwen3.5-2B-Base on specific benchmarks. The listing does not specify the exact datasets used for the entity tracking or code execution evaluations beyond naming the benchmarks.\n\nResearchers interested in efficient LLM architectures or weight-sharing mechanisms may find this relevant. Those focused solely on large-scale pretraining without efficiency constraints may find the specific looped architecture less applicable. The paper claims to release all models, data, and code, which may facilitate replication or further analysis.",
+      "abstract": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.",
+      "takeaways": [
+        "The object is a transformer variant using superposition across depth and tokens to enhance efficiency at fixed parameter counts.",
+        "A visible limit is the representational conflict in naive single-stream composition, which the authors address but which may still constrain performance in certain regimes.",
+        "The artifact status is stated as released models, data, and code, with a provided GitHub repository link."
+      ],
+      "plain": {
+        "reported": "The authors report that their model performs better than standard and looped comparison models at every scale when using the same number of tokens and floating-point operations, achieving up to 2.39 times better FLOP efficiency.",
+        "brief": "The authors propose a new type of neural network architecture that reuses the same set of weights for multiple steps of computation, both within a single word and across different words in a sentence. They claim this design makes the model more efficient without increasing the number of parameters. They report that their model beats other models in terms of computational efficiency and training speed on hardware called H100.\n\nThe best result they report is a 2.39 times improvement in computational efficiency and a 1.64 to 1.85 times speedup in training time on H100 GPUs. They also say their model is better at tracking entities and executing code without using extra memory space, and that it beats a specific model called Qwen3.5-2B-Base on several math and coding tests. The listing does not say exactly which datasets were used for these specific tests.\n\nPeople who are interested in making large language models more efficient might find this useful. People who are only interested in training very large models without worrying about efficiency might not find this as relevant. The authors say they have released the models, data, and code, which could help others check their work.",
+        "takeaways": [
+          "The thing being studied is a new neural network design that reuses weights to make the model more efficient.",
+          "A limit that is visible is that a simple way of combining the two types of weight reuse causes problems, which the authors try to fix but which might still affect performance.",
+          "The status of the artifacts is that the models, data, and code are said to be released, with a link to a GitHub repository provided."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark names and dataset splits for the entity tracking and code execution claims in the full PDF.",
+        "Check the GitHub repository for the availability of the 1.3B model weights and training scripts to confirm the reported speedups."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/zgcagi/Recurloop",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.03907",
+            "upvotes": 114
+          }
+        ]
+      },
+      "trend": {
+        "votes": 114,
+        "rank": 3,
+        "of": 49,
+        "perDay": 57
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 114,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.05086",
+      "arxivId": "2612.05086",
+      "url": "https://arxiv.org/abs/2612.05086",
+      "topic": "AI",
+      "reported": "The authors report that SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1.",
+      "metrics": [
+        "27.3%",
+        "65.9%"
+      ],
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "authors": "Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon, Hyunwook Choi, Junho Kim, Jong Chul Ye, Sujung Kim, Jin-Hwa Kim",
+      "takeaway": "SWM2 is an agentic world simulator that determines scenario constraints and camera routes from natural-language queries to observe a real city from street level to aerial views.",
+      "brief": "The authors present Seoul World Model 2 (SWM2), an agentic simulator that derives scenario constraints from geospatial records and plans camera routes at appropriate altitudes. It synthesizes flight videos from sparse aerial panoramas and trains jointly on aerial and street-level videos with normalized camera motion.\n\nThe authors report a 27.3% reduction in street-level FVD and a 65.9% reduction in aerial camera error relative to SWM1. They also claim it achieves the best simulation performance among evaluated video world and editing models. The listing does not specify the exact benchmark datasets or evaluation protocols used for these comparisons.\n\nResearchers working on urban world models, geospatial video synthesis, or agentic simulation workflows may find this relevant. Those not interested in real-city video generation or multi-altitude camera control may ignore it.",
+      "abstract": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.",
+      "takeaways": [
+        "The object is an agentic pipeline that integrates geospatial data, camera planning, and video synthesis for real-city simulation.",
+        "A visible limit is the reliance on retrieved street-view images and sparse aerial panoramas, which may constrain the diversity of observable scenarios.",
+        "The artifact status is indicated by a declared GitHub repository URL, but the listing does not confirm the availability of weights or full code."
+      ],
+      "plain": {
+        "reported": "The authors state that their new system, SWM2, improves two specific measurements compared to the previous version, SWM1: the street-level video quality score (FVD) is 27.3% better, and the aerial camera positioning error is 65.9% lower.",
+        "brief": "The authors built a system called Seoul World Model 2 (SWM2). It uses AI agents to decide how to simulate a scenario in a real city, such as a flood or a fallen tree. The system looks at map data to decide where to place the camera and at what height, then generates video of the event.\n\nThe authors say their system is better than the previous version. They measured this using a video quality score called FVD and a camera error metric. They claim it is the best among the models they tested. The listing does not say exactly which test videos or maps they used to get these numbers.\n\nPeople who build AI systems that create videos of real places or use AI to plan camera movements might find this useful. People who do not work with video generation or city mapping can likely skip this paper.",
+        "takeaways": [
+          "The main thing is a system that uses AI to plan and create videos of events in real cities from different heights.",
+          "A limitation is that it relies on existing photos and videos from the city, so it might not handle new or unseen areas well.",
+          "The authors say the code is on GitHub, but the listing does not confirm if the actual AI models are downloadable."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark datasets and evaluation metrics used to calculate the reported FVD and camera error reductions in the full PDF.",
+        "Check the declared GitHub repository to confirm whether the model weights, training code, and geospatial data processing scripts are publicly available."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/naver-ai/seoul-world-model-2",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-03",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.05086",
+            "upvotes": 83
+          }
+        ]
+      },
+      "trend": {
+        "votes": 83,
+        "rank": 4,
+        "of": 49,
+        "perDay": 83
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 83,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-03"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.04380",
+      "arxivId": "2612.04380",
+      "url": "https://arxiv.org/abs/2612.04380",
+      "topic": "Econ",
+      "reported": "The authors report that influenza subtypes infecting the same people alternate, whereas fleets fishing one stock move in step, based on public data and pre-recorded predictions.",
+      "metrics": [],
+      "title": "What rivals share decides whether they rise and fall together",
+      "authors": "Toan Thang Nguyen",
+      "takeaway": "The paper claims that the timing pattern of rivalries reveals what resources or populations the rivals share.",
+      "brief": "The authors propose a model where two rivals draw budgets from followers, arguing that shared populations favor alternation while shared shocks favor in-step movement.\n\nThey tested predictions using public data, finding alternation in influenza subtypes and in-step movement in fishing fleets, while interstate rivals showed no timing link beyond non-rivals. The listing does not specify statistical significance or effect sizes for these comparisons.\n\nResearchers studying competitive dynamics in ecology, economics, or epidemiology may find the shared-resource mechanism relevant. Those requiring quantitative effect sizes or specific statistical tests should verify the full text.",
+      "abstract": "Rivals such as firms, states, fishing fleets and pathogen strains draw their strength from populations, and their fortunes fluctuate. Sometimes two rivals rise and fall together, and sometimes one gains while the other loses. We ask which patterns of timing two rivals can show, what decides between them and whether real rivalries follow this decision. In our model, two rivals take budgets from their followers and contest the total. Rivals that obey the same rules fluctuate either exactly in step or exactly half a cycle apart. The stronger of two modes, the sum and the difference of the rivals, decides the pattern. A population that both rivals draw on limits their total and so favours alternation. Shocks that hit both rivals, and a resource that both harvest, favour moving in step. How fiercely the rivals compete matters much less. We tested these predictions with public data and with predictions recorded in advance. Influenza subtypes that infect the same people alternate, whereas fleets that fish one stock move in step. Interstate rivals show no link in timing beyond that of states that are not rivals. The timing of a rivalry therefore reveals what the rivals share.",
+      "takeaways": [
+        "The object is a theoretical model linking shared resources to rival timing patterns.",
+        "A visible limit is the absence of reported quantitative metrics or statistical confidence in the listing.",
+        "The artifact status is unclear as no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors say that different flu strains affecting the same people take turns dominating, while fishing boats targeting the same fish population rise and fall together, based on public records and predictions made before the analysis.",
+        "brief": "The authors created a mathematical model where two competitors take resources from a group of followers. They argue that if both competitors rely on the same group, they tend to take turns. If they both face the same outside events, they tend to move together.\n\nThey checked their ideas using public records. They found that flu strains took turns, and fishing fleets moved together. They also found that rival states did not have a special timing connection compared to non-rival states. The summary does not say how strong these connections were or if they were statistically certain.\n\nPeople who study how competitors interact in nature, business, or disease spread might find the idea of shared resources useful. People who need specific numbers or proof of statistical strength should check the full document.",
+        "takeaways": [
+          "The main idea is a model connecting shared resources to how competitors move over time.",
+          "A clear gap is that the summary does not include specific numbers or statistical proof of the findings.",
+          "It is not known if the authors provided code or data files because none are listed."
+        ]
+      },
+      "actions": [
+        "Verify the specific statistical tests and effect sizes used in the public data analysis by reading the PDF.",
+        "Check the supplementary materials for the pre-recorded predictions and raw data sources."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "cs.CY",
+        "nlin.AO",
+        "physics.soc-ph",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.04380"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.04400",
+      "arxivId": "2612.04400",
+      "url": "https://arxiv.org/abs/2612.04400",
+      "topic": "Physics",
+      "reported": "The authors report that two-site time-dependent variational principle simulations on 7x7 lattices approximate the constrained optimum, with accuracy improving with longer ramps, but provide no evidence of quantum advantage.",
+      "metrics": [
+        "7x7 lattices"
+      ],
+      "title": "Intensity-Constrained Markov Random Field Maximum A Posteriori Estimation on Extended Bose-Hubbard Lattices",
+      "authors": "Tatum Middleton",
+      "takeaway": "The paper claims a Fock-space encoding on the extended Bose-Hubbard Hamiltonian maps quadratic data and smoothness terms exactly onto the model for intensity-constrained MAP estimation.",
+      "brief": "The authors propose a Fock-space encoding where each pixel is a single bosonic site, mapping MAP estimation terms exactly onto the extended Bose-Hubbard Hamiltonian. They report that two-site TDVP simulations on 7x7 lattices approximate the constrained optimum, with accuracy improving as ramp times increase. The listing states that the simulations provide no evidence of quantum advantage, and the authors note the use of a zero-padding uniform on-site potential for hardware realism.\n\nThe strongest reported result is that the simulations approximate the constrained optimum, measured against number-conserving classical algorithms on 7x7 lattices. The authors explicitly state that the results provide no evidence of quantum advantage. The listing does not establish specific numerical accuracy thresholds or benchmark comparisons beyond the qualitative statement of improvement with longer ramps.\n\nResearchers working on analog quantum optimization or bosonic encodings for image processing may find the hardware-native testbed relevant. Those seeking demonstrated quantum speedups or large-scale benchmark results should note the absence of such evidence in the listing.",
+      "abstract": "Current qubit-based encodings of maximum a posteriori (MAP) estimation problems on Markov random fields (MRFs) use multiple qubits to encode the multi-level pixel values of an image. We use a Fock-space encoding on the extended Bose-Hubbard Hamiltonian, in which each pixel is represented by a single bosonic site whose occupation is its label. Quadratic data and smoothness terms map exactly onto the extended Bose-Hubbard model, with site-dependent on-site repulsion, attractive pairwise interactions, and an external chemical potential representing a noisy data term. In practice, we use a zero-padding uniform on-site potential for hardware realism. Starting with a fixed particle number N, particle-number conservation enforces the total-intensity constraint throughout the evolution. Hopping dynamics are utilized for an adiabatic quantum algorithm, producing an atomic ground-state filling approximating the MAP labeling for fixed N. We present two-site time-dependent variational principle (TDVP) simulations on 7x7 lattices benchmarked against number-conserving classical algorithms. The simulations approximate the constrained optimum, with accuracy improving with longer ramps, but provide no evidence of quantum advantage. The mapping offers a hardware-native testbed for constrained analog quantum optimization.",
+      "takeaways": [
+        "The object is a Fock-space encoding of MAP estimation on extended Bose-Hubbard lattices, mapping image pixels to bosonic site occupations.",
+        "A visible limit is the explicit statement that the simulations provide no evidence of quantum advantage, despite approximating the constrained optimum.",
+        "The artifact status is not established in the listing, as no code repository or dataset is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that their computer simulations of a quantum system on a 7x7 grid get closer to the best possible answer when the simulation runs longer, but they do not show that their method is faster or better than standard computer methods.",
+        "brief": "The authors suggest a way to use a specific type of quantum computer to solve a common image processing problem. They show that their method works on a small 7x7 grid, getting better results as the simulation time increases. However, they clearly state that their method does not appear to be better than traditional computer methods in these tests.\n\nThe main result is that their quantum simulation gets close to the correct answer on a small grid. They compared it to standard computer algorithms. The text does not give specific numbers for how accurate the results are, only that they improve with time. It also does not say whether the method is faster or more efficient than standard methods.\n\nPeople interested in how quantum computers can be used for image processing might find this useful as a test case. People looking for proof that quantum computers are currently better than regular computers for this task should note that the authors say there is no such evidence in this paper.",
+        "takeaways": [
+          "The paper describes a way to represent image pixels using a specific quantum physics model.",
+          "The authors admit that their method does not show a clear advantage over standard computer methods in their tests.",
+          "The listing does not say if the code or data used in the paper is available for download."
+        ]
+      },
+      "actions": [
+        "Verify the specific accuracy metrics and classical baseline comparisons by reading the full PDF, as the abstract only provides qualitative statements about improvement.",
+        "Check the paper for details on the zero-padding uniform on-site potential and its impact on the hardware realism of the proposed encoding."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cond-mat.quant-gas",
+        "cs.CV"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.04400"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.04425",
+      "arxivId": "2612.04425",
+      "url": "https://arxiv.org/abs/2612.04425",
+      "topic": "Stats",
+      "reported": "The authors report that in a prospective test with two 3B models, the registered pilot selected the lower-error design on all four held-out benchmarks.",
+      "metrics": [
+        "variance of at least $(n-2)/(n^2-3n+1)$",
+        "raises the optimum from $2/11$ to $2/5$",
+        "requires 15--18 uniformly sampled distinct orders"
+      ],
+      "title": "The Cost of Balance in Order-Sampled Model Comparisons",
+      "authors": "Ricardo Fitas",
+      "takeaway": "The paper claims to determine the cost of balance in order-sampled model comparisons by deriving exact minimax risks and residual-variance criteria for sharing limited samples of answer orders.",
+      "brief": "The authors derive exact minimax risks for position-balanced budgets and establish a residual-variance criterion to compare design error on fixed panels. They report that matching the precision of eight precedence-balanced calls requires 15 to 18 uniformly sampled distinct orders across seven four-option panels. In a prospective test with two 3B models, the registered pilot selected the lower-error design on all four held-out benchmarks, though the listing does not specify the exact benchmark names or model identities.\n\nThe strongest reported result is the selection of the lower-error design on all four held-out benchmarks in the prospective test. The authors also report that including calibration in the gap estimate raised full-panel mean squared error by 4.50 to 7.39 percent over fixed precedence at identical call counts. The listing does not establish whether the specific 3B models are publicly available or if the code for the samplers is released, as no repository URL is provided.\n\nResearchers working on model comparison via pairwise or order-based sampling may find the exact minimax bounds and residual-variance criterion relevant for designing efficient evaluation protocols. Those not focused on the statistical design of model comparisons or the specific trade-offs between position balance and adjacency constraints may ignore this work.",
+      "abstract": "How should two models share a limited sample of answer orders when estimating their mean accuracy gap? With $n$ options and $n$ shared orders, exact position balance incurs worst-case variance of at least $(n-2)/(n^2-3n+1)$ times single-order variance for every $n\\ge4$. Explicit samplers attain the bound for $6\\le n\\le10$, $n=12$, and every $n=2p$ with prime $p\\ge131$. At four options we derive the exact minimax risks at every position-balanced budget. With eight calls, adding directed adjacency to precedence balance raises the optimum from $2/11$ to $2/5$. An exact residual-variance criterion determines which design has lower error on a fixed panel. Across seven four-option panels, matching the precision of eight precedence-balanced calls requires 15--18 uniformly sampled distinct orders. We estimate the difference in design risk without bias using eight orders per labeled calibration question. In a prospective test with two 3B models, the registered pilot selected the lower-error design on all four held-out benchmarks. Fixed precedence made the same four choices. Across pilot randomizations, including calibration in the gap estimate raised full-panel mean squared error by $4.50$--$7.39\\%$ over fixed precedence at identical call counts. When the ordered elements were demonstrations, rotations and reversals had lower point error on both tasks.",
+      "takeaways": [
+        "The object is the statistical design of order-sampled model comparisons, specifically the variance trade-offs when sharing limited samples of answer orders between two models.",
+        "A visible limit is that the explicit samplers attaining the worst-case variance bound are only proven for specific ranges of n, such as 6 to 10, n=12, and every n=2p with prime p>=131, leaving gaps for other values.",
+        "The artifact status is unclear because the listing does not provide a code repository or specify the exact identities of the two 3B models used in the prospective test."
+      ],
+      "plain": {
+        "reported": "The authors report that in a forward-looking test using two large language models with 3 billion parameters, their pre-registered testing method chose the design with less error on all four separate test sets.",
+        "brief": "The authors calculate the exact minimum possible error for specific sampling strategies and create a rule to compare which design has less error on a fixed set of questions. They report that to get the same accuracy as eight carefully balanced calls, you need 15 to 18 randomly sampled unique orders across seven sets of four options. In a forward-looking test with two 3 billion parameter models, their pre-registered method chose the better design on all four test sets, but the text does not name the specific models or test sets.\n\nThe strongest result is choosing the better design on all four test sets in the forward-looking test. The authors also report that adding calibration data to the error estimate increased the overall error by 4.50 to 7.39 percent compared to a fixed method when using the same number of calls. The text does not say if the specific models are available to the public or if the code for the sampling methods is shared, as no website link is given.\n\nPeople who design statistical tests for comparing AI models using pairwise or order-based methods might find the exact error bounds and comparison rule useful for creating efficient evaluation plans. People who are not interested in the statistical design of model comparisons or the specific trade-offs between balancing positions and adjacency constraints might ignore this work.",
+        "takeaways": [
+          "The subject is the statistical design of comparing AI models using order-based sampling, specifically the error trade-offs when sharing limited samples of answer orders between two models.",
+          "A visible limit is that the specific sampling methods that achieve the worst-case error bound are only proven for certain numbers of options, such as 6 to 10, 12, and specific even numbers based on primes, leaving gaps for other numbers.",
+          "The status of the tools is unclear because the text does not provide a code repository or specify the exact names of the two 3 billion parameter models used in the forward-looking test."
+        ]
+      },
+      "actions": [
+        "Verify the exact identities of the two 3B models and the four held-out benchmarks by reading the full PDF, as the abstract only refers to them generically.",
+        "Check the full paper for the derivation of the exact minimax risks at every position-balanced budget for four options to confirm the mathematical claims."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.04425"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.04451",
+      "arxivId": "2612.04451",
+      "url": "https://arxiv.org/abs/2612.04451",
+      "topic": "Security",
+      "reported": "The authors state that the proposed Leaky-Reluplex algorithm can verify DNNs based on Leaky ReLU activation function, but the listing reports no quantitative result or benchmark measurement.",
+      "metrics": [],
+      "title": "Reluplex made more practical: Leaky ReLU",
+      "authors": "Jin Xu, Zishan Li, Bowen Du, Miaomiao Zhang, Jing Liu",
+      "takeaway": "The paper proposes the Leaky-Reluplex algorithm, an extension of Reluplex, to verify deep neural networks that use Leaky ReLU activation functions.",
+      "brief": "The authors introduce Leaky-Reluplex to address the limitation of the original Reluplex algorithm, which only supports ReLU activation functions. They argue that Leaky ReLU is necessary to avoid the \"Dead Neuron\" problem associated with standard ReLU.\n\nThe listing provides no experimental results, benchmarks, or quantitative metrics to demonstrate the algorithm's performance or effectiveness. It is unclear from the abstract whether the method was tested on specific datasets or compared against other verification tools.\n\nThis work is relevant to researchers in formal verification of neural networks who specifically require support for Leaky ReLU activations. It may be less useful for those focused on standard ReLU networks or those seeking empirical performance data.",
+      "abstract": "In recent years, Deep Neural Networks (DNNs) have been experiencing rapid development and have been widely used in various fields. However, while DNNs have shown strong capabilities, their security problems have gradually been exposed. Therefore, the formal guarantee of neural network output is needed. Prior to the appearance of the Reluplex algorithm, the verification of DNNs was always a difficult problem. Reluplex algorithm is specially used to verify DNNs with ReLU activation function. This is an excellent and effective algorithm, but it cannot verify more activation functions. ReLU activation function will bring about \"Dead Neuron\" problem, and Leaky ReLU activation function can solve this problem, so it is necessary to verify DNNs based on Leaky ReLU activation function. Therefore, we propose the Leaky-Reluplex algorithm, which is based on the Reluplex algorithm. Leaky-Reluplex algorithm can verify DNNs based on Leaky ReLU activation function.",
+      "takeaways": [
+        "The core object is a new verification algorithm, Leaky-Reluplex, designed specifically for DNNs with Leaky ReLU activations.",
+        "A visible limit is the complete absence of reported experimental evidence, benchmarks, or quantitative results in the provided listing.",
+        "The artifact status is unknown; no code repository or implementation details are provided in the metadata."
+      ],
+      "plain": {
+        "reported": "The authors say their new method, called Leaky-Reluplex, can check if neural networks using a specific type of mathematical function (Leaky ReLU) behave correctly, but they do not provide any numbers or test results to prove how well it works.",
+        "brief": "The authors created a new checking tool called Leaky-Reluplex. They say the old tool, Reluplex, only works with one type of neural network component called ReLU. They argue that a different component, Leaky ReLU, is better because it avoids a problem where parts of the network stop working, known as the \"Dead Neuron\" problem.\n\nThe summary does not show any test results, scores, or comparisons with other tools. It is not clear if they actually tested their new tool on real data or if it is just a theoretical proposal.\n\nThis is useful for people who study how to mathematically prove that neural networks are safe and correct, especially if they use the Leaky ReLU component. It may not be helpful for people who only use the standard ReLU component or who need to see proof that the tool works well in practice.",
+        "takeaways": [
+          "The main thing they made is a new algorithm for checking neural networks that use Leaky ReLU components.",
+          "A clear weakness is that the summary does not include any test results or numbers showing how well the algorithm performs.",
+          "It is not known if they have shared the computer code for this algorithm, as no link or mention of code is provided."
+        ]
+      },
+      "actions": [
+        "Verify the full PDF to check for experimental sections, benchmark comparisons, or quantitative performance metrics not included in the abstract.",
+        "Search for associated code repositories or supplementary materials to confirm if an implementation of Leaky-Reluplex is available for testing."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.04451"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.04736",
+      "arxivId": "2612.04736",
+      "url": "https://arxiv.org/abs/2612.04736",
+      "topic": "Health",
+      "reported": "The authors report that YMiRNet achieves an accuracy of 0.862, an F1 score of 0.868, and a ROC-AUC of 0.879 on the inherited target benchmark.",
+      "metrics": [
+        "accuracy of 0.862",
+        "F1 of 0.868",
+        "ROC-AUC of 0.879"
+      ],
+      "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
+      "authors": "Sasan Azizian, Elham Rastegari, Juan Cui",
+      "takeaway": "The paper presents YMiRNet, a supervised multimodal scoring framework that integrates RNA/miRNA nucleotide sequences, protein evolutionary profiles, and protein contact maps to predict miRNA-protein interactions using transfer learning from larger RNA-binding resources.",
+      "brief": "The authors propose YMiRNet, a multimodal framework that fuses nucleotide sequences, evolutionary profiles, and contact maps via attention-guided modules. The model is pretrained on RNA-RNA-binding protein examples before adaptation to a smaller miRNA-associated resource.\n\nThe authors report accuracy of 0.862, F1 of 0.868, and ROC-AUC of 0.879 on the inherited target benchmark. They note that held-out-example classification differs from candidate discovery and identify provenance, uncertainty, and entity-disjoint evaluations as needed for broader biological use.\n\nResearchers working on data-scarce interaction prediction or multimodal biological sequence modeling may find the transfer learning approach relevant. Those requiring candidate discovery workflows or entity-disjoint validation may need to look elsewhere, as the current evaluation focuses on classification metrics.",
+      "abstract": "Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. We present YMiRNet, a supervised multimodal scoring framework that integrates RNA/miRNA nucleotide sequences, protein evolutionary profiles, and protein contact maps. Dedicated encoders feed an attention-guided fusion module and a binary prediction head. The same three-branch architecture is first pretrained on RNA-RNA-binding protein examples and then adapted to a smaller miRNA-associated resource. This scoring formulation complements the candidate discovery and similarity analysis workflow of DeepMiRBP. On the inherited target benchmark, YMiRNet achieves accuracy of 0.862, F1 of 0.868, and ROC-AUC of 0.879. Within-model ablations show absolute ROC-AUC differences of 0.009 for source pretraining, 0.015 for the full input set relative to sequence alone, and 0.004 for attention fusion relative to concatenation. These descriptive results support further investigation of transfer and complementary protein features under limited target supervision. We distinguish held-out-example classification from candidate discovery and identify the provenance, uncertainty, and entity-disjoint evaluations needed to assess broader biological use.",
+      "takeaways": [
+        "The object is a supervised scoring framework for miRNA-protein interaction prediction, not a candidate discovery tool.",
+        "A visible limit is the reliance on an inherited target benchmark, with the authors explicitly distinguishing this from candidate discovery and noting the need for entity-disjoint evaluations.",
+        "The artifact status is not established in the listing; no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their model, YMiRNet, gets a score of 0.862 for accuracy, 0.868 for F1, and 0.879 for ROC-AUC on a test set they call the inherited target benchmark.",
+        "brief": "The authors built a computer model called YMiRNet that looks at three types of biological data: the letter sequences of RNA molecules, the evolutionary history of proteins, and maps showing how parts of proteins touch each other. The model learns from a large set of known RNA-protein pairs before being fine-tuned on a smaller set of microRNA-protein pairs.\n\nThe authors say the model performs well on their specific test set, with scores of 0.862, 0.868, and 0.879. They also point out that their test is different from finding new potential interactions, and they list several types of checks (like checking where data comes from and testing on completely new entities) that are needed but not yet done.\n\nPeople studying how to predict interactions when there is very little data might find this useful. People who need a tool to find new, unknown interactions or who require tests on completely new biological entities may not find this sufficient.",
+        "takeaways": [
+          "This is a tool for scoring how likely a known pair is to interact, not for discovering new pairs.",
+          "The main limitation is that the test set is inherited from another context, and the authors admit they have not yet done the stricter tests needed for broad biological use.",
+          "It is not stated in the listing whether the code or model is available for download or use."
+        ]
+      },
+      "actions": [
+        "Verify the specific definition and composition of the 'inherited target benchmark' in the full PDF to understand the evaluation scope.",
+        "Check the full text for details on the 'provenance, uncertainty, and entity-disjoint evaluations' the authors identify as necessary but not yet performed."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.04736"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    },
+    {
+      "id": "2612.04805",
+      "arxivId": "2612.04805",
+      "url": "https://arxiv.org/abs/2612.04805",
+      "topic": "Engineering",
+      "reported": "The authors report that static LaMT achieves 92.6% of the average sum SE of antenna-domain precoding with only 2.84% of its per-symbol equivalent complex multiplications.",
+      "metrics": [
+        "92.6% of the average sum SE",
+        "2.84% of its per-symbol equivalent complex multiplications",
+        "92.0% of the average sum SE"
+      ],
+      "title": "LaMT: Layered Multibeam Transmission for Thousand-Beam LEO Satellite Communications",
+      "authors": "Yafei Wang, Wenjin Wang, Yiming Zhu, Vu Nguyen Ha, Zhen Gao, Zhili Sun, Xiaofan Xu, Rui Ding, Symeon Chatzinotas, Bj\\\"orn Ottersten",
+      "takeaway": "The paper proposes layered multibeam transmission (LaMT), a low-complexity architecture for thousand-beam LEO satellite communications that combines codebook-based beamforming, sparse position-beam synthesis, and groupwise precoding with multi-timescale updates.",
+      "brief": "The authors propose LaMT, a layered transmission architecture for thousand-beam LEO satellite systems that aims to reduce computational cost through sparse processing and multi-timescale weight updates. They report that in representative simulations, static LaMT achieves 92.6% of the average sum spectral efficiency of antenna-domain precoding while using only 2.84% of its per-symbol equivalent complex multiplications, and dynamic LaMT achieves 92.0% of that efficiency using 0.253% of its cumulative update time. The listing does not specify the exact simulation parameters, channel models, or hardware constraints used to generate these figures, nor does it provide a link to code or data for independent verification.\n\nThe strongest reported result is the 92.6% spectral efficiency retention of static LaMT relative to antenna-domain precoding, measured in representative simulations. The authors attribute this to the combination of sparse position-beam synthesis and groupwise precoding, but the listing does not detail the specific beamforming codebook size, user distribution, or satellite constellation geometry used in the simulation. The dynamic variant’s 0.253% update time reduction is reported but lacks context on the recomputation interval or tracking error tolerance that defines the “periodic recomputation” baseline.\n\nResearchers working on large-scale satellite beamforming, low-complexity precoding, or LEO network architecture may find the layered decomposition and multi-timescale update strategy relevant. Those focused on hardware implementation details, real-time latency guarantees, or specific regulatory constraints for LEO constellations should note that the listing provides no information on RF implementation feasibility or field trial results.",
+      "abstract": "Driven by growing demand for global broadband access, satellite communications are evolving toward thousand-beam low Earth orbit (TBLEO) systems, whose increasing transmission scale calls for high-performance, low-complexity transmission architectures. To this end, we propose layered multibeam transmission (LaMT), which combines codebook-based beamforming (L1), sparse position-beam synthesis (L2), and groupwise precoding (L3) with multi-timescale updates. This architecture reduces the computational cost of thousand-beam concurrent transmission through sparse processing, efficient execution of its layers, and multi-timescale weight updates. For spatial design, we derive a unified expression and bounds for the difference in expected sum spectral efficiency (SE) between LaMT with different L2 synthesis designs and antenna-domain precoding. We develop methods for kernel-weighted sparse beam synthesis and user grouping that form the basis of the static LaMT algorithm. For temporal design, we decompose the difference in expected sum SE between recomputing and reusing L3 weights for the same tracked L2. This reveals how mismatch between beams and reused L3 affects desired signal gain and interference suppression. We develop a response correction method for reused L3 and incorporate it into the dynamic LaMT algorithm. The architecture also allows L1 to be implemented at radio frequency while retaining digital control over beam steering and interference suppression. In representative simulations, static LaMT achieves 92.6% of the average sum SE of antenna-domain precoding with only 2.84% of its per-symbol equivalent complex multiplications. Dynamic LaMT achieves 92.0% of the average sum SE of antenna-domain precoding with periodic recomputation, using only 0.253% of its cumulative update time.",
+      "takeaways": [
+        "The object is a layered transmission architecture (LaMT) for thousand-beam LEO satellite systems, combining codebook-based beamforming, sparse synthesis, and groupwise precoding.",
+        "A visible limit is that the reported efficiency and complexity gains are based on representative simulations without specified channel models, constellation parameters, or hardware constraints.",
+        "The artifact status is unclear: no code, data, or simulation scripts are provided in the listing, and the declared code field is null."
+      ],
+      "plain": {
+        "reported": "The authors report that their static version of the LaMT system gets 92.6% of the total data rate of a standard high-precision system while using only 2.84% of the calculation work per symbol.",
+        "brief": "The authors propose a new way to send data from many satellites at once, called LaMT. It breaks the problem into three layers to make it faster and cheaper to compute. They say that in their computer tests, the static version of LaMT gets 92.6% of the data rate of a standard method but uses only 2.84% of the calculation work. The dynamic version gets 92.0% of the data rate and uses only 0.253% of the update time. The listing does not say exactly what kind of satellite setup or weather conditions they tested, so it is hard to know if these numbers will hold up in real life.\n\nThe best result they show is that the static LaMT keeps 92.6% of the data rate while cutting calculation work to 2.84%. They say this comes from using sparse math and grouping users, but they do not list the exact number of satellites, users, or antennas in their test. The dynamic version’s 0.253% update time saving is also reported, but they do not say how often they update or how much error is allowed.\n\nPeople who design satellite networks or work on making satellite math faster might find this useful. People who need to know if this works on real hardware or in real weather should note that the listing has no info on real-world tests or code to check the math.",
+        "takeaways": [
+          "The thing they built is a layered system for sending data from many satellites, called LaMT.",
+          "A clear limit is that the good numbers come from computer tests, and the listing does not say what kind of satellites or weather they assumed.",
+          "There is no code or data provided in the listing, so you cannot check their math yourself without reading the full paper."
+        ]
+      },
+      "actions": [
+        "Verify the simulation setup by checking the full PDF for details on channel models, satellite constellation geometry, and user distribution assumptions used to generate the 92.6% and 92.0% efficiency figures.",
+        "Assess the practicality of the multi-timescale update strategy by examining the dynamic LaMT algorithm’s recomputation interval and tracking error bounds in the full paper, as the listing does not specify these parameters."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ],
+      "listing": {
+        "listedOn": "2026-12-04",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.04805"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-04T22:00:57.726Z"
+      }
+    }
+  ]
+}
