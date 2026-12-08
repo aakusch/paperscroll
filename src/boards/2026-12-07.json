@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-07",
+  "label": "Mon, Dec 7",
+  "minutes": 10,
+  "poolSize": 134,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-08T03:03:17.222Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.04464",
+      "arxivId": "2612.04464",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "topic": "AI",
+      "reported": "The authors report that Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4% across 18 frontier models.",
+      "metrics": [
+        "56 simulated company environments",
+        "69.6% of workdays",
+        "55.4%"
+      ],
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "authors": "Yingpeng Ma, Yifei Leng, Yixin Huang, Yurun Chen, Chiyu Song, Shudong Liu, Jianing Zhao, Pu Shi, Xinyi Yang, Yafu Li, Jianhao Yan, Yun Luo, Dehan Kong, Derek F. Wong",
+      "takeaway": "The paper introduces ORGWorld, a benchmark of 56 simulated company environments designed to test AI agents' ability to perform full-day organizational work.",
+      "brief": "The authors propose ORGWorld, a benchmark consisting of 56 simulated company environments where agents must manage a nine-hour workday involving nine business systems and 15 simulated colleagues. Each scenario requires agents to infer obligations, reprioritize tasks, and coordinate with colleagues under time constraints to complete cross-department projects.\n\nThe authors report that Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. A workday is considered solved only when all required responsibilities are completed and no prohibited actions occur. The listing does not specify the specific failure modes or qualitative reasons behind the lower performance of the remaining models.\n\nResearchers evaluating agent reliability in complex, multi-step organizational workflows may find this benchmark relevant. Those focused on single-task or isolated tool-use capabilities may find the scope of full-day organizational coordination less directly applicable to their specific evaluation needs.",
+      "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.",
+      "takeaways": [
+        "The benchmark targets the specific object of autonomous organizational work, requiring agents to maintain progress across dependent steps and new events.",
+        "A visible limit is that the benchmark relies on simulated environments and programmatic verification, which may not capture all nuances of real-world organizational dynamics.",
+        "The artifact status is established by the provided GitHub repository URL, indicating the benchmark is available for external use."
+      ],
+      "plain": {
+        "reported": "The authors report that the AI model Claude Fable 5.2 successfully completed 69.6% of the simulated workdays, and Gemini 4 Carbon completed 55.4%, when tested across 18 different AI models.",
+        "brief": "The authors created a test called ORGWorld that simulates 56 different company settings. In each setting, an AI agent must work a full nine-hour day, using nine different business software systems and interacting with 15 simulated coworkers. The agent must handle routine tasks and a larger project that requires help from these simulated coworkers, all while following company rules and managing changing priorities.\n\nThe authors found that the best-performing AI model, Claude Fable 5.2, finished 69.6% of the workdays correctly, and Gemini 4 Carbon finished 55.4%. Thirteen other models finished less than 20% of the workdays. A workday is only counted as successful if the agent finishes all required tasks and does not do anything forbidden. The provided text does not explain exactly why the other models failed or what specific mistakes they made.\n\nPeople who study how well AI can handle complex, long-term jobs in a business setting might find this useful. People who only care about how AI handles simple, single-step tasks might not find this specific test very relevant to their work.",
+        "takeaways": [
+          "The test focuses on whether AI can handle a full day of office work, including coordinating with others and following rules.",
+          "One limitation is that the test uses simulated companies and automated checks, which might not perfectly match how real companies operate.",
+          "The authors have made the test available online at a specific website address, so others can use it."
+        ]
+      },
+      "actions": [
+        "Verify the specific definitions of 'prohibited actions' and 'temporal constraints' in the PDF to understand the strictness of the success criteria.",
+        "Inspect the GitHub repository to confirm the availability of the 56 simulated environments and the programmatic verification scripts."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/SecondAct-AI/ORGWorld",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-02",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.04464",
+            "upvotes": 75
+          }
+        ]
+      },
+      "trend": {
+        "votes": 75,
+        "rank": 1,
+        "of": 44,
+        "perDay": 15
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 75,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-02"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.07395",
+      "arxivId": "2612.07395",
+      "url": "https://arxiv.org/abs/2612.07395",
+      "topic": "AI",
+      "reported": "The authors report that MiniMax Sparse Attention 2 reduces per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+      "metrics": [
+        "4 times",
+        "4.48 times",
+        "8.00 times"
+      ],
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "authors": "Xunhao Lai, Vito Zhang, Yufeng Yang, Weiqi Xu, Xiaoyu He, Xiaolong Li, Yanxi Wu, Haichao Zhu, Qingliang Zhang, Da Chen, Zihang Ma, Xingyi Han, Yulong Ao, Songquan Zhu, Jinkai Hu, Zhaowu Pan, Zekun Li, Jiayao Li, Ziyao Ren, Simin Xiong, Jingkai Zhou, Haohai Sun, Pengyu Zhao",
+      "takeaway": "The paper presents MiniMax Sparse Attention 2, a hardware-co-designed sparse attention mechanism intended to improve long-context modeling efficiency at frontier scale.",
+      "brief": "The authors claim that MiniMax Sparse Attention 2 (MSA2) is co-designed with modern GPU hardware constraints to address the gap between theoretical FLOP reductions and realized end-to-end speedups in sparse attention.\n\nThey report that MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding, respectively. The listing does not specify the exact benchmark tasks or model sizes used to generate these throughput and cache reduction figures.\n\nResearchers working on efficient long-context inference, kernel optimization, or sparse attention architectures may find the hardware-specific design choices relevant. Those focused solely on theoretical algorithmic complexity without hardware implementation details may find the specific GPU orchestration and kernel engineering less directly applicable.",
+      "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+      "takeaways": [
+        "The object is a specific sparse attention architecture, MSA2, integrated into the MiniMax-M4 model, featuring a Main Branch with shared-KV MQA and an Index Branch with learned softmax pooling.",
+        "A visible limit is that the reported speedups and cache reductions are specific to the MiniMax-M3 and MSA baselines and the FP8 precision setting, with no generalization to other model families or precision formats stated in the abstract.",
+        "The artifact status is not established in the listing; no code repository or model weights are declared, and the paper describes a system deployed in MiniMax-M4."
+      ],
+      "plain": {
+        "reported": "The authors state that their new attention method, MSA2, uses 4 times less memory for storing context information compared to the previous MiniMax-M3 model, and runs 4.48 times faster during the initial processing phase and 8.00 times faster during the generation phase when using 8-bit precision, compared to the older ",
+        "brief": "The authors say their new method, MSA2, is built specifically to work well with modern graphics processing units (GPUs) because simply reducing the math steps does not always make the whole system faster.\n\nThey say MSA2 uses 4 times less memory for context storage than the previous model and is 4.48 times faster in the first stage and 8.00 times faster in the second stage when using 8-bit numbers. The summary does not say which specific tests or model sizes were used to get these numbers.\n\nPeople who build fast AI systems for long texts or optimize computer code for GPUs might find this useful. People who only care about the math theory of attention without the computer engineering details might not find it as useful.",
+        "takeaways": [
+          "The thing being described is a specific way of processing text called MSA2, which is part of the MiniMax-M4 AI model. It has two parts: one that handles the main data and one that helps find the most important data quickly.",
+          "A clear limitation is that the speed and memory savings are only proven against two specific older models (MiniMax-M3 and MSA) and only when using 8-bit numbers. It is not known if it works this well with other models or number formats.",
+          "It is not known if the code or the model itself is available for download because the listing does not provide a link or confirm public release."
+        ]
+      },
+      "actions": [
+        "Verify the specific hardware platforms (GPU models) and memory configurations used to measure the 4.48x and 8.00x TFLOP/s improvements in the full PDF.",
+        "Check the full paper for the definition of the 'sparse attention TFLOP/s' metric to confirm whether it measures theoretical peak or realized throughput under specific batch and sequence length conditions."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.07395",
+            "upvotes": 50
+          }
+        ]
+      },
+      "trend": {
+        "votes": 50,
+        "rank": 2,
+        "of": 44,
+        "perDay": 17
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 50,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.07890",
+      "arxivId": "2612.07890",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "topic": "AI",
+      "reported": "The authors report that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency on CodeVid-Bench and a public benchmark.",
+      "metrics": [],
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "authors": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
+      "takeaway": "The paper proposes CodeV, a framework coupling code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis to achieve fine-grained directorial control.",
+      "brief": "The authors claim CodeV addresses limitations in complex, compositional video constraints by using hierarchical agent orchestration and a generalized proxy renderer.\n\nThey report performance gains on CodeVid-Bench and a public benchmark, but the listing provides no specific quantitative scores, error rates, or statistical significance measures to verify the magnitude of these improvements.\n\nResearchers working on controllable video generation or agentic coding for 3D content creation may find the framework relevant, while those requiring immediate quantitative benchmarks for specific hardware constraints may need to consult the full text.",
+      "abstract": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.",
+      "takeaways": [
+        "The object is a framework named CodeV that integrates code-driven proxy generation with diffusion models for video synthesis.",
+        "A visible limit is the absence of specific numerical metrics in the abstract, leaving the exact degree of performance improvement unspecified.",
+        "The artifact status is indicated by a declared GitHub repository URL, though the listing does not confirm the availability of weights, data, or executable code."
+      ],
+      "plain": {
+        "reported": "The authors state that their system, CodeV, performs better than current free video creation tools and works as well as top paid tools when tested on their new test set and a public test set, specifically regarding how well it follows complex instructions, moves realistically, and keeps scenes consistent.",
+        "brief": "The authors say their system, CodeV, helps create videos that follow very specific and complex instructions by using computer code to plan the video before generating the actual images.\n\nThey say their system works better than other free systems and is similar to top paid systems, but they do not give specific numbers in this summary to show exactly how much better it is.\n\nPeople who make videos using AI or who build systems that use code to create 3D content might find this useful, but people who need exact numbers to decide if it works on their specific computer should read the full paper.",
+        "takeaways": [
+          "The thing being described is a system called CodeV that uses code to plan videos and then uses AI to make the final video.",
+          "A clear limitation is that the summary does not include specific numbers showing how much better the system is compared to others.",
+          "The status of the downloadable files is unclear because a website link is provided, but it is not confirmed if the actual code and data are available there."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative results and benchmark details by reading the full PDF, as the abstract lacks numerical data.",
+        "Check the declared GitHub repository to confirm the availability of code, models, and the CodeVid-Bench dataset."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/robingg1/CodeV",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-04",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.07890",
+            "upvotes": 40
+          }
+        ]
+      },
+      "trend": {
+        "votes": 40,
+        "rank": 3,
+        "of": 44,
+        "perDay": 13
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 40,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-04"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2611.35062",
+      "arxivId": "2611.35062",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "topic": "AI",
+      "reported": "The authors state that Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
+      "metrics": [],
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "authors": "Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang, Mingchen Li, Xuyi Yang, Hohin Kwan, Shiqin Hou, Yudi Xie, Siyu Huang, Xuhuan Shen, Eddy Chen, Lvmin Zhang, Anyi Rao",
+      "takeaway": "The paper presents Zoooo-WM, a system designed to sustain persistent, evolving virtual societies where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence.",
+      "brief": "The authors propose Zoooo-WM to model social worlds with long-horizon evolution, explicit state control, and multi-agent interaction. They claim this enables emergent storytelling, cinematic visual quality, and playability for applications in filmmaking, games, and interactive cinema.\n\nThe listing describes the intended capabilities and application domains but provides no quantitative benchmarks, specific experimental results, or measured performance metrics. It does not establish whether the system achieves the stated goals or how it compares to existing methods.\n\nResearchers interested in generative social simulation, interactive narrative systems, or multi-agent world models may find the architectural description relevant. Those requiring empirical validation of social dynamics or cinematic quality metrics should note the absence of reported data.",
+      "abstract": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
+      "takeaways": [
+        "The object is a social world model system named Zoooo-WM focused on persistent virtual societies and emergent storytelling.",
+        "The visible limit is the complete absence of quantitative results, benchmarks, or experimental evidence in the provided abstract.",
+        "The artifact status is unknown; no code, dataset, or repository link is declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors state that their system, Zoooo-WM, is useful for making movies with character stories, creating games with social interactions, and making interactive movies where viewers can change the plot.",
+        "brief": "The authors suggest a computer system called Zoooo-WM that creates ongoing virtual societies. In these societies, computer-controlled characters live, make friends, and create stories that humans can watch, join, or change. The system is said to have three main features: it can handle long-term social changes, it allows users to control specific states, and it lets multiple agents interact.\n\nThe text describes what the system is supposed to do and where it could be used, such as in film production or video games. However, it does not provide any numbers, test results, or measurements to prove that the system actually works well or is better than other systems. It does not say if the stories are good or if the visuals are high quality based on data.\n\nPeople who study how computers can simulate social groups or create interactive stories might find the description of the system's design interesting. People who need proof that the system works effectively, such as through test scores or user feedback data, should note that this information is missing from the summary.",
+        "takeaways": [
+          "The subject is a computer system called Zoooo-WM that tries to create ongoing virtual societies with stories.",
+          "The clear limitation is that the summary has no numbers, tests, or proof that the system works as claimed.",
+          "It is not known if the computer code or data for this system is available to the public because no links are provided."
+        ]
+      },
+      "actions": [
+        "Verify the full PDF to check for any experimental sections, user studies, or quantitative evaluations not summarized in the abstract.",
+        "Search for associated repositories or supplementary materials to determine if code or data for Zoooo-WM is publicly available."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-11-25",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2611.35062",
+            "upvotes": 31
+          }
+        ]
+      },
+      "trend": {
+        "votes": 31,
+        "rank": 4,
+        "of": 44,
+        "perDay": 3
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 31,
+          "sourceCount": 1,
+          "publishedOn": "2026-11-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.06325",
+      "arxivId": "2612.06325",
+      "url": "https://arxiv.org/abs/2612.06325",
+      "topic": "Physics",
+      "reported": "The authors report that their refinements to the classical and quantum layers are complementary and can jointly yield tighter high-probability generalization bounds, measured on a Bell-augmented QNN selection example on real data and a multi-tier randomized-reveal channel.",
+      "metrics": [],
+      "title": "New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage",
+      "authors": "Zihe Zhou, Chun Hei Michael Shiu, Yanxiao Liu",
+      "takeaway": "The paper claims to provide new single-draw, high-probability generalization guarantees for learning from classical-quantum data by refining both the outer classical change-of-measure step and the inner quantum reference-tail bound.",
+      "brief": "The authors propose a two-layer analysis for quantum learning generalization, refining the outer classical step using f-divergences and the inner quantum step using a loss-sensitive quantum correction.\n\nThey evaluate these refinements on a Bell-augmented QNN selection example on real data and a multi-tier randomized-reveal channel, reporting that the improvements are complementary and yield tighter bounds. The listing does not specify the magnitude of the tightening or provide numerical comparisons against prior baselines.\n\nResearchers working on quantum machine learning theory and generalization bounds may find the specific divergence-based refinements relevant. Those seeking empirical benchmarks with explicit performance metrics may find the listing insufficient.",
+      "abstract": "We study single-draw, high-probability generalization guarantees for learning from classical-quantum data, following the framework of Caro et al. and Warsi et al. The analysis naturally separates into two layers: an inner quantum reference-tail bound, which accounts for quantum-state dependence in the loss, and an outer classical change-of-measure step, which accounts for the dependence between the training sample and the learned hypothesis. We refine both layers. For the outer layer, we apply data processing to the indicator of the bad-generalization event, yielding bounds based on general $f$-divergences, including hockey-stick divergence, as well as Sibson-R\\'enyi information and maximal leakage. For the inner layer, we develop a loss-sensitive quantum correction based on quantum hockey-stick divergence to obtain a sharper reference tail. We evaluate the two refinements, separately and jointly, using a Bell-augmented QNN selection example on real data and a multi-tier randomized-reveal channel, both with a nonzero quantum correction. The results demonstrate that improvements to the classical and quantum layers are complementary and can jointly yield tighter high-probability generalization bounds.",
+      "takeaways": [
+        "The object is a theoretical framework for high-probability generalization bounds in classical-quantum learning, specifically targeting single-draw scenarios.",
+        "A visible limit is the absence of quantitative metrics in the abstract, leaving the practical impact of the 'tighter' bounds unverified by the listing.",
+        "The artifact status is unclear as no code or data repository is declared, and the 'real data' used for the QNN example is not identified."
+      ],
+      "plain": {
+        "reported": "The authors state that their mathematical improvements to the classical and quantum parts of their analysis work together to produce stricter safety guarantees for model performance, which they tested on a specific quantum neural network task using real-world data and a simulated communication channel.",
+        "brief": "The authors created a new mathematical method to predict how well a quantum machine learning model will perform on new data. They improved two parts of the prediction: the part dealing with classical data and the part dealing with quantum states.\n\nThey tested this method on a quantum neural network task using real data and a simulated channel. They say the two improvements work well together to make the predictions more accurate. The summary does not say how much more accurate the predictions are or how they compare to older methods.\n\nPeople studying the math behind quantum machine learning might find this useful. People looking for specific performance numbers or code to run might need to look at the full paper.",
+        "takeaways": [
+          "The paper focuses on the mathematical theory of how well quantum machine learning models generalize to new data.",
+          "The summary does not include specific numbers showing how much better the new method is than old methods.",
+          "It is not clear if the code or data used in the study is available to the public, as no links are provided."
+        ]
+      },
+      "actions": [
+        "Verify the specific datasets and baseline comparisons in the PDF to assess the practical significance of the tighter bounds.",
+        "Check the full text for the definition of the 'multi-tier randomized-reveal channel' to understand the scope of the quantum correction."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cs.IT",
+        "math.IT"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.06325"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.06340",
+      "arxivId": "2612.06340",
+      "url": "https://arxiv.org/abs/2612.06340",
+      "topic": "Engineering",
+      "reported": "The authors report that numerical results reveal greater actuation redundancy does not necessarily improve communication reliability.",
+      "metrics": [],
+      "title": "Task-Preserving Embodied Communication through Multirotor Actuation",
+      "authors": "Yewen Cao, Zheyan Qu, Yulin Shao",
+      "takeaway": "The paper develops task-preserving embodied communication through multirotor actuation using a control-profiled set-matching receiver.",
+      "brief": "The authors propose a method for UAVs to communicate via physical rotor actuation rather than radio signals, ensuring the primary control task remains intact. They introduce a receiver that decodes messages from unlabeled blade-pass-frequency sets without needing to identify individual rotors or estimate the control trajectory.\n\nThe strongest reported evidence is a numerical finding that increased actuation redundancy does not necessarily improve communication reliability. The listing does not specify the exact benchmark, dataset, or quantitative performance metrics used to measure this reliability. It also does not establish whether the method has been tested on physical hardware or only in simulation.\n\nResearchers working on UAV control, embodied communication, or radar sensing may find the theoretical framework and receiver design relevant. Those requiring immediate quantitative performance comparisons or physical validation data should note the absence of specific metrics in this summary.",
+      "abstract": "An unmanned aerial vehicle (UAV) can communicate even without transmitting a data-bearing radio signal. By deliberately choosing between two positions, it can convey a bit that a remote camera or radar reads simply by observing its location. This is the principle of embodied communication: information is carried by an agent's physical actions and recovered through sensing, offering an alternative when active wireless transmission is unavailable or undesirable. However, an agent cannot freely devote its actions to communication, as they must also fulfill its primary control task. This paper develops task-preserving embodied communication through multirotor actuation, exploiting the fact that different rotor-speed allocations can produce the same commanded thrust and body torques while altering their micro-Doppler signatures in reflected radio signals. Yet, decoding these messages is challenging because the receiver cannot associate observed rotor frequencies with individual rotors, and these frequencies also vary with unknown, time-varying flight-control commands. Consequently, each message corresponds to a family of possible sensing signatures rather than a unique one. We develop a control-profiled set-matching receiver that decodes messages from unlabeled blade-pass-frequency sets without identifying individual rotors or estimating the control trajectory. We establish finite-observation identifiability and robust detection guarantees, and formulate a codebook optimization that maximizes worst-case sensing distinguishability under actuator and switching constraints. Numerical results reveal that greater actuation redundancy does not necessarily improve communication reliability, highlighting the importance of both physical feasibility and sensing distinguishability.",
+      "takeaways": [
+        "The core object is a control-profiled set-matching receiver that decodes embodied messages from multirotor micro-Doppler signatures.",
+        "A visible limit is that the receiver must handle a family of possible sensing signatures rather than a unique one due to unknown time-varying flight-control commands.",
+        "The artifact status is theoretical and numerical; no code repository or physical hardware validation is mentioned in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their computer simulations show that having more spare motor capacity does not always make the communication more reliable.",
+        "brief": "The authors suggest a way for drones to send messages by changing how their propellers spin, instead of using radio waves. This method allows the drone to keep doing its main job, like flying steadily, while also sending information. They created a way for a receiver to read these messages by looking at the pattern of propeller speeds, even if it doesn't know which specific propeller is which or exactly how the drone is being controlled.\n\nThe main finding from their computer tests is that adding more extra motor power does not always lead to better communication. The summary does not say how they measured 'better' or 'worse' communication, nor does it say if they tested this on a real drone. It is unclear if the method works in real-world conditions with wind or other disturbances.\n\nPeople who study how drones fly or how machines can communicate using physical movements might find this interesting. People who need to know exactly how well the system works in real life should look for more detailed data, as this summary does not provide specific numbers or real-world test results.",
+        "takeaways": [
+          "The main idea is a system that reads messages from a drone's propeller speeds without needing to know which propeller is which.",
+          "A limitation is that the receiver has to deal with many possible patterns of propeller speeds because the drone's control changes over time in ways the receiver doesn't know.",
+          "The work is based on math and computer simulations; there is no mention of code or real drone tests in this summary."
+        ]
+      },
+      "actions": [
+        "Verify the specific numerical results and reliability metrics by reading the full PDF to understand the exact conditions under which redundancy fails to improve performance.",
+        "Check the paper for details on the codebook optimization formulation and the finite-observation identifiability proofs to assess the theoretical robustness of the proposed receiver."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.06340"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.06350",
+      "arxivId": "2612.06350",
+      "url": "https://arxiv.org/abs/2612.06350",
+      "topic": "Econ",
+      "reported": "The authors report that about a third of women in the sample alternate between two pitch modes, a finding measured on voicemail greetings from lawyers at top U.S. law firms.",
+      "metrics": [
+        "about 40,000 voicemail greetings",
+        "primary pitch near 200 Hz",
+        "secondary mode near 100 Hz"
+      ],
+      "title": "Gender identity and mode-switching behavior: Evidence from the human voice",
+      "authors": "Yosh Halberstam",
+      "takeaway": "The paper claims that mode-switching behavior in the human voice, which is invisible to average pitch measures, is prevalent among women in male-dominated workplaces and associated with perceived lower ranking.",
+      "brief": "The paper argues that summarizing speakers by average pitch obscures a distinct behavioral pattern where some women alternate between two pitch modes. The authors report this pattern in a large dataset of lawyer voicemails, noting it is more common among junior women and perceived by listeners as lower ranking. The listing does not establish whether the pitch-tracking settings fully eliminate measurement artifacts or if the pattern generalizes beyond the specific legal profession context.\n\nResearchers studying vocal behavior, gender dynamics in professional settings, or limitations of aggregate acoustic metrics may find the specific dataset and findings relevant. Those focused on general speech synthesis or unrelated economic topics may find the niche application less directly useful. The evidence is specific to the sampled population and measurement method.\n\nThe core object is the bimodal pitch distribution in female speakers within a specific professional corpus. A visible limit is the reliance on a single, highly specific occupational group (lawyers) and the potential for unmeasured confounders in listener perception. The artifact status of the pitch-tracking method is not fully detailed in the listing, though the authors state the pattern is robust to the settings tested.",
+      "abstract": "Studies of the human voice typically summarize a speaker by average pitch. Using about 40,000 voicemail greetings of lawyers at top U.S. law firms, a male-dominated work environment, I show that about a third of women alternate between their primary pitch near 200 Hz and a secondary mode near 100 Hz, where men's voices sit. Men show no second mode, and the pattern is robust to the pitch-tracking settings tested. Mode-switching is more common among junior women, and listeners perceive women who mode-switch as lower ranking. Auxiliary data find the pattern in other workplace settings. The pattern is consistent with workers moving between competing norms, often called code-switching, and shows what average-based measures of behavior can miss.",
+      "takeaways": [
+        "The object is a bimodal pitch pattern in female lawyers' voicemails, distinct from average pitch.",
+        "A visible limit is the specific context of top U.S. law firms and the reliance on listener perception for ranking.",
+        "The artifact status of the pitch-tracking method is claimed to be robust but not fully detailed in the abstract."
+      ],
+      "plain": {
+        "reported": "The authors report that about a third of women in the sample alternate between two pitch modes, a finding measured on voicemail greetings from lawyers at top U.S. law firms.",
+        "brief": "The paper argues that looking only at the average pitch of a voice hides a specific behavior where some women switch between two different pitch levels. The authors found this in a large collection of voicemails from lawyers, noting it happens more often with junior women and that listeners think these women have lower status. The summary does not say if the way they measured pitch completely removes errors or if this happens in other jobs.\n\nPeople studying how voice changes in work, gender issues in offices, or the problems with using average numbers to describe behavior might find this useful. People interested in other economic topics or general voice technology might not find it directly relevant. The findings are specific to the lawyers studied and the way the voices were measured.\n\nThe main thing studied is the two-pitch pattern in female lawyers' voicemails. A clear limit is that it only looks at one specific job group and uses listener opinions to judge status. The summary says the measurement method is reliable but does not give all the details about how it works.",
+        "takeaways": [
+          "The main subject is a two-pitch pattern in female lawyers' voicemails, which is different from just looking at average pitch.",
+          "A clear limit is that it only looks at one specific job group and uses listener opinions to judge status.",
+          "The summary says the measurement method is reliable but does not give all the details about how it works."
+        ]
+      },
+      "actions": [
+        "Verify the specific pitch-tracking settings and their impact on mode detection in the full PDF.",
+        "Check the methodology for listener perception studies to assess the validity of the ranking association."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "eess.AS",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.06350"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.06368",
+      "arxivId": "2612.06368",
+      "url": "https://arxiv.org/abs/2612.06368",
+      "topic": "Security",
+      "reported": "The authors report that on two cores, proving GPT-2 small takes 53 minutes and 5.1 GiB of memory, with a 51.6 MiB proof verified in 5.7 seconds.",
+      "metrics": [
+        "53 minutes",
+        "5.1 GiB",
+        "51.6 MiB"
+      ],
+      "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",
+      "authors": "Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng",
+      "takeaway": "The paper claims to build a succinct post-quantum zero-knowledge proof for bf16 floating-point language-model inference that is small, fast to check, and sound against quantum computers.",
+      "brief": "The authors present a hash-based commitment scheme for bf16 inference where every dot product is computed exactly and rounded once. The core mechanism stores thousands of tables as rows of one Reed-Solomon code and checks all claims with a single folding proof. The authors state the proof is sound and hiding, with verifier challenge error bounded by 2^-128, providing nominal 128-bit classical and 64-bit quantum security.\n\nThe strongest reported result is that proving GPT-2 small on two cores takes 53 minutes and 5.1 GiB of memory, producing a 51.6 MiB proof verified in 5.7 seconds. This is compared to a standard commitment requiring 846 MiB and 27.9 seconds. The authors state that all 897 tampering and cheating attacks they tried were rejected. The listing does not establish whether the 64-bit quantum security bound is sufficient for all threat models or if the masking condition for zero knowledge is easily met in practice.\n\nResearchers working on cryptographic verification of machine learning inference, particularly those concerned with post-quantum security and floating-point arithmetic, should open this paper. Those focused on classical-only security or non-quantum-resistant protocols may ignore it. The paper is relevant to security engineers evaluating the practicality of zero-knowledge proofs for model integrity.",
+      "abstract": "Large language models are usually served through interfaces that keep their weights secret, and a user cannot check that an answer was really computed by the advertised model and not by a cheaper substitute. The provider can settle this with a zero-knowledge proof: it commits to the weights and proves that the committed model produced the answer, while the proof reveals nothing else about the weights. To be useful, the proof should cover the floating-point arithmetic actually used to serve the model, be small and fast to check, and stay sound against quantum computers. We build such a proof for bf16 inference in which every dot product is computed exactly and rounded once. Its core is a new hash-based commitment that stores thousands of tables as rows of one Reed-Solomon code and checks all their claims, and the validity of every row, with a single folding proof. We prove it sound and hiding and bound the error of every verifier challenge by 2^-128, giving nominal 128-bit classical and 64-bit quantum security; zero knowledge of the complete proof holds under an explicit masking condition. On two cores, proving GPT-2 small takes 53 minutes and 5.1 GiB of memory; the proof is 51.6 MiB and is verified in 5.7 seconds, against 846 MiB (16 times larger) and 27.9 seconds with a standard commitment whose proof grows with the square root of the data. All 897 tampering and cheating attacks we tried were rejected.",
+      "takeaways": [
+        "The object is a zero-knowledge proof system for verifying bf16 language-model inference with post-quantum security guarantees.",
+        "A visible limit is the 64-bit quantum security bound, which may be insufficient for long-term security requirements depending on the threat model.",
+        "The artifact status is not established in the listing; no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors report that on two computer cores, proving the GPT-2 small model takes 53 minutes and 5.1 GiB of memory, with a 51.6 MiB proof verified in 5.7 seconds.",
+        "brief": "The authors present a method to prove that a large language model's answer was computed by the advertised model, without revealing the model's secret weights. This method uses a new type of cryptographic commitment that handles the specific floating-point math used in modern AI models. The authors state the proof is secure against both classical and quantum computers, with a specific error bound for the verification process.\n\nThe strongest reported result is that proving the GPT-2 small model on two computer cores takes 53 minutes and 5.1 GiB of memory, producing a 51.6 MiB proof that is verified in 5.7 seconds. This is compared to a standard method requiring 846 MiB and 27.9 seconds. The authors state that all 897 tampering and cheating attacks they tried were rejected. The listing does not establish whether the 64-bit quantum security bound is sufficient for all threat models or if the masking condition for zero knowledge is easily met in practice.\n\nResearchers working on cryptographic verification of machine learning inference, particularly those concerned with post-quantum security and floating-point arithmetic, should open this paper. Those focused on classical-only security or non-quantum-resistant protocols may ignore it. The paper is relevant to security engineers evaluating the practicality of zero-knowledge proofs for model integrity.",
+        "takeaways": [
+          "The object is a cryptographic proof system for verifying that a large language model's output was generated by the correct model, with security against quantum computers.",
+          "A visible limit is the 64-bit quantum security bound, which may not be strong enough for long-term security needs depending on the specific threat model.",
+          "The artifact status is not established in the listing; no code repository or implementation details are provided."
+        ]
+      },
+      "actions": [
+        "Verify the specific implementation details of the Reed-Solomon code folding proof and the masking condition for zero knowledge in the full PDF.",
+        "Check the full PDF for the specific threat model assumptions behind the 64-bit quantum security bound and whether the 897 attacks cover known side-channel or timing attacks."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.CL",
+        "cs.IT",
+        "cs.LG",
+        "math.IT"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.06368"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.06562",
+      "arxivId": "2612.06562",
+      "url": "https://arxiv.org/abs/2612.06562",
+      "topic": "Stats",
+      "reported": "The authors report validation of their methodology through controlled simulations and an illustration on intraday electricity demand data.",
+      "metrics": [],
+      "title": "Ordinal Pattern Analysis of Dynamic Individualized Effects",
+      "authors": "Fernando Delbianco, Fernando Tohm\\'e",
+      "takeaway": "The paper proposes a nonparametric framework for estimating and characterizing time-varying individualized regression coefficients using dynamic reference sets and ordinal-pattern measures.",
+      "brief": "The authors propose a nonparametric framework that estimates time-varying individualized regression coefficients by combining covariate similarity and temporal proximity to construct dynamic reference sets. They summarize the resulting coefficient trajectories using permutation entropy and related ordinal-pattern measures to enable individualized window-size selection and structural-break detection.\n\nThe authors state that they validate the methodology through controlled simulations spanning abrupt breaks, smooth transitions, and high-dimensional settings. They compare their approach against rolling OLS, CUSUM, Bai-Perron, T-learner, and double machine learning baselines using standardized RMSE, bias, and F1 break-detection metrics. They also illustrate the method's behavior on intraday electricity demand data under realistic temporal dependence and regime heterogeneity. The listing does not provide specific numerical results or quantitative performance figures.\n\nResearchers working on time-varying coefficient estimation, structural break detection, or ordinal pattern analysis in high-dimensional settings may find the framework relevant. Practitioners requiring specific performance benchmarks or code availability should note that the listing does not declare a code repository or provide quantitative outcome values.",
+      "abstract": "We propose a nonparametric framework for estimating and characterizing time-varying individualized regression coefficients. For a given query point, we construct dynamic reference sets by combining covariate similarity and temporal proximity, and estimate a sequence of local weighted least-squares coefficients across a grid of evaluation times, optionally augmented with synthetic controls generated from the empirical neighborhood distribution. A super-relevant refinement screens each neighborhood using data Shapley values, estimated via Monte Carlo permutation sampling, and a Lasso-based selection rule that retains only observations with genuine local predictive coherence; an adaptive identifiability floor guarantees a well-posed local fit regardless of dimensionality. The resulting coefficient trajectory is then summarized via permutation entropy, weighted entropy, and related ordinal-pattern measures, providing a scale-invariant characterization that enables individualized window-size selection, structural-break detection, and interpretable comparisons across estimation modes. We validate the methodology through controlled simulations spanning abrupt breaks, smooth transitions, and high-dimensional settings, using standardized RMSE, bias, and F1 break-detection metrics against rolling OLS, CUSUM, Bai-Perron, T-learner, and double machine learning baselines, and illustrate its behavior on intraday electricity demand data under realistic temporal dependence and regime heterogeneity.",
+      "takeaways": [
+        "The object is a nonparametric framework for estimating time-varying individualized regression coefficients using dynamic reference sets and ordinal-pattern summaries.",
+        "A visible limit is the absence of specific numerical performance values or quantitative comparisons in the supplied listing, despite mentions of standardized RMSE, bias, and F1 metrics.",
+        "The artifact status is unverified because the listing declares no code repository and does not provide links to supplementary materials or datasets."
+      ],
+      "plain": {
+        "reported": "The authors report that they tested their method in computer simulations and on real electricity demand data.",
+        "brief": "The authors suggest a new way to estimate how relationships between variables change over time for specific individuals. They do this by grouping similar data points that are close in time and calculating local regression coefficients. They then use a type of statistical measure called ordinal patterns to summarize how these coefficients change, which helps in detecting sudden changes in the data.\n\nThe authors say they tested this method in simulated scenarios with different types of changes and high-dimensional data. They compared their method to several existing statistical techniques using standard error and accuracy measures. They also applied the method to real-world electricity demand data to show how it works in practice. The provided summary does not include the actual numbers or scores from these tests.\n\nPeople who study how statistical relationships change over time or who need to detect sudden shifts in data might find this useful. Users who need specific performance numbers or access to the computer code should note that the summary does not provide these details or a link to the code.",
+        "takeaways": [
+          "The main contribution is a new statistical method for tracking how individual relationships change over time using local data grouping and pattern-based summaries.",
+          "A limitation is that the summary does not show the specific numerical results or performance scores from the tests, even though it mentions the types of metrics used.",
+          "It is not confirmed whether the computer code for this method is available because the summary does not list a code repository or link."
+        ]
+      },
+      "actions": [
+        "Verify the specific numerical results for standardized RMSE, bias, and F1 break-detection metrics by reading the full PDF.",
+        "Check the full PDF for details on the synthetic controls generation and the adaptive identifiability floor implementation."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME",
+        "stat.ML"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.06562"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    },
+    {
+      "id": "2612.07752",
+      "arxivId": "2612.07752",
+      "url": "https://arxiv.org/abs/2612.07752",
+      "topic": "Health",
+      "reported": "The authors report that for KRAS G12D, 2 of 24 candidates were accepted and both maintained high scores on the G12D peptide-MHC complex and low scores on the wild-type complex across three prediction seeds.",
+      "metrics": [
+        "2 of 24 candidates were accepted",
+        "36 active-like candidates",
+        "0.776 against 0.304"
+      ],
+      "title": "EasyNanoDuo: gradient consensus for dual-objective protein design",
+      "authors": "Yue Hu, Bin Huang, Junqing Wang, Yingchao Liu",
+      "takeaway": "EasyNanoDuo extends the EasyNano sequence-design engine to dual-objective protein design by merging masked gradients from two objectives into a single update.",
+      "brief": "The paper presents EasyNanoDuo, a method that optimizes one sequence variable for two objectives simultaneously by differentiating each objective at the same logits and merging their masked gradients into one update. Selection is separated from optimization via an explicit acceptance rule.\n\nThe authors report detailed results for KRAS G12D, where 2 of 24 candidates were accepted and showed predicted mutation selectivity across three prediction seeds, with separation reproduced by AlphaFold 3 web-server evaluation. They also briefly report results for two other tasks where a single objective was sufficient, including 36 active-like candidates and a score of 0.776 versus 0.304 for a phosphorylated peptide task. The listing does not establish whether the method generalizes beyond these specific competition tasks or provide wet-lab validation.\n\nResearchers working on multi-objective protein design or dual-specificity binders may find the gradient consensus approach relevant. Those focused on single-objective design or lacking access to the specific prediction tools mentioned may find the listing less directly applicable.",
+      "abstract": "Multi-objective optimization is central to protein design. A binder may need to spare the wild-type form of a mutated target, recognize both the human and the mouse form of its target, distinguish a phosphorylated peptide from its unmodified form, bind one receptor conformation but not another, or combine binding with agonism or antagonism. Random sampling followed by filtering spends most of its budget far from such compromises, and a single weighted score hides the weaker objective. Here we present EasyNanoDuo, which extends our sequence-design engine EasyNano to two objectives by gradient consensus. One sequence variable is optimized; each objective is differentiated at the same logits, and the masked gradients are merged into one update. Selection is kept separate from optimization through an explicit acceptance rule. We explored design tasks from six protein-design competitions and report one case in detail and two others briefly. For KRAS G12D it produced candidates with predicted mutation selectivity: 2 of 24 candidates were accepted, and both kept a high score on the G12D peptide-MHC complex and a low score on the wild-type complex across three prediction seeds. Five-sample means from a separate AlphaFold 3 web-server evaluation reproduced this separation. In two other tasks a single objective was sufficient: designs made for the active receptor state alone gave 36 active-like candidates, 32 of which also passed an interface check, and designs made for a phosphorylated peptide alone scored 0.776 against 0.304 on its unmodified form.",
+      "takeaways": [
+        "The object is a gradient-consensus extension of the EasyNano sequence-design engine for dual-objective protein design.",
+        "A visible limit is that the detailed report covers only one case in depth, with two others described briefly, and no wet-lab validation is mentioned in the listing.",
+        "The artifact status is not established in the listing; no code repository or model weights are declared."
+      ],
+      "plain": {
+        "reported": "The authors report that for the KRAS G12D protein target, 2 out of 24 designed protein sequences were accepted, and both of these sequences showed high predicted binding to the mutated target and low predicted binding to the normal target across three different prediction runs.",
+        "brief": "The paper introduces EasyNanoDuo, a computer method that designs protein sequences to satisfy two goals at once. It does this by calculating how changing the sequence affects each goal separately, then combining those changes into one update step. A separate rule decides which final sequences are good enough to keep.\n\nThe authors give detailed results for one target, KRAS G12D, where 2 out of 24 sequences met the criteria and showed the desired difference in binding between the mutated and normal forms. They also mention two other design tasks where only one goal was needed, reporting 36 sequences that looked active and a score of 0.776 compared to 0.304 for a modified peptide task. The listing does not say if these designs were tested in a lab or if the method works for other types of protein design problems.\n\nScientists who design proteins to bind two different targets or states might find this method useful. People who only design for one target or who do not have access to the specific prediction software mentioned might not find this listing directly helpful for their work.",
+        "takeaways": [
+          "The method is a way to design protein sequences that meet two different binding goals at the same time by combining mathematical gradients.",
+          "The listing only details one design task in depth and does not mention any physical laboratory tests to confirm the computer predictions.",
+          "The listing does not say if the code or models are available for download or use by other researchers."
+        ]
+      },
+      "actions": [
+        "Verify the full PDF to confirm the exact acceptance rule and whether the AlphaFold 3 web-server evaluation used the same prediction seeds as the internal evaluation.",
+        "Check the supplementary materials or associated repository for the specific prediction tools and parameters used to generate the peptide-MHC complex scores."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-07",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.07752"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-08T03:03:17.222Z"
+      }
+    }
+  ]
+}
