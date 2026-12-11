@@ -1,0 +1,686 @@
+{
+  "date": "2026-12-11",
+  "label": "Fri, Dec 11",
+  "minutes": 10,
+  "poolSize": 127,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-11T06:39:54.686Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.14777",
+      "arxivId": "2612.14777",
+      "url": "https://arxiv.org/abs/2612.14777",
+      "topic": "AI",
+      "reported": "The authors report that Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench.",
+      "metrics": [
+        "5--15 s",
+        "1--2 min",
+        "14B"
+      ],
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "authors": "Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu, Xiaoguang Han",
+      "takeaway": "The paper introduces Object Anchor, an instance-centric framework for generative rendering that uses persistent spatial anchors to improve object consistency across views and time.",
+      "brief": "The authors propose Object Anchor, a framework that assigns each object a persistent spatial anchor to maintain consistent appearances during motion and scene revisits in generative video rendering.\n\nThey report state-of-the-art object consistency and camera following among open-source models on PROWBench, verified using MiniMax-H3 and Wan2.1-I2V-14B. The listing does not establish specific quantitative performance gaps or failure modes beyond the benchmark claim.\n\nResearchers working on instance-centric video generation, 3D-aware rendering, or geometric conditioning for video models may find this relevant. Those focused solely on 2D image generation or non-geometric video synthesis may find it less applicable.",
+      "abstract": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering, we construct HyperScene, a dataset of real artist-modeled indoor scenes with complete instance-level meshes and annotations. It includes short (5--15 s) and long (1--2 min) rendered videos featuring static and dynamic objects, with physically simulated object motion. We verify our design on MiniMax-H3 and Wan2.1-I2V-14B. Object Anchor achieves state-of-the-art object consistency and camera following among open-source models on PROWBench. Project page: https://genuxtech.com/research/object-anchor/",
+      "takeaways": [
+        "The core object is a framework combining instance identity and 6-DoF camera-to-anchor transforms in rotary position embeddings to anchor object observations in world coordinates.",
+        "A visible limit is that the method relies on geometric conditioning and instance-level meshes, which may not apply to scenes lacking precise 3D structure or where object boundaries are ambiguous.",
+        "The artifact status is established by the provided GitHub repository URL and project page, though the listing does not confirm code completeness or benchmark reproducibility details."
+      ],
+      "plain": {
+        "reported": "The authors state that their method performs better than other publicly available models in keeping objects looking the same and following the camera correctly, based on tests using a benchmark called PROWBench.",
+        "brief": "The creators of this paper built a system called Object Anchor. It helps computer programs create realistic videos by making sure that specific objects look the same no matter how the camera moves or how much time passes. This is important because current methods often make objects change shape or color incorrectly when the viewpoint changes.\n\nThey tested their system using two existing video generation models and a new dataset of indoor scenes they created. They claim their method is the best among free-to-use models at keeping objects consistent and tracking the camera. The summary does not say exactly how much better it is than other methods or what specific problems it still has.\n\nPeople who work on making videos with computers using 3D shapes might find this useful. People who only care about editing photos or making videos without 3D structure might not need this.",
+        "takeaways": [
+          "The main idea is to give each object a fixed point in space that the computer uses as a reference to keep the object looking the same from different angles.",
+          "A limitation is that this method needs detailed 3D models of the objects, which might not be available for all types of scenes or videos.",
+          "The authors have shared a link to their code and project website, but the summary does not say if the code is fully ready to use or if the test results can be easily repeated."
+        ]
+      },
+      "actions": [
+        "Verify the PROWBench evaluation protocol and baseline comparisons in the full PDF to confirm the state-of-the-art claim.",
+        "Check the GitHub repository for code availability, dataset access instructions for HyperScene, and model weights for MiniMax-H3 and Wan2.1-I2V-14B."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/GenuX-Tech/ObjectAnchor",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-09",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.14777",
+            "upvotes": 61
+          }
+        ]
+      },
+      "trend": {
+        "votes": 61,
+        "rank": 1,
+        "of": 29,
+        "perDay": 31
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 61,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-09"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.17172",
+      "arxivId": "2612.17172",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "topic": "AI",
+      "reported": "The authors report that PyRUA-Coder achieves 57.1% success on RoboTwin 2.0, which involves an unseen robot and physics engine.",
+      "metrics": [
+        "57.1% success",
+        "18-45x lower token consumption",
+        "1 s per inference turn"
+      ],
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou",
+      "takeaway": "The paper claims to introduce PyRUA-Coder 1.0, an open 27B robot-use agent that uses code-based action representation and Residual Contextual Reasoning to achieve real-time execution and open-world generalization.",
+      "brief": "The authors propose PyRUA-Coder 1.0, a 27B parameter robot-use agent trained exclusively in simulation. They argue that code-based action representation reduces the need for explicit chain-of-thought reasoning compared to text-based actions. The system unifies direct end-effector control and high-level function calls using residual contextual semantics.\n\nThe authors report that the agent outperforms an equally sized reasoning agent with 18-45x lower token consumption across five simulation benchmarks. They state it achieves 57.1% success on RoboTwin 2.0, an unseen robot and physics engine setup. The listing does not establish specific limitations regarding physical deployment reliability or long-horizon task failure rates.\n\nResearchers working on robot manipulation, code-based action spaces, or simulation-to-real transfer should examine this work. Those focused solely on text-based large language model reasoning without robotic embodiment may find the specific control mechanisms less relevant.",
+      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "takeaways": [
+        "The object is a 27B parameter open-source robot-use agent trained in simulation.",
+        "A visible limit is that the training was conducted exclusively in simulation, with physical results reported only for a single dual-arm robot.",
+        "The artifact status is declared as open, but no specific code repository URL is provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their robot software achieves a 57.1% success rate on a specific test platform called RoboTwin 2.0, which uses a robot model and physics simulation different from those used during training.",
+        "brief": "The authors created a large computer program, called PyRUA-Coder, that controls robots. They claim that writing robot commands as computer code is more efficient than using natural language descriptions. This allows the robot to act quickly and handle new situations without needing to think through every step in words.\n\nThe authors say their program uses much less computing power than similar systems, specifically 18 to 45 times less. They report a 57.1% success rate on a difficult test involving a new type of robot. The provided summary does not explain how well the robot performs over long periods or in complex real-world environments.\n\nPeople who build robots or study how computers control physical machines should look at this. People who only study how computers understand human language may not find the specific robot control details useful.",
+        "takeaways": [
+          "The main item is a large, open-source computer program designed to control robots.",
+          "A clear limitation is that the program was only trained in a virtual computer environment, not with real robots.",
+          "The program is described as open, but the exact location to download the code is not listed in the summary."
+        ]
+      },
+      "actions": [
+        "Verify the 57.1% success rate on RoboTwin 2.0 by checking the full PDF for baseline comparisons and evaluation protocols.",
+        "Confirm the availability of the 27B model weights and training code by searching for the official repository linked in the paper's supplementary materials."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-10",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.17172",
+            "upvotes": 37
+          }
+        ]
+      },
+      "trend": {
+        "votes": 37,
+        "rank": 2,
+        "of": 29,
+        "perDay": 37
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 37,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-10"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.16321",
+      "arxivId": "2612.16321",
+      "url": "https://arxiv.org/abs/2612.16321",
+      "topic": "AI",
+      "reported": "The authors report that JoyAI-Retail-VL-27B ranks first overall in both thinking and non-thinking modes on their in-house benchmark.",
+      "metrics": [
+        "27B Dense",
+        "35B-A3B MoE",
+        "4B Dense"
+      ],
+      "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+      "authors": "Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang, Yong Liu, Tianrui Zhu, Yeda Wang, Chengzhi Gao, Weishan Bi, Yipeng Sun, Simiu Gu, Zheng Li, Zhida Jiang, Junhua Shu, Yang Pei, Chengzhi Huang, Xiyu Liu, Liangxu Zhang, Long Zhang, Xuhui Xia, Zhaolong Xing, Zhen Chen, Jinbao Xue, Ke Zhang",
+      "takeaway": "The paper introduces JoyAI-Retail-VL, a family of retail multimodal models designed to balance domain expertise, general capability, and serving efficiency for e-commerce applications.",
+      "brief": "The authors propose a multimodal model family for online retail, comprising a 27B dense, a 35B-A3B MoE, and a 4B dense architecture. They describe a training pipeline involving domain-adaptive mid-training, iterative fine-tuning, and reinforcement learning to handle imbalanced task difficulties.\n\nThe strongest reported result is that the 27B model ranks first on their proprietary JoyAI-Retail-VLBench, which contains 13,109 questions. The authors state that all three model sizes outperform size-matched open-weight baselines on general benchmarks. No external independent validation or specific numerical performance gaps are provided in the abstract.\n\nResearchers building e-commerce-specific vision-language models or investigating efficient MoE architectures for high-concurrency serving may find the methodology relevant. Those requiring open-source code or independent benchmark comparisons should note that the listing provides no repository link or external evaluation data.",
+      "abstract": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at scale. We introduce JoyAI-Retail-VL, a retail multimodal model family balancing domain mastery, general capability, and efficiency: a flagship 27B Dense, an efficient 35B-A3B MoE, and a compact 4B Dense model for low-latency, high-concurrency serving. We build JoyAI-Retail-VL across data, training, and infrastructure. For data, we cover heterogeneous scenarios via a three-level capability-to-task hierarchy, curated and validated proprietary e-commerce data, and realistic noise augmentation. For training, to tackle imbalanced task difficulty and cross-business consolidation conflicts, we design a progressive recipe of domain-adaptive mid-training, iterative supervised fine-tuning, reinforcement learning, and multi-business on-policy distillation to incorporate new capabilities while preserving existing ones. For infrastructure, we boost multimodal training throughput via asynchronous workload decoupling and dynamic sequence packing while adapting to domestic AI accelerators. On our in-house e-commerce benchmark, JoyAI-Retail-VLBench (11 categories, 59 test sets, 13,109 questions), JoyAI-Retail-VL-27B ranks first overall in both thinking and non-thinking modes. All three sizes outperform size-matched open-weight baselines on general benchmarks and downstream e-commerce fine-tuning tasks. JoyAI-Retail-VL is deployed across tens of business units and hundreds of teams, handling billions of requests on its shared serving platform.",
+      "takeaways": [
+        "The object is a proprietary multimodal model family specifically tuned for e-commerce tasks like visual search and content moderation.",
+        "A visible limit is the reliance on an in-house benchmark for the primary ranking claim, with no external dataset results detailed in the abstract.",
+        "The artifact status is unclear regarding code availability, as the listing declares no code repository and the model is described as deployed internally."
+      ],
+      "plain": {
+        "reported": "The authors state that their largest model, with 27 billion parameters, achieved the top score on their own internal test set for both standard and reasoning-focused modes.",
+        "brief": "The team created a set of AI models for online shopping platforms. These models are designed to understand images and text to help with tasks like finding products and checking product quality. They built three versions: a large one with 27 billion parameters, a medium one using a specific efficient architecture, and a small one with 4 billion parameters for fast responses.\n\nThey tested these models on a custom test set they created, which includes 13,109 questions across 11 different categories. The authors claim their largest model got the highest score on this test. They also say all three versions performed better than other publicly available models of similar size on general tests. However, they did not share the exact score differences or let outside researchers verify these results in the summary.\n\nPeople who work on AI for online stores or are interested in making large AI models run faster and cheaper might find this useful. People who need to download the code or compare these results against independent, third-party tests should be aware that the summary does not provide a link to the code or external test data.",
+        "takeaways": [
+          "The main subject is a private set of AI models made specifically for online retail tasks.",
+          "A clear limitation is that the main success claim is based only on a test set the authors created themselves, without showing results on public, independent tests.",
+          "It is not clear if the code is available to the public, as the summary does not list a website where it can be downloaded."
+        ]
+      },
+      "actions": [
+        "Verify the specific performance margins and baseline comparisons by reading the full PDF, as the abstract only states a ranking position.",
+        "Check the paper's appendix or supplementary materials for the definition of the 'thinking' and 'non-thinking' modes and the specific open-weight baselines used."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-10",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.16321",
+            "upvotes": 20
+          }
+        ]
+      },
+      "trend": {
+        "votes": 20,
+        "rank": 3,
+        "of": 29,
+        "perDay": 20
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 20,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-10"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.15631",
+      "arxivId": "2612.15631",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "topic": "AI",
+      "reported": "The authors report that a common code-generation formulation supports unified multimodal generation across nine tasks.",
+      "metrics": [],
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu",
+      "takeaway": "The paper claims to unify vision, language, and audio generation in a single code generation problem using executable code as a shared representation.",
+      "brief": "The authors propose using executable code as a shared representation to bridge semantic gaps between language, visual, and acoustic signals. They introduce Qwen-SVG, which treats multilingual text, images, video, and audio as code generation tasks.\n\nThe strongest reported result is the demonstration of unified multimodal generation across nine tasks. The listing does not specify quantitative performance metrics, baseline comparisons, or specific failure modes for these tasks. The code repository is provided, but the listing does not confirm the availability of pre-trained weights or specific evaluation protocols.\n\nResearchers working on multimodal generation, code-based synthesis, or cross-modal alignment may find the unified formulation relevant. Those seeking specific benchmark comparisons or audio quality metrics should verify the full paper before relying on this summary.",
+      "abstract": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG",
+      "takeaways": [
+        "The core object is a unified code-generation framework for text, image, video, and audio synthesis.",
+        "The listing lacks quantitative evidence of performance superiority or specific task-level results beyond the count of nine tasks.",
+        "The artifact status is indicated by a GitHub link, but the listing does not confirm the completeness of the code or model availability."
+      ],
+      "plain": {
+        "reported": "The authors state that their method works for nine different generation tasks, but they do not list specific scores or comparisons in the summary.",
+        "brief": "The team suggests that writing computer code can be a common way to create text, pictures, moving images, and sounds. They built a system called Qwen-SVG that turns these different types of media into code instructions.\n\nThey say this approach works for nine different jobs. However, the summary does not say how well it works compared to other methods or give specific quality scores. It is not clear if the code provided is complete or if the models are ready to use.\n\nPeople interested in making AI create different types of media at once might find this interesting. If you need specific proof of how good the output is, you should look at the full document first.",
+        "takeaways": [
+          "The main idea is using code to make text, images, video, and sound all at once.",
+          "The summary does not show how well the system performs compared to others, only that it handles nine tasks.",
+          "There is a link to the code, but it is not confirmed if the code and models are fully ready to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific evaluation metrics and baseline comparisons in the full PDF, as the abstract only mentions nine tasks without numbers.",
+        "Check the GitHub repository to confirm whether the JavaScript renderer and model weights are fully functional and documented."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/QwenLM/Qwen-SVG",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-09",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.15631",
+            "upvotes": 19
+          }
+        ]
+      },
+      "trend": {
+        "votes": 19,
+        "rank": 4,
+        "of": 29,
+        "perDay": 10
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 19,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-09"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.16034",
+      "arxivId": "2612.16034",
+      "url": "https://arxiv.org/abs/2612.16034",
+      "topic": "Security",
+      "reported": "The authors report that the state-of-the-art PatchHolmes method ranks a recorded fix first for 64.27% of CVEs on all 8,401 CVEs.",
+      "metrics": [
+        "64.27% of CVEs",
+        "92.28% of recorded fix commits",
+        "2,816 repositories"
+      ],
+      "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
+      "authors": "Guanqun Yang, Jiangrui Zheng, Yingming Zhou, Xueqing Liu",
+      "takeaway": "The paper presents GitHubAD, a test collection that freezes the full default-branch history of 2,816 repositories associated with 8,401 CVEs to enable standardized patch tracing evaluation.",
+      "brief": "The authors introduce GitHubAD, a dataset containing full repository histories for 2,816 repositories linked to 8,401 CVEs. It provides pre-computed vectors and scores to allow method comparison without cloning repositories.\n\nThey report that PatchHolmes ranks the correct fix commit first for 64.27% of CVEs, while a human check estimates 92.28% accuracy for recorded fixes. The authors note that five of six archived runs fail more often in repositories with more than 5,000 commits.\n\nResearchers evaluating vulnerability fix tracing methods may find the standardized inputs useful. Those requiring real-time repository cloning or non-default branch analysis may ignore it.",
+      "abstract": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advisories do not link it. Released collections keep only fixing commits or a sample of candidates. None holds the full history of its repositories. We present GitHubAD, a test collection that freezes the default-branch history of the 2,816 repositories of 8,401 CVEs. It releases vectors for 15,394,045 commits, keyword scores, a candidate shortlist per CVE, six archived runs, and corpus audits. With these files, methods can be compared on identical inputs without cloning a repository or encoding a commit. A human label check of 218 CVE-commit pairs estimates that 92.28% of recorded fix commits fix their CVE. On all 8,401 CVEs, the state-of-the-art PatchHolmes method ranks a recorded fix first for 64.27% of CVEs, although its first-phase shortlist holds one for 93.86%. Five of the six runs also fail more often in repositories with more than 5,000 commits, the long histories that capped collections shorten. Data and code are available at https://doi.org/10.5281/zenodo.23753278.",
+      "takeaways": [
+        "The object is a frozen test collection of full repository histories for 2,816 repositories and 8,401 CVEs.",
+        "A visible limit is that five of six runs fail more often in repositories with more than 5,000 commits.",
+        "The artifact status is established as data and code are available at a Zenodo DOI."
+      ],
+      "plain": {
+        "reported": "The authors report that the best existing method, PatchHolmes, correctly identifies the first commit that fixes a vulnerability for 64.27% of the 8,401 tracked vulnerabilities.",
+        "brief": "The authors created a dataset called GitHubAD that saves the complete history of 2,816 software projects linked to 8,401 known security flaws. This allows researchers to test tools that find which code change fixed a flaw without downloading the entire project history each time.\n\nThey found that the best current tool correctly finds the fixing code change first for 64.27% of cases. A manual check of 218 cases suggests that 92.28% of the recorded fixes are actually correct. The authors also note that the tools perform worse on projects with very long histories, specifically those with more than 5,000 code changes.\n\nPeople who test tools for finding security fixes might use this dataset. People who need to analyze branches other than the main one or need live data might not need it.",
+        "takeaways": [
+          "The main item is a saved dataset of full project histories for 2,816 projects and 8,401 security flaws.",
+          "A clear limitation is that the tools work less well on projects with more than 5,000 code changes.",
+          "The data and code are confirmed to be available at a specific web address."
+        ]
+      },
+      "actions": [
+        "Verify the Zenodo repository link to confirm the availability of the 15,394,045 commit vectors and six archived runs.",
+        "Check the human label check methodology for the 218 CVE-commit pairs to assess the 92.28% accuracy estimate."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.CR",
+        "cs.IR",
+        "cs.SE"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-10",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.16034",
+            "upvotes": 1
+          },
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.16034"
+          }
+        ]
+      },
+      "trend": {
+        "votes": 1,
+        "rank": 27,
+        "of": 29,
+        "perDay": 1
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 1,
+          "sourceCount": 2,
+          "publishedOn": "2026-12-10"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.15572",
+      "arxivId": "2612.15572",
+      "url": "https://arxiv.org/abs/2612.15572",
+      "topic": "Engineering",
+      "reported": "The authors report that DSTFT attains the highest accuracy on the two clinically most demanding tasks: AD vs FTD (59.68 +- 4.82%) and Dementia vs Control screening (73.32 +- 4.96%), measured under strict subject-independent 5-fold cross-validation on the public ADFTD dataset.",
+      "metrics": [
+        "59.68 +- 4.82%",
+        "73.32 +- 4.96%",
+        "9,762 parameters"
+      ],
+      "title": "DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection",
+      "authors": "Narendra Natha Mishra, Yashwant Gutulla, Gourav Siddhad",
+      "takeaway": "The paper claims to propose DSTFT, a compact dual-stream time-frequency transformer architecture that processes raw EEG and its logarithmic magnitude spectrum through parallel convolutional branches to improve differential screening of Alzheimer's and frontotemporal dementia.",
+      "brief": "The authors propose DSTFT, a compact architecture that processes raw EEG and its logarithmic magnitude spectrum through two parallel convolutional branches, fuses the resulting features with a learned multiplicative gating mechanism, and refines the joint representation with a two-layer pre-norm Transformer encoder. Training-time band-specific spectral noise injection perturbs FFT-bin-fraction-defined partitions of the EEG spectrum with magnitudes scaled by cumulative-FFT-bin fraction, encouraging representations that are invariant to plausible spectral variation.\n\nThe authors report that DSTFT, with 9,762 parameters, attains the highest accuracy on the two clinically most demanding tasks: AD vs FTD (59.68 +- 4.82%) and Dementia vs Control screening (73.32 +- 4.96%), while being 3 to 9 times smaller than the CNN and Transformer baselines, respectively. The evaluation was conducted under strict subject-independent 5-fold cross-validation on the public ADFTD dataset across four binary classification tasks. The listing does not specify the specific limitations of the model or the generalizability of the results beyond the ADFTD dataset.\n\nResearchers working on EEG-based dementia detection or compact transformer architectures may find the dual-stream time-frequency approach and the specific noise injection strategy relevant. Those focused on other neurodegenerative conditions or non-EEG modalities may find the specific clinical focus and modality less applicable. The compact parameter count and subject-independent validation protocol are notable for potential deployment in resource-constrained settings.",
+      "abstract": "Differentiating Alzheimer's disease (AD) from frontotemporal dementia (FTD) is a clinical priority because their long-term prognoses and pharmacological interventions differ, yet their early cognitive and electrophysiological signatures overlap. Electroencephalography (EEG) is a non-invasive, low-cost modality well suited to support differential screening, but most deep architectures for EEG either operate in the temporal or the spectral domain, not both. We propose the Dual-Stream Time-Frequency Transformer (DSTFT), a compact architecture that processes raw EEG and its logarithmic magnitude spectrum through two parallel convolutional branches, fuses the resulting features with a learned multiplicative gating mechanism, and refines the joint representation with a two-layer pre-norm Transformer encoder. Training-time band-specific spectral noise injection perturbs FFT-bin-fraction-defined partitions of the EEG spectrum with magnitudes scaled by cumulative-FFT-bin fraction, encouraging representations that are invariant to plausible spectral variation. We evaluate DSTFT against EEGNet, ShallowFBCSPNet, and EEGConformer under strict subject-independent 5-fold cross-validation on the public ADFTD dataset across four binary classification tasks. DSTFT, with 9,762 parameters, attains the highest accuracy on the two clinically most demanding tasks: AD vs FTD (59.68 +- 4.82%) and Dementia vs Control screening (73.32 +- 4.96%), while being 3 to 9 times smaller than the CNN and Transformer baselines, respectively.",
+      "takeaways": [
+        "The object is a compact dual-stream transformer architecture that processes both raw EEG and its logarithmic magnitude spectrum through parallel convolutional branches, fused via a learned multiplicative gating mechanism and refined by a two-layer pre-norm Transformer encoder.",
+        "The visible limit is that the evaluation is restricted to the public ADFTD dataset and four specific binary classification tasks, with no mention of external validation or generalizability to other datasets or clinical settings.",
+        "The artifact status is not established in the listing; no code repository or implementation details are provided, and the declared code field is null."
+      ],
+      "plain": {
+        "reported": "The authors report that their model, DSTFT, achieves the best accuracy on two difficult classification tasks: distinguishing Alzheimer's disease from frontotemporal dementia (59.68 +- 4.82%) and screening for dementia versus healthy controls (73.32 +- 4.96%). These results were measured using a strict subject-based 5-f",
+        "brief": "The authors propose a new model called DSTFT that processes brainwave data (EEG) in two ways: directly and as a frequency spectrum. It uses two parallel processing branches, combines their outputs with a learned gating mechanism, and refines the result with a small transformer encoder. During training, it adds specific types of noise to the frequency spectrum to make the model more robust to variations.\n\nThe authors report that DSTFT, which has 9,762 parameters, achieves the highest accuracy on the two most clinically challenging tasks: distinguishing Alzheimer's from frontotemporal dementia (59.68 +- 4.82%) and screening for dementia versus healthy controls (73.32 +- 4.96%). It is also 3 to 9 times smaller than the comparison models. The evaluation was done on a public dataset using a strict subject-based 5-fold cross-validation. The listing does not mention any specific limitations or how well the model might work on other datasets.\n\nResearchers interested in using brainwave data to detect dementia or in developing compact transformer models might find this approach useful. Those working on other types of brain disorders or using different data types might not find it directly applicable. The small size of the model and the strict validation method are notable for potential use in settings with limited computational resources.",
+        "takeaways": [
+          "The model is a compact transformer that processes brainwave data in both its raw form and its frequency spectrum, combining the results from two parallel processing branches.",
+          "The main limitation is that the tests were only done on one specific public dataset and four specific classification tasks, with no information about how well it would work on other data or in different clinical settings.",
+          "There is no code or implementation details provided in the listing, so it is not possible to verify or reproduce the model without accessing the full paper."
+        ]
+      },
+      "actions": [
+        "Verify the specific implementation details of the dual-stream architecture and the band-specific spectral noise injection strategy by reviewing the full PDF, as the abstract does not provide sufficient technical detail to reproduce the method.",
+        "Check the ADFTD dataset documentation to confirm the exact composition of the four binary classification tasks and the subject-independent 5-fold cross-validation protocol, ensuring that the reported metrics are directly comparable to other studies using the same dataset."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.15572"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.15605",
+      "arxivId": "2612.15605",
+      "url": "https://arxiv.org/abs/2612.15605",
+      "topic": "Stats",
+      "reported": "The authors report establishing necessary and sufficient conditions for posterior equivalence under elliptically contoured distributions, specifically that populations must share a common location parameter and proportional scatter matrices.",
+      "metrics": [
+        "$d(d+3)/2$ exact posterior evaluations"
+      ],
+      "title": "When Does the Mahalanobis Distance Determine Posterior Class Probabilities? Characterization and Decision Equivalence",
+      "authors": "M. Amine Atoui, Achraf Cohen",
+      "takeaway": "The paper characterizes the conditions under which the Mahalanobis distance preserves information required for population discrimination and establishes decision equivalence between distance-based and posterior-based classification.",
+      "brief": "The authors claim to characterize when Mahalanobis distance determines posterior class probabilities and when distance-based decisions align with posterior-based decisions.\n\nThey report that posterior equivalence holds if and only if populations share a common location parameter and proportional scatter matrices, and they develop a verification procedure requiring $d(d+3)/2$ exact posterior evaluations. The listing does not establish specific empirical performance limits or benchmark comparisons beyond the theoretical conditions and numerical illustrations mentioned.\n\nResearchers working on multivariate classification, statistical process monitoring, or elliptically contoured distributions should open this paper. Those not concerned with the theoretical relationship between Mahalanobis distance and posterior probabilities may ignore it.",
+      "abstract": "The Mahalanobis distance provides a scalar measure of multivariate departure from a reference population. However, observations with identical Mahalanobis distances do not necessarily have identical posterior class probabilities. This paper investigates the conditions under which the reference Mahalanobis distance preserves the information required for population discrimination. Under a general class of elliptically contoured distributions, we establish that posterior equivalence holds if and only if the populations share a common location parameter and proportional scatter matrices. We further show that equality of posterior probabilities on a single reference ellipsoid is sufficient to establish global posterior equivalence. An optimal verification procedure requiring $d(d+3)/2$ exact posterior evaluations is developed, where $d$ denotes the dimension of the multivariate observations. We distinguish preservation of posterior probabilities from equivalence between distance-based and posterior-based classification decisions and establish necessary and sufficient conditions for their agreement. Differences in population tail behavior may produce posterior reversal, whereby increasingly large Mahalanobis distances correspond to increasing posterior probabilities of reference population membership. Numerical illustrations demonstrate the implications of these results for multivariate classification and statistical process monitoring.",
+      "takeaways": [
+        "The object is a theoretical characterization of posterior equivalence conditions for Mahalanobis distance under elliptically contoured distributions.",
+        "A visible limit is that the listing does not specify the empirical datasets or benchmark performance metrics used in the numerical illustrations.",
+        "The artifact status is not established in the listing, as no code repository or supplementary material is declared."
+      ],
+      "plain": {
+        "reported": "The authors report establishing the specific mathematical conditions under which a distance measure correctly reflects the probability of an observation belonging to a certain group, specifically that the groups must have the same center and proportional spread.",
+        "brief": "The authors claim to explain exactly when a specific distance measure (Mahalanobis distance) correctly reflects the probability of an observation belonging to a certain group, and when using this distance for decisions matches using the actual probabilities.\n\nThey report that this match happens only if the groups have the same center and proportional spread, and they provide a method to check this using a specific number of probability calculations. The listing does not say how well this works on real-world data or compare it to other methods.\n\nPeople studying how to classify data points in multiple dimensions or monitor statistical processes should open this paper. People not interested in the mathematical relationship between distance measures and probabilities may ignore it.",
+        "takeaways": [
+          "The paper focuses on the mathematical rules for when a distance measure correctly reflects group membership probabilities.",
+          "The listing does not show how well these rules work on real data or compare them to other methods.",
+          "The listing does not say if there is any code or extra material available for the paper."
+        ]
+      },
+      "actions": [
+        "Verify the theoretical proofs and the specific conditions for posterior equivalence in the full PDF.",
+        "Check the numerical illustrations section in the PDF to identify the specific datasets and performance metrics used to demonstrate the implications."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME",
+        "math.ST",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.15605"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.15668",
+      "arxivId": "2612.15668",
+      "url": "https://arxiv.org/abs/2612.15668",
+      "topic": "Physics",
+      "reported": "The authors report that a quantum state initialized on a non-closing orbit in a quasiperiodically driven spin chain exhibits enhanced return probability over generic states, specifically at near-returns of the drive phase.",
+      "metrics": [],
+      "title": "Scarring beyond periodic orbits in quasiperiodically driven many-body systems",
+      "authors": "Harald Schmid, Bastien Lapierre",
+      "takeaway": "The paper claims that quantum scarring can occur in quasiperiodically driven many-body systems without requiring eigenstates or closed periodic orbits.",
+      "brief": "The authors investigate whether quantum scars require eigenstates or periodic orbits by studying a chaotic, quasiperiodically driven spin chain. They report that states initialized on unstable, non-closing classical orbits show enhanced return probability compared to generic states, despite heating to infinite temperature. The listing does not establish specific numerical benchmarks or quantitative error margins for the observed enhancement.\n\nThe reported evidence relies on a derived many-body scar factor from classical dynamics that qualitatively captures the enhancement over the Haar value. The abstract states that local observables thermalize and entanglement becomes maximal, indicating a lack of conventional integrability or stable eigenstate structure. No specific experimental or numerical dataset size is provided in the listing.\n\nResearchers studying non-equilibrium quantum dynamics, specifically driven systems without eigenstates, may find this relevant. Those focused on standard eigenstate scarring or closed periodic orbit models may find the scope limited to this specific quasiperiodic context.",
+      "abstract": "Quantum scars are commonly tied to eigenstates and to periodic orbits. We ask whether either is required. To answer it, we study a chaotic, quasiperiodically driven spin chain, which has no eigenstates and whose classical limit hosts unstable orbits of interaction-suppressing spin configurations that never close, but return arbitrarily close. A quantum state initialized on such an orbit heats to infinite temperature: its entanglement becomes maximal and its local observables thermalize. Nevertheless, its return probability remains enhanced over generic states, most strongly at the near-returns of the drive phase. We derive a many-body scar factor from the classical dynamics, which qualitatively captures this enhancement over the Haar value.",
+      "takeaways": [
+        "The object is a chaotic, quasiperiodically driven spin chain with unstable classical orbits that never close.",
+        "A visible limit is that the derived scar factor only qualitatively captures the enhancement, without specified quantitative precision.",
+        "The artifact status is not established in the listing, as no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that a quantum state starting on a specific repeating pattern in a driven spin chain is more likely to return to its starting point than a random state, even though the system heats up completely.",
+        "brief": "The authors check if quantum scarring needs stable energy states or closed loops by looking at a driven spin chain. They find that states starting on unstable, non-closing patterns show higher return probabilities than random states, despite the system reaching maximum heat. The listing does not give specific numbers for how much higher the probability is.\n\nThe evidence comes from a mathematical factor derived from classical physics that roughly matches the observed increase. The abstract says the system behaves like a hot gas locally, meaning it loses its initial structure. The listing does not say how large the simulation or experiment was.\n\nPeople studying how quantum systems behave when driven by external forces without stable energy levels might find this useful. People studying standard scarring in stable systems might find this too specific.",
+        "takeaways": [
+          "The system is a chain of spins driven by a changing external force, where the classical patterns do not repeat exactly.",
+          "A limit is that the mathematical model only roughly matches the observed effect, without exact error numbers.",
+          "It is not known if the authors shared their code or data, as the listing does not say."
+        ]
+      },
+      "actions": [
+        "Verify the specific definition of the 'many-body scar factor' and its derivation in the full PDF.",
+        "Check the full text for numerical values of the return probability enhancement relative to the Haar value."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cond-mat.stat-mech",
+        "nlin.CD"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.15668"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.15701",
+      "arxivId": "2612.15701",
+      "url": "https://arxiv.org/abs/2612.15701",
+      "topic": "Econ",
+      "reported": "The authors report that under roughly 2C of warming, climate change moves between half a million and two million people from hot states to cold ones over a 25-year horizon.",
+      "metrics": [
+        "roughly 2C of warming",
+        "25-year horizon"
+      ],
+      "title": "Robust US climate migration projections from a multi-disciplinary model comparison",
+      "authors": "Tom Bearpark, Jordan Rosenthal-Kay, Nic Choquette-Levy, Tingyin Xia, Michael Oppenheimer",
+      "takeaway": "The paper presents a systematic intercomparison of four climate migration modelling approaches to produce the first multi-approach ensemble projection of temperature-driven internal migration across U.S. states.",
+      "brief": "The authors introduce a conceptual framework nesting causal inference, agent-based, gravity, and general equilibrium models as estimators of a common target. They use this to generate an ensemble projection of U.S. internal migration driven by temperature changes.\n\nThe strongest reported result is an agreement on the pattern and magnitude of warming-driven redistribution, with estimates of half a million to two million people moving from hot to cold states over 25 years under roughly 2C warming. The authors state that residual disagreement is dominated by researcher implementation choices, which contribute as much variance as the choice of approach. The listing does not establish specific validation benchmarks or external ground-truth data for the projections.\n\nResearchers working on climate migration modelling, interdisciplinary ensemble methods, or U.S. demographic projections may find the framework relevant. Those seeking single-model predictions or non-U.S. regional data should note the scope is limited to U.S. states and temperature-driven migration.",
+      "abstract": "How will climate change reshape migration patterns? Different disciplines answer this question with different modelling assumptions, and often reach divergent results. Here, we present a systematic intercomparison of four leading approaches to modelling climate migration: causal inference, agent-based, gravity, and general equilibrium. We introduce a conceptual framework that nests the four approaches as estimators of a common target, and use it to produce the first multi-approach ensemble projection of temperature-driven internal migration across U.S. states, built from over one hundred models per approach. Despite their structural differences, the approaches agree on the pattern and magnitude of warming-driven redistribution. Under roughly 2C of warming, climate change moves between half a million and two million people from hot states to cold ones over a 25-year horizon. However, the models disagree over which states and corridors carry them. Residual disagreement is dominated by researcher implementation choices: these contribute as much variance as the choice of approach and roughly twice as much as statistical uncertainty, the only source that studies conventionally report. Our framework offers a transparent, reproducible way to identify the characteristics of climate migration that are robust across modelling traditions. Like the intercomparison efforts that transformed climate and crop science, it can be extended to other regions, hazards beyond heat, and new modelling approaches.",
+      "takeaways": [
+        "The object is a multi-approach ensemble framework for U.S. climate migration projections, not a single predictive model.",
+        "A visible limit is the scope restricted to temperature-driven internal migration within U.S. states, excluding other hazards and regions.",
+        "The artifact status is not established in the listing; no code repository or data availability statement is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that under roughly 2C of warming, climate change moves between half a million and two million people from hot states to cold ones over a 25-year horizon.",
+        "brief": "The authors create a system that combines four different types of computer models used to predict how people move because of climate change. These models are usually built by different academic fields and often give different answers. The authors put them together to see if they agree on the big picture.\n\nThe main finding is that the models agree on how many people will move and the general direction, but they disagree on exactly which states will be affected. The authors say that the biggest source of difference between the models is not the type of model, but the specific decisions researchers make when setting up the model. The listing does not say how the authors checked if these predictions are correct using real-world data.\n\nPeople who study how climate change affects population movement or who build complex computer models might find this useful. People looking for predictions about other countries or other types of climate risks, like floods or droughts, should note that this paper only looks at heat and the United States.",
+        "takeaways": [
+          "The paper is about a method for combining different types of migration models, not a single prediction tool.",
+          "The study only looks at heat-driven movement within the United States, so it does not cover other countries or other climate risks.",
+          "The listing does not say if the code or data used to make these models is available for others to use or check."
+        ]
+      },
+      "actions": [
+        "Verify the specific implementation choices and variance decomposition details in the full PDF to assess the robustness of the ensemble agreement.",
+        "Check the full text for data sources and validation methods used to benchmark the migration projections against historical records."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.15701"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    },
+    {
+      "id": "2612.15808",
+      "arxivId": "2612.15808",
+      "url": "https://arxiv.org/abs/2612.15808",
+      "topic": "Health",
+      "reported": "The authors report that CellDev-LLM achieved a seven-class fate accuracy of 73.9% and a mean absolute error for time to division of 5.50 time points on five cell-level train-test splits.",
+      "metrics": [
+        "73.9% (baseline, 73.0%)",
+        "5.50 time points (baseline, 5.55)",
+        "79.3%"
+      ],
+      "title": "CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis",
+      "authors": "Jingfeng Pan, Manuel Sch\\\"urch, Guoye Guan",
+      "takeaway": "The paper claims that a multimodal large language model framework can predict cellular dynamics during Caenorhabditis elegans embryogenesis by serializing cell history and optionally adding images.",
+      "brief": "The authors propose CellDev-LLM, which uses frozen embeddings from Gemma 3 4B to predict cell fate and division timing from text-serialized cell histories and optional images. They report that the model performs comparably to conventional baselines on five train-test splits, with adding segmented images raising fate accuracy to 79.3%. The evaluation relies on data from one wild-type embryo, and the listing does not establish whether the framework generalizes to other species or developmental stages.\n\nThe strongest reported result is a seven-class fate accuracy of 73.9% and a mean absolute error for time to division of 5.50 time points, measured against matched baselines. The authors state that adding cell size and age to gene expression and lengthening the input window improved performance. The listing does not specify the exact composition of the five cell-level train-test splits or the specific reporter-based gene expression metrics used.\n\nResearchers working on single-cell developmental prediction or multimodal LLM applications in biology may find the benchmark useful. Those seeking general-purpose cellular dynamics models or results from multiple embryos may find the single-embryo scope limiting. The listing does not indicate whether the code or data are publicly available.",
+      "abstract": "Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenesis. Our framework, CellDev-LLM, serializes a short window of a cell's history (cell size, age and reporter-based gene expression assigned by cell identity) as text, optionally adds an image of the cell, extracts frozen embeddings from Gemma 3 4B and trains lightweight predictors on them. Using cell-resolved time-lapse data from one wild-type embryo and five cell-level train-test splits, we evaluated prediction of terminal fate, time to division and future measurements. Given the same measurements, CellDev-LLM performed comparably to the best conventional baselines: averaged over the five splits, its seven-class fate accuracy was 73.9% (baseline, 73.0%) and its mean absolute error for time to division was 5.50 time points (baseline, 5.55). Adding a segmented image raised fate accuracy to 79.3%. For both tasks, adding cell size and age to gene expression and lengthening the input window improved performance. Together, these tasks and matched baselines provide a benchmark for cell-level developmental prediction with multimodal large language models, in which text and images enter through a single input interface.",
+      "takeaways": [
+        "The object is a benchmark framework for cell-level developmental prediction using multimodal LLMs, specifically for C. elegans embryogenesis.",
+        "A visible limit is the reliance on data from one wild-type embryo, which may restrict generalizability claims.",
+        "The artifact status is unclear because the listing does not mention code or data availability."
+      ],
+      "plain": {
+        "reported": "The authors report that their model, CellDev-LLM, correctly predicted the final cell type 73.9% of the time and predicted the time until cell division with an average error of 5.50 time points, based on five separate test sets from one embryo.",
+        "brief": "The authors created a tool called CellDev-LLM that turns records of a cell's size, age, and gene activity into text, and sometimes adds a picture of the cell. It uses a pre-trained AI model called Gemma 3 4B to understand this information and predict what the cell will do next. They tested it on data from one normal C. elegans embryo and found it performed about as well as standard statistical methods. When they added a picture of the cell, the prediction of the final cell type improved to 79.3% accuracy. The study only used data from one embryo, so it is not clear if the method works for other animals or different stages of development.\n\nThe best result they reported was a 73.9% accuracy in predicting the final cell type and an average error of 5.50 time points in predicting when a cell would divide. They also found that including more details like cell size and age, and looking at a longer history of the cell, made the predictions better. The listing does not explain exactly how the five test sets were created or which specific gene activity measures were used.\n\nPeople who study how individual cells develop or who use AI models for biology might find this useful as a test case. People looking for a model that works across many different animals or embryos might find the single-embryo focus too narrow. The listing does not say if the computer code or the data are available for others to use.",
+        "takeaways": [
+          "The main thing being tested is a new way to predict what individual cells will do during early development in a roundworm, using AI that can read text and images.",
+          "A clear limitation is that all the data came from just one normal roundworm embryo, so it is hard to know if the method works elsewhere.",
+          "It is not stated in the listing whether the computer code or the data used in the study are available for download."
+        ]
+      },
+      "actions": [
+        "Verify the exact composition of the five cell-level train-test splits and the specific gene expression metrics in the PDF.",
+        "Check the PDF for statements on code or data availability and any additional ablation studies beyond the reported image addition."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-11",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.15808"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-11T06:39:54.686Z"
+      }
+    }
+  ]
+}
