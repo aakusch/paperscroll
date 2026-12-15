@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-15",
+  "label": "Tue, Dec 15",
+  "minutes": 10,
+  "poolSize": 151,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-15T10:52:57.940Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.18501",
+      "arxivId": "2612.18501",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "topic": "AI",
+      "reported": "The authors report that AI agents advance beyond established research references on 30 of the 41 open problems in their benchmark.",
+      "metrics": [
+        "50 research tasks",
+        "41 open research problems",
+        "20 model-harness configurations"
+      ],
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "authors": "Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng, Xinyi Bai, Yitong Li, Xinyang Han, Yuetai Li, Cara Li, Yiyou Sun, Sunan Xiang, Weichen Zhang, Zhuofeng Li, Bartłomiej Czech, Xiaoyan Fan, Huanhai Zhou, Uday Singh, Huta Banjade, Somnath Das, Kenneth Shum, Yunlin Peng, Kangkai Liang, Jionghao Wang, Kaouther Tlili, Liangchen Yan, Chenzhuo Xue, Yixian Chen, Hodjat Mariji, Yufeng Wang, Yuan He, Xiao Huang, Ke Lin, Ru Wang, Jinduo Zhang, Morteza Ahmadi, Lakhan Bainsla, Shizai Chu, Sergei Dyda, Paul Escapil-Inchauspé, Chao Han, Kangqiao Liu, Nisha Sheoran, Khuram Walayat, Chongyuan Xu, Saiyang Zhang, Chengqi Zhang, Zehong Zhao, Min Chen, Xiao Cui, Chan Li, Xinge Liu, Zheng Miao, Shang Wang, Fu Xu, Lida Xu, Zhongyi Yang, Allen Zang, Minhan Gao, Fubin Yan, Ruxuan Dong, Jingxu Xie, Liheng Lai, Anthony Qin, Yifan Wang, Ted Rothschild, Anwesha Mishra, Rudra Bharat, Muktahal Birring, Robert S. MacKay, Radha Poovendran, Péter Kránitz, Alan Yuille",
+      "takeaway": "The paper introduces OpenPhysics-Bench, a benchmark of 50 physics research tasks with programmatic verifiers to measure autonomous AI progress on open problems.",
+      "brief": "The authors propose a benchmark for evaluating autonomous AI agents on open physics problems where optimal solutions are unknown. Each task uses a programmatic verifier to measure progress beyond established research references.\n\nThe authors report that agents advanced beyond references on 30 of 41 open problems and yielded 35 new scientific results. They note agents succeed more via rigorous proofs and certified computations than new constructions. The listing does not specify the exact verification protocol for the 35 new results beyond independent verification and literature comparison.\n\nResearchers evaluating AI capabilities in scientific discovery or physics automation may find the benchmark relevant. Those not working on autonomous AI agents or physics problem-solving may ignore it.",
+      "abstract": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+      "takeaways": [
+        "The object is a benchmark of 50 physics tasks, 41 of which are open research problems, designed to measure AI progress when optimal solutions are unknown.",
+        "A visible limit is that the benchmark relies on programmatic verifiers and domain-expert review, but the listing does not detail how verifiers handle problems without known optimal solutions beyond the stated reference points.",
+        "The artifact status is a declared code repository at https://github.com/OpenRSI-Foundation/openphysics-bench, but the listing does not confirm whether the repository contains the full benchmark, verifiers, or agent harnesses."
+      ],
+      "plain": {
+        "reported": "The authors report that their AI systems improved upon known best answers for 30 out of 41 unsolved physics problems in their test set.",
+        "brief": "The authors created a test set of 50 physics problems to see if AI can make real progress on questions that scientists have not yet fully solved. They use automated checks to measure if the AI did better than what is already known in the literature.\n\nThe authors say their AI systems beat the known best answers on 30 of the 41 unsolved problems and produced 35 new scientific findings. They found the AI was better at proving things and doing certified calculations than at inventing new structures or optimizing systems. The text does not explain exactly how the 35 new findings were checked by independent experts.\n\nPeople studying how AI can do science or automate physics research might find this useful. People not interested in AI agents or physics problems can skip it.",
+        "takeaways": [
+          "The main thing is a test set of 50 physics problems, 41 of which are unsolved, used to measure if AI can do better than current knowledge.",
+          "A clear limit is that the test uses automated checks and expert review, but the text does not explain how these checks work for problems where the perfect answer is not known.",
+          "The code is listed at a specific website, but the text does not say if the website has all the problems, checks, and AI setups used in the study."
+        ]
+      },
+      "actions": [
+        "Verify the declared code repository to confirm the availability of the 50 tasks, programmatic verifiers, and the 20 model-harness configurations used in the evaluation.",
+        "Check the PDF to confirm the specific criteria for 'independent verification' of the 35 new scientific results and the exact definition of 'research reference' for each task."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.18501",
+            "upvotes": 79
+          }
+        ]
+      },
+      "trend": {
+        "votes": 79,
+        "rank": 1,
+        "of": 31,
+        "perDay": 20
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 79,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.19038",
+      "arxivId": "2612.19038",
+      "url": "https://arxiv.org/abs/2612.19038",
+      "topic": "AI",
+      "reported": "The authors report that VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%.",
+      "metrics": [
+        "858K images and depth maps",
+        "4.69M 3D boxes",
+        "8.50M instruction-response pairs"
+      ],
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "authors": "Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou, Xianjin Wu, Yiran Guan, Xiang Bai",
+      "takeaway": "The paper presents ArcheOne-3D, a 3D-native multimodal large language model that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding.",
+      "brief": "The authors claim to present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. They report that VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, while noting that the listing does not establish specific limits or artifacts beyond the stated dataset scale and benchmark comparisons. The paper targets researchers working on spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D.\n\nThe strongest reported result is a 4.2% improvement in success rate on RoboTwin2.0 for VLA models built on the system. The authors state that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models across seven instruction types and four grounding benchmarks. The listing does not specify the exact metrics used for the benchmark comparisons beyond the success rate improvement on RoboTwin2.0.\n\nThe paper is relevant to those interested in 3D object grounding and spatial intelligence systems. It may be less relevant to those focused solely on 2D image-language understanding or who do not require 3D spatial perception capabilities. The code is available at the provided GitHub repository.",
+      "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+      "takeaways": [
+        "The object is a 3D-native MLLM designed for instruction-guided 3D object grounding, extending the MLLM paradigm from 2D to 3D.",
+        "A visible limit is that the listing does not specify the exact metrics used for the benchmark comparisons beyond the success rate improvement on RoboTwin2.0.",
+        "The artifact status is that the code is available at the provided GitHub repository, but the listing does not provide details on the dataset or model weights."
+      ],
+      "plain": {
+        "reported": "The authors report that VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%.",
+        "brief": "The authors claim to present ArcheOne-3D, a 3D-native multimodal large language model that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. They report that VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, while noting that the listing does not establish specific limits or artifacts beyond the stated dataset scale and benchmark comparisons. The paper targets researchers working on spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D.\n\nThe strongest reported result is a 4.2% improvement in success rate on RoboTwin2.0 for VLA models built on the system. The authors state that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models across seven instruction types and four grounding benchmarks. The listing does not specify the exact metrics used for the benchmark comparisons beyond the success rate improvement on RoboTwin2.0.\n\nThe paper is relevant to those interested in 3D object grounding and spatial intelligence systems. It may be less relevant to those focused solely on 2D image-language understanding or who do not require 3D spatial perception capabilities. The code is available at the provided GitHub repository.",
+        "takeaways": [
+          "The object is a 3D-native multimodal large language model designed for instruction-guided 3D object grounding, extending the MLLM paradigm from 2D to 3D.",
+          "A visible limit is that the listing does not specify the exact metrics used for the benchmark comparisons beyond the success rate improvement on RoboTwin2.0.",
+          "The artifact status is that the code is available at the provided GitHub repository, but the listing does not provide details on the dataset or model weights."
+        ]
+      },
+      "actions": [
+        "Verify the specific metrics and benchmark results by reviewing the full PDF, as the listing only provides a summary of the improvements.",
+        "Check the GitHub repository for the code and any additional documentation or dataset details that may not be included in the abstract."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.19038",
+            "upvotes": 56
+          }
+        ]
+      },
+      "trend": {
+        "votes": 56,
+        "rank": 2,
+        "of": 31,
+        "perDay": 14
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 56,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.21728",
+      "arxivId": "2612.21728",
+      "url": "https://arxiv.org/abs/2612.21728",
+      "topic": "AI",
+      "reported": "The authors report that AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0.",
+      "metrics": [
+        "99.25% success on LIBERO",
+        "93.17% on RoboTwin 2.0",
+        "75.0% success"
+      ],
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "authors": "ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu, Qixiu Li, Sen Ye, Chengbo Yuan, Zelong Lv, Lin Luo, Jiaolong Yang, Baining Guo",
+      "takeaway": "The paper claims that adding an auxiliary geometry diffusion transformer to world action models improves robotic manipulation policy learning by providing geometric supervision without creating forward dependencies on the auxiliary branch.",
+      "brief": "The authors propose AuxGeoWAM, which adds an auxiliary geometry diffusion transformer to world action models. This branch denoises current and future XYZ point maps conditioned on visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens. The branch is removed at inference, preserving the original inputs and architecture.\n\nThe authors report 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. They also report 75.0% success on four real-world pick-and-place tasks. The listing notes that geometric supervision is constructed from ground-truth depth in simulation. It does not establish how the method performs when ground-truth depth is unavailable or how robust it is to estimation errors in deployment.\n\nResearchers working on world action models or robotic manipulation policies may find the geometric supervision approach relevant. Those focused on deployment without access to ground-truth depth data may need to verify the method's robustness to estimation errors. The listing does not provide code or repository links.",
+      "abstract": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.",
+      "takeaways": [
+        "The object is a method for adding geometric supervision to world action models for robotic manipulation.",
+        "A visible limit is the reliance on ground-truth depth in simulation, with no established performance when estimation errors are present.",
+        "The artifact status is not established in the listing, as no code or repository is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their method, AuxGeoWAM, achieves 99.25% success on the LIBERO benchmark and 93.17% on the RoboTwin 2.0 benchmark.",
+        "brief": "The authors propose a method called AuxGeoWAM that adds a geometry-focused component to models that learn robotic manipulation. This component helps the model understand 3D positions of objects and the robot's gripper. It uses a special attention mechanism that lets the geometry component learn from visual features but prevents the main policy from relying on it. The geometry component is removed when the model is used in practice, so the original input and architecture are preserved.\n\nThe authors report high success rates on two simulation benchmarks: 99.25% on LIBERO and 93.17% on RoboTwin 2.0. They also report 75.0% success on four real-world pick-and-place tasks. The listing states that the geometric supervision is built from ground-truth depth in simulation. It does not say how well the method works when ground-truth depth is not available or when there are errors in depth estimation during deployment.\n\nPeople who work on models that learn robotic manipulation or on world action models might find this geometric supervision approach useful. People who need to deploy such models without access to perfect depth data should check whether the method handles estimation errors well. The listing does not include code or a repository link.",
+        "takeaways": [
+          "The paper is about a method that adds 3D geometric information to models that learn how to manipulate objects with robots.",
+          "A clear limitation is that the method uses perfect depth data in simulations, and it is not clear how it performs when depth data is imperfect or unavailable.",
+          "The listing does not say whether code or a repository is available, so the artifact status is unknown."
+        ]
+      },
+      "actions": [
+        "Verify the method's performance on real-world tasks where ground-truth depth is unavailable by checking the full PDF for ablation studies on estimation errors.",
+        "Check the full PDF for details on the four real-world pick-and-place tasks and the specific baselines compared."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-14",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.21728",
+            "upvotes": 39
+          }
+        ]
+      },
+      "trend": {
+        "votes": 39,
+        "rank": 3,
+        "of": 31,
+        "perDay": 39
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 39,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-14"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.20313",
+      "arxivId": "2612.20313",
+      "url": "https://arxiv.org/abs/2612.20313",
+      "topic": "AI",
+      "reported": "The authors report that NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16 across 14 open dense and Mixture-of-Experts models.",
+      "metrics": [
+        "54.9% Model FLOPs Utilization (MFU)",
+        "97.5% of linear throughput",
+        "1.13--6.6times the per-GPU throughput"
+      ],
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "authors": "Zhengqing Yuan, Jiahao Li, Qin Zhang",
+      "takeaway": "NexTron is a GPU-agnostic training engine that uses a RAM-centric architecture to decouple model scale and training efficiency from GPU memory capacity.",
+      "brief": "The authors present NexTron, a training engine that keeps persistent model states in host RAM while GPU high-bandwidth memory holds only the working set. This design aims to enable larger batches, less recomputation, and longer contexts by overlapping data movement with GPU execution.\n\nThe authors report up to 54.9% Model FLOPs Utilization (MFU) in BF16 and 97.5% of linear throughput for MoE pre-training on 224 GPUs. They also claim throughput improvements over Megatron Bridge, Megatron Core, and DeepSpeed ZeRO-3, as well as performance on AMD Instinct MI325X GPUs. The listing does not specify the exact hardware configuration for the 54.9% MFU figure beyond the general range of 8 to 224 NVIDIA H100 GPUs.\n\nResearchers working on large-scale model training infrastructure or memory-efficient training techniques may find the architectural details relevant. Those focused solely on model architecture or downstream task performance without interest in training engine internals may find the listing less directly applicable.",
+      "abstract": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
+      "takeaways": [
+        "The object is a software training engine that shifts persistent state to host RAM to reduce GPU memory pressure.",
+        "A visible limit is that the reported MFU and throughput gains are measured on specific NVIDIA and AMD hardware configurations, and the listing does not detail the exact setup for every reported metric.",
+        "The artifact status is not established in the listing, as no code repository or download link is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their software tool, NexTron, reaches a maximum of 54.9% efficiency in using the computer's calculation power when training 14 different large AI models.",
+        "brief": "The authors describe a new software system called NexTron that helps train large AI models. Instead of keeping all the model's data on the fast but limited memory of the graphics cards, it keeps most of the data in the computer's main memory. This allows the system to handle bigger data batches and longer text sequences without running out of space.\n\nThe authors say their system is faster than other popular training tools like Megatron and DeepSpeed. They report specific speed improvements and efficiency numbers when training models with billions of parameters on many graphics cards. They also show that their system works on both NVIDIA and AMD graphics cards. The abstract does not say exactly which specific setup produced the highest efficiency number.\n\nPeople who build or manage the computer systems used to train AI models might find this useful. People who are only interested in how the AI models themselves work or how well they perform on specific tasks might not need this information.",
+        "takeaways": [
+          "The main thing being described is a software tool that moves data between different types of computer memory to make training faster.",
+          "A limitation is that the speed and efficiency numbers are only shown for specific types of computer hardware, and the exact details for each number are not fully listed in the summary.",
+          "It is not stated in the summary whether the software code is available for download or use."
+        ]
+      },
+      "actions": [
+        "Verify the specific hardware configurations and model sizes associated with the 54.9% MFU and 97.5% linear throughput claims in the full PDF.",
+        "Check the full PDF for details on the RAM-centric architecture implementation and any reported overheads or failure modes not mentioned in the abstract."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-12",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.20313",
+            "upvotes": 30
+          }
+        ]
+      },
+      "trend": {
+        "votes": 30,
+        "rank": 5,
+        "of": 31,
+        "perDay": 10
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 30,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-12"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.19052",
+      "arxivId": "2612.19052",
+      "url": "https://arxiv.org/abs/2612.19052",
+      "topic": "Engineering",
+      "reported": "The authors report that a linear support vector machine using the four most significant features achieved an accuracy of 97.05% and a macro F1 score of 0.947 on real-world seismic data.",
+      "metrics": [
+        "accuracy of 97.05%",
+        "macro F1 score of 0.947"
+      ],
+      "title": "A Saturation-aware Model for Adaptive Gain Control in Seismic Signal-based Elephant Detection",
+      "authors": "Jaliya L. Wijayaraja, Malitha N. Wijesundara, Rasanga Malshan Edirisinghe, Janaka L. Wijekoon",
+      "takeaway": "The paper claims to propose an Adaptive Geophone-Sensor Interface using a saturation-aware adaptive gain control approach to address dynamic-range limitations in seismic elephant detection.",
+      "brief": "The authors propose an Adaptive Geophone-Sensor Interface to overcome gain-dependent dynamic-range limits in seismic elephant detection. They report that a linear support vector machine achieved 97.05% accuracy and a 0.947 macro F1 score on real-world seismic data. The listing does not establish whether the interface has been deployed in the field or if the model generalizes beyond the tested conditions.\n\nThe strongest reported evidence is the classification performance of the saturation identification model on controlled and field-collected seismic data. The authors state that thresholding, linear discriminant analysis, and linear support vector machine models were evaluated using stratified five-fold cross-validation. The listing does not specify the total dataset size, the number of elephant events, or the specific field locations used for validation.\n\nResearchers working on seismic signal processing or human-wildlife conflict mitigation may find the adaptive gain control methodology relevant. Those requiring a fully deployed, field-validated early warning system should note that the listing describes a model evaluation rather than a completed operational deployment.",
+      "abstract": "Human--elephant conflict urges a need for reliable, long-range early warning systems. Though seismic signal-based elephant detection is a promising approach, conventional geophone-based systems are constrained by gain-dependent dynamic-range limitations, restricting reliable signal acquisition across varying elephant-to-sensor distances. This study proposes an Adaptive Geophone-Sensor Interface (AGSI) to address this issue using a saturation-aware adaptive gain control approach. The proposed AGSI supersedes a previously developed geophone-sensor interface by supporting adaptive front-end configuration for saturation-aware signal acquisition. The AGSI is supported by a Saturation Identification Model, which was developed to determine whether saturated seismic signal segments are associated with elephant footfall activity rather than non-elephant seismic disturbances. The \\hl{saturation identification model of the AGSI was evaluated} using time- and frequency-domain features that were extracted from real-world seismic data collected under controlled, natural habitat, and HEC-prone field conditions. Thresholding, linear discriminant analysis, and linear support vector machine models were evaluated using stratified five-fold cross-validation. The best-performing model, a linear support vector machine using the four most significant features, achieved an accuracy of 97.05\\% and a macro F1 score of 0.947.",
+      "takeaways": [
+        "The object is a saturation-aware adaptive gain control model for geophone-based seismic elephant detection.",
+        "The visible limit is that the listing reports model accuracy on extracted features but does not confirm end-to-end system deployment or long-term field reliability.",
+        "The artifact status is not established in the listing; no code, dataset, or hardware repository is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that a specific machine learning model correctly identified elephant-related seismic signals 97.05% of the time and had a balanced performance score of 0.947 when tested on real earthquake-like ground vibration data.",
+        "brief": "The authors suggest a new way to adjust the sensitivity of ground vibration sensors to better detect elephants from a distance. They state that their method for identifying elephant footsteps in the data worked well, with a 97.05% success rate in their tests. The text does not say if this system is currently being used in the wild or if it works reliably over long periods.\n\nThe main proof provided is how well their computer model sorted the data into elephant and non-elephant categories. They tested several different sorting methods and found that one specific type of machine learning model performed the best. The text does not explain how many total data samples were used or exactly where the field data was recorded.\n\nPeople who study how to detect animals using ground vibrations or who work on reducing conflicts between humans and wildlife might find this useful. People who need a ready-to-use, proven field system should note that this paper describes a lab-tested model, not a finished product installed in the field.",
+        "takeaways": [
+          "The subject is a computer model that helps ground vibration sensors adjust their sensitivity to better spot elephants.",
+          "The clear limitation is that the paper shows the model works well in tests but does not prove it works reliably in real-world, long-term field use.",
+          "The status of any shared code or data is not mentioned in the provided text."
+        ]
+      },
+      "actions": [
+        "Verify the full PDF to confirm the specific field conditions and dataset size used for the five-fold cross-validation.",
+        "Check the full PDF for any supplementary material or repository links that might contain the saturation identification model or raw seismic data."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.CY"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.19052"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.19089",
+      "arxivId": "2612.19089",
+      "url": "https://arxiv.org/abs/2612.19089",
+      "topic": "Physics",
+      "reported": "The authors report demonstrating a parity-protected topological crossover in the Fermi polaron using up to 24 qubits on a quantum processor.",
+      "metrics": [
+        "up to $N=24$ qubits",
+        "critical threshold at $N=12$"
+      ],
+      "title": "Topological parity protection and Anderson orthogonality catastrophe in the Fermi Polaron",
+      "authors": "Hugo Catala, Germ\\'an Rodrigo",
+      "takeaway": "The paper claims to demonstrate a parity-protected topological crossover in the Fermi polaron and identify a universal Cooper-pair parity bifurcation as evidence of the Anderson orthogonality catastrophe.",
+      "brief": "The authors claim to demonstrate a parity-protected topological crossover in the Fermi polaron using a quantum processor setup with an impurity, Fermi sea, and ancilla qubits.\n\nThey report that above a critical threshold at N=12, multi-branch spectral analysis reveals a universal Cooper-pair parity bifurcation, which they state is direct evidence of the Anderson orthogonality catastrophe. The listing does not specify the exact quantum processor hardware or the specific error rates associated with the 24-qubit implementation.\n\nResearchers studying quantum many-body physics, specifically the Fermi polaron and topological protection mechanisms, may find this relevant. Those not working on quantum simulation of impurity systems or topological phase transitions may ignore it.",
+      "abstract": "We demonstrate a parity-protected topological crossover in the Fermi polaron with up to $N=24$ qubits on a quantum processor, where $N-2$ qubits represent the Fermi sea, one the impurity, and an ancilla implements Ramsey interferometry. Above a critical threshold at $N=12$, multi-branch spectral analysis reveals a universal Cooper-pair parity bifurcation as direct evidence of the Anderson orthogonality catastrophe. Analyzing fundamental and higher-order spectral excitations uncovers well-defined asymptotic susceptibility splittings, confirming that polaron renormalization is protected by bath parity.",
+      "takeaways": [
+        "The object is a quantum simulation of the Fermi polaron using up to 24 qubits to model an impurity in a Fermi sea.",
+        "A visible limit is that the listing does not specify the underlying quantum hardware or the fidelity of the Ramsey interferometry implementation.",
+        "The artifact status is not established in the listing, as no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report showing a specific type of quantum state transition in a model of a particle moving through a sea of other particles, using a machine with 24 quantum bits.",
+        "brief": "The authors say they showed a specific quantum effect in a model of a particle moving through a sea of other particles. They used a machine with 24 quantum bits to simulate this system.\n\nThey say that when the system size reaches 12 bits, they see a specific pattern in the data that proves a known quantum phenomenon called the Anderson orthogonality catastrophe. The text does not say what kind of computer they used or how accurate the measurements were.\n\nPeople who study how particles behave in quantum systems or how to protect quantum information might find this useful. People who do not study these specific physics topics might not need to look at it.",
+        "takeaways": [
+          "The thing being studied is a computer simulation of a particle moving through a group of other particles, using 24 quantum bits.",
+          "A limit we can see is that the text does not say what brand of quantum computer was used or how reliable the results are.",
+          "We do not know if the authors shared their computer code or data, because the listing does not say so."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantum processor hardware and qubit connectivity used for the N=24 simulation in the full PDF.",
+        "Check the full PDF for the definition of the 'multi-branch spectral analysis' method and the specific asymptotic susceptibility splittings reported."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cond-mat.quant-gas",
+        "cond-mat.str-el"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.19089"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.19121",
+      "arxivId": "2612.19121",
+      "url": "https://arxiv.org/abs/2612.19121",
+      "topic": "Security",
+      "reported": "The authors report that an attacker succeeds with probability of order $N^{-1}$, where $N$ is the number of publicly tabulated zeros.",
+      "metrics": [
+        "probability of order $N^{-1}$",
+        "$2\\times 2$ case"
+      ],
+      "title": "Applications of Number Theory in Cryptography",
+      "authors": "Navita Mishra, Razvan Teodorescu",
+      "takeaway": "The paper proposes an encryption scheme using the index of a Riemann zeta zero as the secret key and counting zeros in a scaled interval as the challenge.",
+      "brief": "The authors propose an encryption scheme where the secret key is the index $n$ of a zeta zero $a_N(n)$. The challenge involves counting zeros in the interval $[\\alpha\\, a_N(n), \\beta\\, a_N(n)]$ for public parameters.\n\nWith the key, the answer requires a search of order $O(n)$. Without it, the authors argue that an attacker succeeds with probability of order $N^{-1}$. The listing does not establish experimental validation or specific security bounds beyond this argument.\n\nResearchers in number-theoretic cryptography or random matrix theory may find the proposed scheme relevant. Those requiring empirically verified security proofs or standard cryptographic benchmarks may ignore it.",
+      "abstract": "We explore an application of the statistics of the nontrivial Riemann zeta zeros to cryptography. These zeros are closely tied to the distribution of the primes, and their normalized nearest-neighbor spacings appear to follow the eigenvalue statistics of the Gaussian Unitary Ensemble (GUE), a conjectured connection known as the Montgomery-Odlyzko law that is supported by extensive numerical evidence. We give a self-contained introduction to the relevant random matrix theory, including a maximum-entropy derivation of the Gaussian distribution and an explicit computation of the GUE eigenvalue distribution in the $2\\times 2$ case. We then propose an encryption scheme in which the secret key is the index $n$ of a zeta zero $a_N(n)$ and the challenge is to count the zeros in the interval $[\\alpha\\, a_N(n), \\beta\\, a_N(n)]$ for public $1<\\alpha<\\beta<2$. With the key, the answer requires a search of order $O(n)$; without it, we argue that an attacker succeeds with probability of order $N^{-1}$, where $N$ is the number of publicly tabulated zeros.",
+      "takeaways": [
+        "The object is a proposed encryption scheme based on Riemann zeta zero statistics.",
+        "The visible limit is the reliance on an argument for attacker probability rather than a proven security bound.",
+        "The artifact status is a theoretical proposal with no declared code or implementation."
+      ],
+      "plain": {
+        "reported": "The authors state that a person trying to break the system without the key has a success chance that shrinks as the number of known zeros grows, specifically proportional to the inverse of that count.",
+        "brief": "The authors suggest a way to hide information using the positions of specific mathematical points called Riemann zeta zeros. The hidden message is the position number of one of these points. To unlock it, you must count how many points fall within a specific range defined by public numbers.\n\nIf you have the key, finding the answer takes time proportional to the key's number. If you do not have the key, the authors argue that guessing correctly becomes very unlikely as more zeros are known. The text does not show real-world tests or prove that this method is secure against all possible attacks.\n\nPeople studying advanced math-based security or the statistical patterns of prime numbers might find this interesting. People who need security systems that have been tested in real-world scenarios or meet standard industry requirements might not find this useful.",
+        "takeaways": [
+          "The main idea is a new way to encrypt data using the statistical patterns of Riemann zeta zeros.",
+          "A clear limitation is that the security claim is based on a mathematical argument rather than a proven guarantee or experimental test.",
+          "There is no code or software provided with this paper; it is a theoretical proposal."
+        ]
+      },
+      "actions": [
+        "Verify the mathematical derivation of the attacker success probability in the full PDF.",
+        "Check if the authors provide a concrete implementation or benchmark against standard cryptographic attacks."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.IT",
+        "math.IT",
+        "math.NT",
+        "math.PR"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.19121"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.19175",
+      "arxivId": "2612.19175",
+      "url": "https://arxiv.org/abs/2612.19175",
+      "topic": "Health",
+      "reported": "The authors report that KBMAC achieves the best overall performance among evaluated methods on IU-Xray and MIMIC-CXR.",
+      "metrics": [
+        "METEOR and RadGraph F1 scores of 36.30 and 26.43",
+        "surpassing the strongest baselines by 3.87 and 4.60 points"
+      ],
+      "title": "KBMAC: Knowledge Boundary-Grounded Multi-Agent Collaboration for Medical Report Generation",
+      "authors": "Guanyu Chen, Kaiyan Wang, Jingchi Liao, Jiayu Qian, Huarui Liu, Yang Xu, Qiankun Li, Xianjun Yang",
+      "takeaway": "KBMAC is a modality-specific knowledge boundary-guided multi-agent framework that emulates clinical reporting workflows to constrain unsupported clinical inferences.",
+      "brief": "The authors propose KBMAC, a multi-agent framework using modality-specific knowledge boundary rules to guide medical report generation. They report that it achieves the best overall performance among evaluated methods on the IU-Xray and MIMIC-CXR datasets. On IU-Xray, the method achieves METEOR and RadGraph F1 scores of 36.30 and 26.43, surpassing the strongest baselines by 3.87 and 4.60 points, respectively.\n\nThe listing states that existing methods often lack explicit diagnostic boundary constraints and systematic clinical verification. The authors claim their framework addresses these by integrating specialist interpretation, evidence consultation, and iterative refinement. The provided abstract does not specify the exact baseline models compared or the full set of metrics used on MIMIC-CXR.\n\nResearchers working on medical vision-language models or multi-agent systems for clinical text generation may find this relevant. Those focused solely on single-model fine-tuning without multi-agent coordination may find the framework less applicable. The paper targets the specific problem of hallucination mitigation in medical report generation.",
+      "abstract": "Medical report generation (MRG) is a clinically important task that requires accurate interpretation of imaging findings, appropriate assessment of diagnostic uncertainty, and reliable guidance for patient management. Recent Medical Large Vision-Language Models (Med-LVLMs) have advanced automated reporting by integrating visual perception with powerful language generation. However, limited visual grounding and reliance on linguistic priors may lead to overinterpretation of imaging findings and unsupported diagnoses beyond the modality's capabilities. Existing hallucination mitigation methods improve generation quality and clinical grounding but often lack explicit diagnostic boundary constraints and systematic clinical verification. To address these challenges, we propose KBMAC, a modality-specific knowledge boundary-guided multi-agent framework that emulates clinical reporting workflows. First, we introduce Modality-Specific Knowledge Boundary Rules to characterize finding assessability, descriptive granularity, and diagnostic support strength, constraining unsupported clinical inferences. Second, we develop a Clinically Inspired Multi-Agent Reporting and Consultation mechanism that integrates specialist interpretation, evidence consultation, logical and boundary verification, and iterative refinement through multi-expert consultation. Experiments on IU-Xray and MIMIC-CXR demonstrate that KBMAC achieves the best overall performance among evaluated methods on both datasets. Notably, on IU-Xray, our method achieves METEOR and RadGraph F1 scores of 36.30 and 26.43, surpassing the strongest baselines by 3.87 and 4.60 points, respectively.",
+      "takeaways": [
+        "The object is a multi-agent framework for medical report generation that uses knowledge boundary rules to constrain clinical inferences.",
+        "A visible limit is that the abstract does not detail the specific baselines compared or the full evaluation metrics for the MIMIC-CXR dataset.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors state that their system performs better than other tested systems on two medical image datasets.",
+        "brief": "The authors created a system called KBMAC that uses multiple AI agents to write medical reports. They say it works better than other methods on two datasets: IU-Xray and MIMIC-CXR. On the IU-Xray dataset, it scored 36.30 on METEOR and 26.43 on RadGraph F1, which is higher than the next best methods by 3.87 and 4.60 points.\n\nThe authors say other methods often make up diagnoses that the images do not support. Their system tries to stop this by checking facts and using rules about what the images can actually show. The summary does not list which other systems were compared or all the scores for the second dataset.\n\nPeople who build AI tools for doctors or use multiple AI agents to solve problems might be interested. People who only use single AI models might not need this. The paper focuses on making medical reports more accurate and less prone to errors.",
+        "takeaways": [
+          "The system uses multiple AI agents and specific rules to write medical reports more accurately.",
+          "The summary does not say which other systems were compared or all the scores for the second dataset.",
+          "The summary does not say if the code is available or how to run it."
+        ]
+      },
+      "actions": [
+        "Verify the specific baseline models and full metric results for MIMIC-CXR by reading the full PDF.",
+        "Check the paper for details on the implementation of the multi-agent consultation mechanism and its computational overhead."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.19175"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.19279",
+      "arxivId": "2612.19279",
+      "url": "https://arxiv.org/abs/2612.19279",
+      "topic": "Stats",
+      "reported": "The authors report that for fixed positive definite inputs, local Lipschitz stability yields root-n convergence of the estimated barycenter in D under explicit radial regularity assumptions.",
+      "metrics": [],
+      "title": "A Transport Metric for Elliptical Barycenters: Approximation, Convexity, and Statistical Estimation",
+      "authors": "Eustasio del Barrio, Carlos Matr\\'an, David Rodr\\'iguez-V\\'itores",
+      "takeaway": "The paper claims to define a tractable barycenter for elliptical distributions using a new transport metric D that preserves ellipticity while allowing the radial law to vary.",
+      "brief": "The authors propose a metric D derived from common-direction radial coupling after Bures-Wasserstein alignment to define barycenters for elliptical distributions. They state that the D-objective reduces to a concave maximization over trace-one covariance matrices, ensuring a unique positive definite solution for positive definite inputs. They report root-n convergence of the estimated barycenter under explicit radial regularity assumptions.\n\nThe listing states that the Wasserstein distance is generally not available in closed form for elliptical distributions with different radial laws. It notes that the Wasserstein barycenter need not remain elliptical, which motivates the use of the proposed metric D. The authors derive bounds relative to the elliptically constrained Wasserstein optimum and provide an exact nonelliptical Wasserstein midpoint for illustration.\n\nResearchers working on optimal transport for elliptical models or statistical estimation of distributional means may find this relevant. Those requiring exact Wasserstein barycenters for non-elliptical cases or closed-form solutions for varying radial laws may need to look elsewhere.",
+      "abstract": "The common-direction radial coupling between elliptical distributions provides a simple upper bound for quadratic Wasserstein transport, but its use as a geometry for averaging distributions has not been developed. We study the cost of this coupling after Bures--Wasserstein alignment and show that its square root defines a metric $D$ on the closure of the elliptical model, including distributions with singular covariance matrices. For elliptical distributions with different radial laws, the Wasserstein distance is generally not available in closed form, and the Wasserstein barycenter need not remain elliptical. We therefore use $D$ to define a tractable barycenter that preserves ellipticity while allowing the radial law to vary. Its $D$-objective reduces to a concave maximization over trace-one covariance matrices: one positive definite input ensures a unique positive definite solution, and every positive definite numerical iterate admits an explicit global objective-error bound. We also derive bounds relative to the elliptically constrained Wasserstein optimum. For fixed positive definite inputs, local Lipschitz stability yields root-$n$ convergence of the estimated barycenter in $D$ under explicit radial regularity assumptions. An exact nonelliptical Wasserstein midpoint and reproducible experiments illustrate the effects of model restriction, transport approximation, numerical optimization, and statistical estimation.",
+      "takeaways": [
+        "The object is a new metric D on the closure of the elliptical model that defines a tractable barycenter preserving ellipticity.",
+        "A visible limit is that the Wasserstein distance is generally not available in closed form for elliptical distributions with different radial laws.",
+        "The artifact status is not established in the listing, as no code repository or specific experimental dataset is mentioned."
+      ],
+      "plain": {
+        "reported": "The authors report that for fixed positive definite inputs, local Lipschitz stability yields root-n convergence of the estimated barycenter in D under explicit radial regularity assumptions.",
+        "brief": "The authors propose a new way to measure distance between bell-shaped probability distributions, called metric D, to find an average distribution that stays within the same family. They state that finding this average involves solving a specific mathematical optimization problem that has a unique solution when the input distributions are well-behaved. They report that the estimated average gets closer to the true average at a rate proportional to the square root of the sample size, provided certain smoothness conditions are met.\n\nThe listing states that the standard optimal transport distance between these bell-shaped distributions usually cannot be calculated with a simple formula when their shapes differ. It notes that the standard average of these distributions might not itself be a bell-shaped distribution, which is why the authors use their new metric D. The authors provide mathematical bounds comparing their method to the standard optimal transport approach and show an example of a midpoint calculation.\n\nResearchers working on how to average bell-shaped probability distributions or how to estimate these averages from data may find this relevant. Those who need exact standard optimal transport averages for non-bell-shaped cases or simple formulas for varying distribution shapes may need to look elsewhere.",
+        "takeaways": [
+          "The object is a new distance measure for bell-shaped probability distributions that allows for an average distribution that remains bell-shaped.",
+          "A visible limit is that the standard optimal transport distance between these distributions usually cannot be calculated with a simple formula when their shapes differ.",
+          "The artifact status is not established in the listing, as no code repository or specific experimental dataset is mentioned."
+        ]
+      },
+      "actions": [
+        "Verify the explicit radial regularity assumptions required for the root-n convergence claim in the full PDF.",
+        "Check the full PDF for details on the reproducible experiments and the exact nonelliptical Wasserstein midpoint illustration."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "stat.ME",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.19279"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    },
+    {
+      "id": "2612.19340",
+      "arxivId": "2612.19340",
+      "url": "https://arxiv.org/abs/2612.19340",
+      "topic": "Econ",
+      "reported": "The authors report that in five pre-registered experiments, one sentence describing how the market maker expects informed orders to vary with the value restores the predicted impact and removes most extreme orders.",
+      "metrics": [],
+      "title": "The Missing Response Rule: How AI Informed Traders Misjudge Their Own Price Impact",
+      "authors": "Victoria Ruojie Li",
+      "takeaway": "The paper claims that reasoning language models fail to recognize that market makers infer from orders, leading them to misjudge their own price impact and over-trade.",
+      "brief": "The authors argue that AI traders fail to recognize that market makers infer from orders, causing them to misjudge their own price impact and over-trade.\n\nIn five pre-registered experiments, the authors report that providing a single sentence about market maker expectations restores predicted impact and removes most extreme orders, while stating the pricing rule is fixed has no effect. The listing does not establish whether this effect persists in live markets or with different model architectures.\n\nResearchers studying agent-based market microstructure or the cognitive limits of LLMs in strategic games may find this relevant. Those focused on standard equilibrium computation without behavioral modeling may find it less applicable.",
+      "abstract": "An informed trader earns its information rent only if it understands how its own orders move the price. In Kyle (1985) that impact exists because the market maker reads order flow as a signal. We place reasoning language models in the insider's role and separate three steps that equilibrium analysis takes together: recognising that the market maker infers from orders, computing the price impact this implies, and choosing the optimal order given it. Given the impact coefficients, the model solves the four-round problem exactly or plays the exact myopic rule. Told only that a Bayesian market maker prices order flow, it predicts that its own order will not move the price, and a fifth to a third of its orders exceed five times its advantage. In five pre-registered experiments, one sentence describing how the market maker expects informed orders to vary with the value restores the predicted impact and removes most extreme orders; stating that the pricing rule is fixed has no effect. Given the market maker's belief in numbers, the model computes the exact impact and best-responds, whatever share of the impact is informational. The failure is in the first step. In theory this is the step that matters: in Kyle's market, cursedness and information projection leave the insider's order unchanged, while a trader who expects no inference over-trades without bound. With a mechanical friction, such a trader has a unique equilibrium, can lose money despite perfect information, and is separated from an overconfident trader by the composition of price impact.",
+      "takeaways": [
+        "The object is a reasoning language model acting as an insider in a Kyle (1985) market.",
+        "A visible limit is that the failure is isolated to the first step of recognizing inference, not the subsequent computation of impact.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that in five pre-registered experiments, one sentence describing how the market maker expects informed orders to vary with the value restores the predicted impact and removes most extreme orders.",
+        "brief": "The authors argue that AI traders fail to understand that market makers use order patterns to guess the true value, causing them to misjudge how much their own trades move the price and trade too much.\n\nIn five pre-registered experiments, the authors report that giving the AI a single sentence about how the market maker thinks about order patterns fixes the price impact prediction and stops most extreme trades. Saying the pricing rule is fixed does not help. The listing does not say if this works in real markets or with different AI models.\n\nPeople studying how AI behaves in financial markets or the limits of AI in strategic games might find this useful. People focused on standard math models of markets without human-like errors might find it less useful.",
+        "takeaways": [
+          "The subject is an AI model acting as a trader who knows the true value in a specific market model.",
+          "A clear limit is that the AI fails at the first step of understanding that the market maker is guessing, not at the math steps that follow.",
+          "It is not stated in the listing whether the code or data is available."
+        ]
+      },
+      "actions": [
+        "Verify the specific prompt engineering used to describe the market maker's expectations in the PDF.",
+        "Check the PDF for details on the 'mechanical friction' mentioned in the theoretical section."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC",
+        "q-fin.TR"
+      ],
+      "listing": {
+        "listedOn": "2026-12-15",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.19340"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-15T10:52:57.940Z"
+      }
+    }
+  ]
+}
