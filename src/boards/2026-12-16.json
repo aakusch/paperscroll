@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-16",
+  "label": "Wed, Dec 16",
+  "minutes": 10,
+  "poolSize": 117,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-16T06:40:35.836Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.22573",
+      "arxivId": "2612.22573",
+      "url": "https://arxiv.org/abs/2612.22573",
+      "topic": "AI",
+      "reported": "The authors report that their method reaches 54.98 upright and 54.49 rotated mIoU on DINOv3 capacities ranging from 21M to 6.7B parameters.",
+      "metrics": [
+        "54.98 upright and 54.49 rotated mIoU",
+        "21M to 6.7B parameters",
+        "1.5 GPU-hours"
+      ],
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "authors": "Yao Zhang, Shijie Lian, Bin Yu, Haishan Liu, Changti Wu, Hang Phung, Zheng Hu, Kai Hu, Yichao Du, Zhirui Zhang, Zhaoyang Zeng, Yu Wu, Kai Chen",
+      "takeaway": "The paper claims that plain pretrained visual encoders can master 360-degree panoramic geometry through latent prediction alone without task priors or architectural customization.",
+      "brief": "The authors propose 360°-JEPA, which adapts unmodified visual encoders to unlabeled panoramas by predicting momentum-teacher representations along aligned physical rays. They report that this approach improves rotated segmentation across 15 of 16 diverse pretrained backbones and scales monotonically across six DINOv3 capacities. The method achieves 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap on the largest tested model.\n\nThe strongest reported result is the mIoU performance on DINOv3-L, where the method more than doubles polar semantic retention and boosts depth accuracy by over 10 points. The authors attribute the gain to suppressing projection-induced feature drift by predicting already visible rays across rotated frames. The listing does not establish specific failure modes or limitations regarding scene complexity or extreme deformations.\n\nResearchers working on panoramic image understanding, latent representation learning, or 3D-aware vision models should open this paper. Those focused exclusively on 2D image classification without geometric constraints may ignore it. The paper introduces 360RepBench and a 30,000-pair dataset for evaluating frozen representations.",
+      "abstract": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+      "takeaways": [
+        "The object is a latent prediction framework for 360-degree panoramic images that uses physical ray correspondence to align features across rotations.",
+        "A visible limit is that the method relies on the specific geometric property of spherical panoramas where rotation does not occlude surfaces, which may not generalize to other 3D geometries.",
+        "The artifact status is not established in the listing, as no code repository or dataset download link is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their method reaches 54.98 upright and 54.49 rotated mIoU on DINOv3 capacities ranging from 21M to 6.7B parameters.",
+        "brief": "The authors propose a method called 360°-JEPA that helps standard image recognition models understand 360-degree photos. It does this by predicting what the image should look like from slightly different angles, using a simple mathematical rule. They say this works well for 15 out of 16 different types of base models and gets better as the models get larger. The best model tested scored 54.98 on upright images and 54.49 on rotated images, a measure of how well it identifies objects.\n\nThe best result they show is on a large model called DINOv3-L, where the method significantly improved how well it kept track of objects near the top and bottom of the image. It also made depth estimation more accurate by more than 10 points. The authors say this works because the method fixes errors caused by the way 3D scenes are flattened into 2D images. The summary does not say what situations the method fails in or how it handles very complex scenes.\n\nPeople who study how computers understand 360-degree photos or how to learn from images without labels should look at this paper. People who only work on standard flat photos and do not care about 3D geometry might not need it. The paper also introduces a new test set and a dataset of 30,000 image pairs to help evaluate these models.",
+        "takeaways": [
+          "The main idea is a way to teach computer vision models to understand 360-degree photos by predicting how features should align when the camera rotates.",
+          "A limitation is that this method depends on the specific math of spherical photos, so it might not work for other types of 3D views.",
+          "It is not clear from the summary whether the code or data are available for download, as no links are provided."
+        ]
+      },
+      "actions": [
+        "Verify the mIoU numbers and the 1.5 GPU-hour training cost by checking the full PDF for experimental setup details.",
+        "Confirm the availability of the 360RepBench and PanoEnhance-10K dataset by searching for official release links or contacting the authors."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-14",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.22573",
+            "upvotes": 46
+          }
+        ]
+      },
+      "trend": {
+        "votes": 46,
+        "rank": 1,
+        "of": 17,
+        "perDay": 23
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 46,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-14"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.22951",
+      "arxivId": "2612.22951",
+      "url": "https://arxiv.org/abs/2612.22951",
+      "topic": "AI",
+      "reported": "The authors report that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world.",
+      "metrics": [],
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen",
+      "takeaway": "The paper proposes JiT-World, an agentic world model connecting coding agents and a streaming video model through 2D boxes to create worlds that grow as the user moves.",
+      "brief": "The authors propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose.\n\nThe authors state that experiments show JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world. The abstract does not specify quantitative benchmarks, dataset sizes, or failure rates for these claims. It notes that 2D boxes can be tracked from in-the-wild videos, allowing the model to learn without expensive 3D annotations or scene reconstruction.\n\nResearchers working on interactive world models, agentic systems, or video generation may find the interface between coding agents and video priors relevant. Those focused solely on static scene reconstruction or non-interactive video generation may find the specific agentic loop less applicable.",
+      "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "takeaways": [
+        "The system uses 2D boxes as an interface between coding agents and video models to handle spatial intent and visual realization separately.",
+        "The abstract claims capabilities like out-of-sight dynamics but provides no quantitative metrics or specific evaluation protocols to verify performance.",
+        "A GitHub repository is declared in the metadata, but the abstract does not confirm the availability of code, weights, or datasets."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, JiT-World, allows users to explore a world that builds itself as they move, keeps track of characters and objects even when not visible, and allows for continuous interaction.",
+        "brief": "The authors describe a system called JiT-World that combines two types of AI: coding agents that can build digital structures and video models that can generate realistic images. Instead of building the entire world in advance, the system creates new areas just before the user reaches them. The coding agents decide where objects should be and how they should move, while the video model fills in the visual details like textures and lighting.\n\nThe authors say their tests show that this system can create new world parts on demand, keep track of interactions with non-player characters, and maintain changes in the world even when the user is looking elsewhere. However, the summary does not provide specific numbers, such as how fast the system runs or how accurate the generated visuals are compared to other methods. It does mention that the system learns from standard videos without needing expensive 3D data.\n\nPeople interested in how AI can build interactive virtual environments or how different AI models can work together might find this useful. People who only care about creating static 3D models or generating short video clips without user interaction might not find the specific agentic approach relevant to their work.",
+        "takeaways": [
+          "The system uses simple 2D boxes as a way for the coding AI to tell the video AI where to put things, separating the logic of the world from the visual appearance.",
+          "The summary claims the system works well for dynamic, interactive worlds but does not give specific measurements or test results to prove how well it performs.",
+          "A link to a code repository is provided in the metadata, but the summary does not confirm if the code, models, or data are actually available for download."
+        ]
+      },
+      "actions": [
+        "Verify the existence and completeness of the declared GitHub repository to check for code, model weights, and evaluation scripts.",
+        "Review the full PDF to identify the specific datasets, baselines, and quantitative metrics used to support the claims about persistent interaction and out-of-sight dynamics."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/TencentARC/JiT-World",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-14",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.22951",
+            "upvotes": 41
+          }
+        ]
+      },
+      "trend": {
+        "votes": 41,
+        "rank": 2,
+        "of": 17,
+        "perDay": 21
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 41,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-14"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.11004",
+      "arxivId": "2612.11004",
+      "url": "https://arxiv.org/abs/2612.11004",
+      "topic": "AI",
+      "reported": "The authors report that current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation.",
+      "metrics": [
+        "845 curated audio-video clips"
+      ],
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "authors": "Yijing Chen, Shaojie Zhang, Kaipeng Huang, Wenhui Tan, Ruoceng Zhang, Xin Cheng, Kaisi Guan, Pei Fu, Jian Luan, Ruihua Song",
+      "takeaway": "The paper introduces AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction that organizes interactions along assistant state, cue modality, and expected behavior.",
+      "brief": "The authors propose AV-DuplexBench to evaluate full-duplex audio-visual interaction by combining assistant state, cue modality, and expected behavior into a 2x2x2 taxonomy. This structure is instantiated into nine interaction tasks across 845 curated audio-video clips, using task-specific metrics and harmonic means to aggregate performance.\n\nEvaluations of existing real-time systems reveal substantial performance gaps, specifically that models struggle to ground decisions in continuous visual streams while speaking and fail to balance behavior change with preservation. The listing does not establish specific numerical scores for individual models or the exact composition of the nine tasks beyond the clip count.\n\nResearchers developing real-time audio-visual assistants or evaluating full-duplex interaction dynamics may find this taxonomy useful. Those working on single-modality or turn-based dialogue systems may find the specific focus on simultaneous audio-visual processing and state preservation less directly applicable.",
+      "abstract": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.",
+      "takeaways": [
+        "The object is a benchmark designed to measure both behavioral change and preservation in full-duplex audio-visual settings.",
+        "A visible limit is the reliance on a fixed set of 845 curated clips, which may not cover the full diversity of real-world interaction contexts.",
+        "The artifact status is indicated by a declared GitHub repository URL, though the listing does not confirm the repository's current availability or completeness."
+      ],
+      "plain": {
+        "reported": "The authors report that current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation.",
+        "brief": "The authors propose AV-DuplexBench to evaluate full-duplex audio-visual interaction by combining assistant state, cue modality, and expected behavior into a 2x2x2 taxonomy. This structure is instantiated into nine interaction tasks across 845 curated audio-video clips, using task-specific metrics and harmonic means to aggregate performance.\n\nEvaluations of existing real-time systems reveal substantial performance gaps, specifically that models struggle to ground decisions in continuous visual streams while speaking and fail to balance behavior change with preservation. The listing does not establish specific numerical scores for individual models or the exact composition of the nine tasks beyond the clip count.\n\nResearchers developing real-time audio-visual assistants or evaluating full-duplex interaction dynamics may find this taxonomy useful. Those working on single-modality or turn-based dialogue systems may find the specific focus on simultaneous audio-visual processing and state preservation less directly applicable.",
+        "takeaways": [
+          "The object is a benchmark designed to measure both behavioral change and preservation in full-duplex audio-visual settings.",
+          "A visible limit is the reliance on a fixed set of 845 curated clips, which may not cover the full diversity of real-world interaction contexts.",
+          "The artifact status is indicated by a declared GitHub repository URL, though the listing does not confirm the repository's current availability or completeness."
+        ]
+      },
+      "actions": [
+        "Verify the declared GitHub repository to confirm the availability of the 845 clips and the task-specific metric implementations.",
+        "Review the full paper to identify the specific performance scores for the evaluated systems and the detailed definitions of the nine interaction tasks."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.11004",
+            "upvotes": 26
+          }
+        ]
+      },
+      "trend": {
+        "votes": 26,
+        "rank": 3,
+        "of": 17,
+        "perDay": 26
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 26,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.24800",
+      "arxivId": "2612.24800",
+      "url": "https://arxiv.org/abs/2612.24800",
+      "topic": "AI",
+      "reported": "The authors report that their model reaches 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+      "metrics": [
+        "97.8 on RULER 128K",
+        "95.8 on MRCR v2 256K",
+        "84.2 on IFBench"
+      ],
+      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+      "authors": "Guangran Cheng, Youqing Fang, Xincong Hu, Lingkai Kong, Xintian Shen, Hanyu Sun, Yanan Sun, Yinhao Tang, Yue Wu, Yicheng Xu, Lin Yang, Zhuo Zhang, Qi Zhang",
+      "takeaway": "The paper presents Sage Evolve, an open-source framework using a dual-loop architecture to pair model optimization with dynamic capability observation to prevent evaluation leakage and gaming.",
+      "brief": "The authors propose a self-evolving post-training framework that separates dynamic evaluation from training feedback to avoid overfitting to static benchmarks. They report that their 35B-parameter model achieves specific scores on long-context and instruction-following benchmarks, claiming these gains transfer to public tests. The listing does not specify the exact baseline models compared or the full methodology for the causal consistency checks mentioned.\n\nThe strongest reported evidence is the set of benchmark scores for the Sage-Evolve-35B-A3B model. The authors state that the evaluation component evolves independently to prevent leakage, but the abstract does not detail the specific artifacts or datasets used for the dynamic item banks. The claim of \"strong\" transfer to public benchmarks is supported by the listed numbers but lacks a direct comparison table in the provided text.\n\nResearchers working on post-training evaluation robustness or dynamic benchmarking may find the dual-loop architecture relevant. Those focused solely on static benchmark performance without interest in evaluation methodology may find the framework's complexity unnecessary for their immediate needs.",
+      "abstract": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+      "takeaways": [
+        "The core object is a dual-loop framework that decouples evaluation evolution from training optimization to mitigate rubric gaming.",
+        "A visible limit is the lack of detailed baseline comparisons in the abstract, making it difficult to assess the magnitude of improvement over specific prior works.",
+        "The artifact status is indicated as open-source with a provided GitHub repository link, though the listing does not confirm the completeness or maintenance status of the code."
+      ],
+      "plain": {
+        "reported": "The authors report that their model scores 97.8 on the RULER 128K test, 95.8 on the MRCR v2 256K test, and 84.2 on the IFBench test.",
+        "brief": "The authors suggest a new way to train AI models where the test questions change and evolve separately from the training process. This is meant to stop the model from just memorizing the answers to fixed tests. They say their model gets high scores on several standard tests for handling long texts and following instructions. However, the short summary does not list exactly which older models they beat or how they checked for logical consistency in their tests.\n\nThe main proof they give is the list of high scores their model achieved on specific public tests. They claim their testing system changes on its own to avoid cheating, but they do not explain in the summary what the actual changing questions look like or where they come from. They say the improvements carry over to public tests, and the numbers support this, but there is no side-by-side comparison table in the text provided.\n\nPeople who study how to make AI testing fairer or more dynamic might find this useful. People who only care about getting high scores on fixed tests and do not care about how the tests are built might not need this specific framework.",
+        "takeaways": [
+          "The main thing is a system that keeps the testing process separate from the training process to stop the AI from cheating on fixed tests.",
+          "A clear limitation is that the summary does not say which specific older models were used for comparison, so it is hard to judge how much better the new model is.",
+          "The code is said to be open-source with a link provided, but the summary does not say if the code is complete or actively maintained."
+        ]
+      },
+      "actions": [
+        "Verify the specific baseline models and their scores in the PDF to contextualize the reported 97.8 and 95.8 benchmark results.",
+        "Inspect the GitHub repository to confirm the availability of the Sage Atlas evaluation component and the dynamic item bank implementation."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/InternLM/Sage-Evolve",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-15",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.24800",
+            "upvotes": 24
+          }
+        ]
+      },
+      "trend": {
+        "votes": 24,
+        "rank": 5,
+        "of": 17,
+        "perDay": 24
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 24,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-15"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.22974",
+      "arxivId": "2612.22974",
+      "url": "https://arxiv.org/abs/2612.22974",
+      "topic": "Engineering",
+      "reported": "The authors report that increasing the ODS record length from 0.5 to 5 seconds improves the median MAC relative to the 80-second mean field from 0.9874 to 0.9910, while the magnitude-vector error decreases from 7.23% to 5.50% and the weighted phase mismatch from 5.18° to 4.55°.",
+      "metrics": [
+        "median MAC relative to the 80-s mean field only from 0.9874 to 0.9910",
+        "magnitude-vector error decreases from 7.23% to 5.50%",
+        "weighted phase mismatch from $5.18^\\circ$ to $4.55^\\circ$"
+      ],
+      "title": "Operational Variability as the Accuracy Limit of Phase-Referenced Roving Operational Deflection Shapes",
+      "authors": "Carlos M\\`endez",
+      "takeaway": "The paper claims to establish a practical minimum record-length criterion for sequential phase-referenced ODS measurements and an experimentally measurable repeatability budget by quantifying the error budget of the assumption that sequential local responses remain repeatable after phase referencing.",
+      "brief": "The authors quantify the error budget of the assumption that sequential local responses remain repeatable after phase referencing in roving operational-deflection-shape measurements. They report that the dominant limitation is slow operational variability relative to the motor reference rather than tachometer quantization or spectral-estimator choice, based on measurements from an industrial paperboard rewinder. The listing does not establish whether the findings generalize to other industrial systems or if the specific hardware configuration limits the applicability of the derived record-length criterion.\n\nThe strongest reported result is that increasing a short ODS record from 0.5 to 5 seconds improves the median MAC relative to the 80-second mean field from 0.9874 to 0.9910, while the magnitude-vector error decreases from 7.23% to 5.50% and the weighted phase mismatch from 5.18° to 4.55°. The authors state that HODMD, ESPRIT, interpolated Fourier estimation, sinusoidal least squares, and direct synchronous extraction all approach the same ceiling, indicating that the limitation is physical rather than algorithmic. The listing does not specify the confidence intervals for these measurements or the specific conditions under which the 69% of phase-variation spectral power below 0.05 Hz was observed.\n\nResearchers working on operational deflection shape measurements, vibration analysis, or industrial condition monitoring may find the quantified error budget and record-length criterion useful for experimental design. Those focused on spectral estimation algorithms or tachometer hardware design may find the specific industrial context and the conclusion that estimator choice is not the dominant limitation less directly applicable to their work.",
+      "abstract": "Roving operational-deflection-shape (ODS) measurements assume that sequential local responses remain repeatable after phase referencing. This work quantifies the error budget of that assumption on an industrial paperboard rewinder using 18 spatial points, 36 sequential directional records, 4096-Hz sampling, 80-s waveforms and a once-per-revolution tachometer. Integer-sample trigger timing produces 301/302-sample pulse intervals; an all-pulse linear regression yields residuals of 0.289 samples RMS, essentially the $1/\\sqrt{12} = 0.289$-sample quantization floor, so within-record speed variation is undetectable at the available trigger resolution. In contrast, the registered motor-1X response is not perfectly repeatable. Across non-overlapping 1-s blocks, the energy-weighted amplitude coefficient of variation is 6.52% and the energy-weighted phase standard deviation is $5.04^\\circ$, whereas the median tachometer phase-reference standard error is only $0.186^\\circ$. About 69% of the phase-variation spectral power lies below 0.05 Hz. Consequently, increasing a short ODS record from 0.5 to 5 s improves the median MAC relative to the 80-s mean field only from 0.9874 to 0.9910, while the magnitude-vector error decreases from 7.23% to 5.50% and the weighted phase mismatch from $5.18^\\circ$ to $4.55^\\circ$. HODMD, ESPRIT, interpolated Fourier estimation, sinusoidal least squares and direct synchronous extraction all approach the same ceiling. The dominant limitation is therefore slow operational variability relative to the motor reference rather than tachometer quantization or spectral-estimator choice. This establishes a practical minimum record-length criterion for sequential phase-referenced ODS measurements and an experimentally measurable repeatability budget.",
+      "takeaways": [
+        "The object is the error budget of the repeatability assumption in phase-referenced roving ODS measurements, specifically quantified on an industrial paperboard rewinder.",
+        "A visible limit is that the findings are based on a single industrial system with specific hardware (18 spatial points, 4096-Hz sampling, 80-s waveforms), and the listing does not establish generalizability to other systems or operating conditions.",
+        "The artifact status is not established in the listing; no code, dataset, or repository URL is provided, and the specific measurement data and analysis scripts are not described as available."
+      ],
+      "plain": {
+        "reported": "The authors report that making the measurement record longer, from half a second to five seconds, makes the measured vibration shape match the average shape better, with the match score going from 0.9874 to 0.9910, the size error going down from 7.23% to 5.50%, and the timing error going down from 5.18 degrees to 4.55.",
+        "brief": "The authors measure how much error comes from assuming that vibration measurements taken at different times are repeatable after adjusting for timing. They find that the main problem is slow changes in the machine's operation, not the precision of the timing sensor or the math used to analyze the data. This is based on tests on a paperboard rewinder machine. The listing does not say if these results apply to other machines or if the specific setup limits how widely the findings can be used.\n\nThe best result they report is that making the measurement record longer, from half a second to five seconds, improves the match score from 0.9874 to 0.9910, reduces the size error from 7.23% to 5.50%, and reduces the timing error from 5.18 degrees to 4.55. They say that different math methods all hit the same limit, showing the problem is physical, not mathematical. The listing does not give the uncertainty ranges for these numbers or the exact conditions for the finding that 69% of the timing variation is at very low frequencies.\n\nPeople who measure vibration shapes on machines, analyze vibrations, or monitor industrial equipment might find the error numbers and the rule for how long to record useful for planning their own tests. People who design math algorithms for vibration analysis or build timing sensors might find the specific machine context and the conclusion that the math method is not the main problem less useful for their work.",
+        "takeaways": [
+          "The thing being studied is the error in assuming vibration measurements are repeatable after timing adjustment, measured on a specific paperboard machine.",
+          "A clear limit is that the results come from one specific machine with specific sensors and settings, and the listing does not say if they work for other machines or conditions.",
+          "The status of any code or data is not stated in the listing; no links or descriptions of available files are given."
+        ]
+      },
+      "actions": [
+        "Verify the specific hardware configuration and measurement protocol in the PDF to confirm the applicability of the derived record-length criterion to your own experimental setup.",
+        "Check the PDF for details on the statistical methods used to compute the energy-weighted amplitude coefficient of variation and phase standard deviation, as the listing does not specify the confidence intervals or sample sizes for these metrics."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.22974"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.23035",
+      "arxivId": "2612.23035",
+      "url": "https://arxiv.org/abs/2612.23035",
+      "topic": "Physics",
+      "reported": "The authors report that their model explains collapse, apparent randomness, and Born's rule without breaking any law of quantum physics.",
+      "metrics": [],
+      "title": "Collapsing the cat by crossing the wall",
+      "authors": "B. Eynard",
+      "takeaway": "The paper proposes a mathematical model of quantum measurement using semi-classical analysis to explain state collapse and Born's rule without classical stochastic models.",
+      "brief": "The authors propose a mathematical model where measured states collapse to macroscopic outcomes using semi-classical analysis at large N. They claim this approach solves the Schrödinger's cat paradox by explaining collapse and Born's rule without breaking quantum laws.\n\nThe evidence relies on the non-perturbative decoupling between semi-classical dynamics and Stokes homological coefficients. The listing does not establish experimental validation or specific quantitative benchmarks for this theoretical framework.\n\nResearchers interested in mathematical foundations of quantum measurement and semi-classical analysis may find this relevant. Those seeking experimental physics results or standard quantum information applications may find it less applicable.",
+      "abstract": "We propose a mathematical model of quantum measurement, in which measured states collapse to one of the possible macroscopic outcomes (macroscopic states $|k>$ are weighted by $c_k^N$ so that only the largest $|c_k|$ dominates in the macroscopic large $N$ limit), in a way that seems random (coefficients $c_k$ are deterministic, but are highly non analytic function of all parameters including environment). We propose a general paradigm for \"macroscopic measurement devices\", that produces collapse, relying on the mathematics of semi-classical analysis at large $N$: Stokes phenomenon, wall crossing and resurgence theory (and not relying on a classical stochastic model). In this model, the Schr\\\"odinger's cat paradox is solved, and in fact there is no paradox. The non-perturbative decoupling between the semi-classical dynamics, and the Stokes homological coefficients, is sufficient to explain collapse, apparent randomness and Born's rule, without breaking any law of quantum physics.",
+      "takeaways": [
+        "The object is a theoretical mathematical model for quantum measurement based on semi-classical analysis.",
+        "The visible limit is the absence of reported experimental data or quantitative benchmarks in the listing.",
+        "The artifact status is a theoretical proposal with no declared code or dataset provided."
+      ],
+      "plain": {
+        "reported": "The authors state that their mathematical framework accounts for how quantum systems appear to choose a single outcome and follow probability rules, without violating standard quantum mechanics.",
+        "brief": "The authors suggest a new mathematical way to describe how quantum measurements work. They use advanced math tools called semi-classical analysis to show how a quantum system settles into one definite state. They argue this explains why we see random results and why probabilities follow a specific rule, without needing to add random noise to the equations.\n\nThe support for this claim comes from the mathematical relationship between different parts of the theory. The listing does not show any lab experiments or numerical tests that confirm this model works in the real world.\n\nPeople who study the deep mathematical rules behind quantum physics might find this interesting. People who are looking for new lab techniques or practical quantum computing methods might not find it useful.",
+        "takeaways": [
+          "The main subject is a theoretical math model for how quantum measurements happen.",
+          "A clear limitation is that the listing does not mention any physical experiments or measured numbers.",
+          "There is no computer code or data set mentioned that you can download or use."
+        ]
+      },
+      "actions": [
+        "Verify the mathematical derivations and definitions of Stokes homological coefficients in the full PDF.",
+        "Check the full text for any specific parameter ranges or conditions where the large N limit applies."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.23035"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.23054",
+      "arxivId": "2612.23054",
+      "url": "https://arxiv.org/abs/2612.23054",
+      "topic": "Health",
+      "reported": "The authors report that rerouting reduced simulated PRRS cases by 6 to 9% and PED cases by 6 to 12% over one month (p < 0.05).",
+      "metrics": [
+        "reduced contacts between positive and negative farms by up to 97%",
+        "reduced simulated PRRS cases by 6 to 9%",
+        "total costs for rerouting combined with C&D visits were 244% higher"
+      ],
+      "title": "Epidemiological effectiveness and economic impact of reorganization of farm-visiting vehicle movements using a rerouting strategy and enforcing cleaning events",
+      "authors": "Jason A. Galvis, Gustavo Machado",
+      "takeaway": "The paper claims that a vehicle rerouting strategy combined with enforced cleaning events reduces swine disease transmission risk but incurs substantial economic costs.",
+      "brief": "The authors propose a rerouting strategy for farm-visiting vehicles to reduce disease spread in swine production systems. They integrate GPS tracking, farm disease records, and movement data to simulate shipment scenarios under specific decision rules.\n\nThe strongest reported result is a reduction in simulated PRRS and PED cases over one month, measured against observed movements. The authors note that total costs for the combined strategy were 244% higher than observed movements, with fuel costs increasing by 764%. The listing does not establish whether the risk-ranking score performs well in real-time operational settings or outside the specific production system studied.\n\nResearchers modeling vehicle-mediated disease transmission or evaluating cost-benefit tradeoffs for biosecurity interventions may find the simulation framework relevant. Those seeking low-cost mitigation strategies without significant logistical changes may find the reported cost increases prohibitive.",
+      "abstract": "Vehicle movements, including cabs and trailers, play an important role in spreading swine diseases, including porcine reproductive and respiratory syndrome (PRRS) and porcine epidemic diarrhea (PED). While vehicle cleaning and disinfection (C&D) is critical for reducing transmission risk, additional mitigation strategies, such as rerouting pigs or feed by selecting lower-risk vehicles, may further reduce disease spread. However, logistical and economic costs remain poorly quantified. We evaluated a vehicle rerouting strategy across observed vehicle movements from one swine production system to assess its epidemiological and economic impacts. The study integrated data from 2552 farms, PRRS and PED outbreak records, pig movements, and GPS tracking data for vehicles transporting pigs and feed between January 1, 2025, and January 30, 2026. Using GPS data, we reconstructed vehicle visits to farms, C&D stations, feed mills, and slaughterhouses. We simulated shipment scenarios under decision rules incorporating farm disease status, network connectivity, and travel distance, enforcing C&D after each shipment. Evaluating movements from January 1 to 30, 2026, rerouting reduced contacts between positive and negative farms by up to 97% for some vehicle roles and reduced simulated PRRS cases by 6 to 9% and PED cases by 6 to 12% over one month (p < 0.05). However, total costs for rerouting combined with C&D visits were 244% higher than observed movements, with fuel costs showing the largest increase (764%). Overall, vehicle rerouting combined with C&D reduced transmission risk, but high costs may limit broad implementation. Nevertheless, the risk-ranking score developed could be used independently as a practical decision-support tool for swine companies collecting GPS data to assess infection risk, select lower-risk vehicles, and identify where targeted C&D is warranted.",
+      "takeaways": [
+        "The object is a simulation-based evaluation of vehicle rerouting and cleaning enforcement in a specific swine production network.",
+        "A visible limit is the substantial cost increase, with total costs 244% higher than observed movements, which may restrict broad implementation.",
+        "The artifact status is not established in the listing; no code or repository is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that changing vehicle routes reduced simulated cases of two swine diseases by 6 to 9% and 6 to 12% over one month.",
+        "brief": "The authors suggest changing how trucks move between farms to stop diseases from spreading. They used GPS data and farm records to simulate different trucking schedules.\n\nThey found that the new schedule reduced disease cases in their simulation. However, the new schedule cost 244% more than the current one, mostly because of higher fuel costs. It is not clear if this method works well in real-time or for other farms.\n\nPeople studying how trucks spread disease or looking for ways to stop it might find this useful. People who need cheap ways to stop disease might find the high costs a problem.",
+        "takeaways": [
+          "The study looks at how changing truck routes and cleaning schedules affects disease spread in a specific pig farming system.",
+          "A clear drawback is the high cost, which was 244% higher than the current system.",
+          "The listing does not say if the computer model or data are available for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the simulation parameters and cost calculation methods in the full PDF to assess the robustness of the 244% cost increase.",
+        "Check the full text for details on the risk-ranking score's validation against independent datasets or real-world operational feedback."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "stat.AP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.23054"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.23078",
+      "arxivId": "2612.23078",
+      "url": "https://arxiv.org/abs/2612.23078",
+      "topic": "Security",
+      "reported": "The authors report that PreGuard outperforms existing methods on ImplicitHarmBench while maintaining competitive performance on explicit harmful content detection.",
+      "metrics": [
+        "10K prompts",
+        "200 background events",
+        "9 malicious categories"
+      ],
+      "title": "PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection",
+      "authors": "Yichen Sun, Tailun Chen, Yan Wang, Liheng Zheng, Qirui Liu, Bingyu Zhu, YueFeng Chen, Longtao Huang, Jianan Lin, Zhixuan Chu, Kui Ren",
+      "takeaway": "The paper introduces PreGuard, a framework using external structured knowledge and reasoning paths to detect implicit malicious prompts in LLMs.",
+      "brief": "The authors propose PreGuard to address the limitation of existing guardrails that struggle with implicit malicious prompts leveraging seemingly innocuous terms. They introduce the concept of Contextual Implicit Harmful Prompts and present ImplicitHarmBench, a benchmark of 10K prompts derived from 200 background events across 9 malicious categories.\n\nThe authors report that PreGuard outperforms existing methods on ImplicitHarmBench while maintaining competitive performance on explicit harmful content detection. They state that the approach enables interpretable safety evaluations and refinement of implicit harmful prompts. The listing does not specify the exact quantitative improvement margins or the specific baseline models compared against.\n\nResearchers working on LLM safety, specifically implicit threat detection, may find the benchmark and framework relevant. Those focused solely on explicit content moderation or non-security LLM applications may find the specific focus on implicit malice less directly applicable.",
+      "abstract": "Large Language Models (LLMs) have demonstrated remarkable capabilities, yet are vulnerable to generating harmful content, particularly when exposed to implicit malicious prompts that leverage seemingly innocuous terms with risk background knowledge. Existing guardrail approaches primarily focus on explicit harmful content but struggle with these implicit threats. We introduce the concept of Contextual Implicit Harmful Prompts and present ImplicitHarmBench, a novel benchmark of 10K prompts derived from 200 background events across 9 malicious categories that test guardrails' ability to detect implicit malice. Through causal analysis, we identify confounding factors in conventional guardrail approaches and propose PreGuard, a novel framework that incorporates external structured knowledge and reasoning paths as instrumental variables to overcome these limitations. PreGuard extracts entities from input prompts, retrieves associated background knowledge, and employs logical reasoning to assess potential harm. Comprehensive experiments demonstrate that PreGuard outperforms existing methods on ImplicitHarmBench while maintaining competitive performance on explicit harmful content detection. Our approach not only improves detection accuracy but also enables interpretable safety evaluations and refinement of implicit harmful prompts, establishing a robust defense for LLM applications. The code and data for PreGuard are provided in the software.",
+      "takeaways": [
+        "The object is a detection framework and a new benchmark for implicit malicious prompts in LLMs.",
+        "A visible limit is that the listing does not provide specific accuracy scores or statistical significance for the reported outperformance.",
+        "The artifact status is that the authors state code and data are provided in the software, but no repository URL is listed in the metadata."
+      ],
+      "plain": {
+        "reported": "The authors report that their new system, PreGuard, works better than current tools at finding hidden harmful requests in a new test set they created, while still working well on obvious harmful requests.",
+        "brief": "The authors created a new system called PreGuard to catch hidden harmful instructions that use normal-looking words but have dangerous meanings. They also made a new test set called ImplicitHarmBench with 10,000 examples based on 200 real-world events and 9 types of bad intent.\n\nThe authors say PreGuard beats other methods on their new test set and does well on obvious harmful content too. They claim it helps explain why something is unsafe and allows for fixing the harmful prompts. The summary does not say exactly how much better it is or which specific other tools it was compared to.\n\nPeople studying how to keep AI safe from hidden tricks might find this useful. People only interested in blocking obvious bad words or using AI for non-security tasks might not find this directly helpful.",
+        "takeaways": [
+          "The main thing is a new tool and a new test list for finding hidden bad prompts in AI.",
+          "A clear limit is that the summary does not give exact scores or prove how much better the new tool is.",
+          "The authors say the code and data are available, but the summary does not give a link to download them."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative performance gains and baseline comparisons by reading the full PDF.",
+        "Check the provided software repository to confirm the availability and usability of the ImplicitHarmBench dataset and PreGuard code."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.23078"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.23215",
+      "arxivId": "2612.23215",
+      "url": "https://arxiv.org/abs/2612.23215",
+      "topic": "Stats",
+      "reported": "The authors report that allowing the latent distribution to differ across time blocks bounded by launches removes the bias, supported by simulations including one based on an operational score trajectory.",
+      "metrics": [],
+      "title": "Preventing Calibration Bias From Item Launches Under Population Change",
+      "authors": "Paul A. Jewsbury, Manqian Liao, Marco S. Chen, Steven W. Nydick",
+      "takeaway": "The paper claims that item launches under population change bias item calibration even with a correctly specified response model, and that modeling time-varying latent distributions removes this bias.",
+      "brief": "The authors argue that launching items while the test-taker proficiency distribution shifts creates a calibration bias that standard models miss because they ignore the test date. They state that this bias accumulates over repeated launches, making population changes look like item parameter drift, and that explicitly modeling the latent distribution across time blocks bounded by launches eliminates it.\n\nThe evidence consists of simulations, including one based on an operational score trajectory, which support the theoretical results. The listing does not specify the magnitude of the bias removed, the specific operational program used, or the performance of the proposed method on real-world data beyond the simulation context.\n\nResearchers working on large-scale testing programs, item banking, or longitudinal psychometrics should open this paper to understand the mechanism of launch-induced bias. Those not involved in continuous testing or item calibration can ignore it.",
+      "abstract": "In continuous testing programs, items are launched and retired throughout the year while the proficiency distribution changes with test date. We show that this combination can bias item calibration even when the item response model is correctly specified. The missing data created by a launch are missing at random given test date but non-ignorable for calibration models that omit it. A launched item's difficulty is biased by the unmodeled population shift times one minus the anchor reliability, and over repeated launches the bias accumulates until population change appears entirely as item parameter drift. Allowing the latent distribution to differ across time blocks bounded by launches removes the bias. Simulations, including one based on an operational score trajectory, support these results.",
+      "takeaways": [
+        "The object is a statistical bias in item calibration caused by the interaction of item launches and population shifts over time.",
+        "A visible limit is that the evidence is based on simulations, including one derived from an operational trajectory, rather than a full empirical validation on new real-world data.",
+        "The artifact status is not established in the listing; no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that a specific statistical fix—allowing the underlying ability distribution to change over time segments defined by when new test questions are introduced—removes the measurement error, and they show this works in computer-generated tests, including one modeled on a real-world scoring pattern.",
+        "brief": "The authors explain that when a testing program adds new questions while the group of people taking the test changes over the year, the standard math used to score those questions gets skewed. This skew happens even if the basic scoring model is correct, because the model doesn't account for the fact that the test-takers' abilities are shifting. They say this error grows over time, making it look like the questions themselves are changing when it is actually the test-takers who are changing. Their proposed fix is to let the model recognize that the group's ability level changes in chunks between when new questions are added.\n\nThe proof for this idea comes from computer simulations, not just real data. One of these simulations was built to mimic the score patterns of an actual testing program. The listing does not say how big the error was in real life, which specific program was used, or if the fix works perfectly on fresh, untested data.\n\nPeople who manage large-scale standardized tests, design question banks, or study how test scores change over time should look at this paper. People who do not work in these specific areas of testing statistics can skip it.",
+        "takeaways": [
+          "The main subject is a specific type of error in how test questions are scored when new questions are added while the test-taker group changes.",
+          "A clear limitation is that the proof relies on simulated data, including one based on a real program's history, rather than a full test on new, independent real-world data.",
+          "It is not stated in the listing whether the authors have released any code or data for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the simulation design and the 'operational score trajectory' details in the PDF to assess the realism of the test conditions.",
+        "Check the PDF for any mention of code availability or specific operational program names to determine reproducibility and applicability."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME",
+        "stat.AP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.23215"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    },
+    {
+      "id": "2612.23319",
+      "arxivId": "2612.23319",
+      "url": "https://arxiv.org/abs/2612.23319",
+      "topic": "Econ",
+      "reported": "The authors report that total data-related value reaches $345 billion in 2025, accounting for 1.4 per cent of the combined predicted enterprise value of firms in their sample.",
+      "metrics": [
+        "$345 billion in 2025",
+        "1.4 per cent of the combined predicted enterprise value",
+        "3.17 times their labour-cost valuation"
+      ],
+      "title": "The Economic Value of Data Capital: Evidence from an Investment-Based Decomposition of Firm Value",
+      "authors": "Yanik-Pascal F\\\"orster, Luca Gamberi, Julia M. Schmidt",
+      "takeaway": "The paper claims to extend an investment-based decomposition of firm value to quantify the economic value of internally produced data capital for listed US firms.",
+      "brief": "The authors extend an investment-based decomposition of firm value to account for internally produced data capital, using occupational information on data-producing labour to construct data capital stocks for listed US firms over 1995-2025.\n\nThey report that total data-related value reaches $345 billion in 2025, accounting for 1.4 per cent of the combined predicted enterprise value of firms in their sample, with the estimated economic value of existing data assets being 3.17 times their labour-cost valuation. The listing does not establish specific limitations or artifacts beyond the reliance on occupational information and the distinction between existing data assets and economic rents associated with future data production.\n\nResearchers studying firm value decomposition, data capital valuation, or the economic impact of data production in listed US firms may find this relevant. Those not interested in investment-based decompositions or US firm-level data capital estimates may ignore it.",
+      "abstract": "How much of firm value is attributable to data capital, and how does its economic value relate to its production cost? We extend an investment-based decomposition of firm value to account for internally produced data capital. Using occupational information on data-producing labour, we construct data capital stocks for listed US firms over 1995-2025. In our baseline specification, total data-related value reaches $345 billion in 2025 (in 2017 dollars), accounting for 1.4 per cent of the combined predicted enterprise value of firms in our sample. Data accounts for particularly high shares of firm value in Industrials, Technology and Consumer Non-Cyclicals. Its total value grows by a factor of 4.10 over the sample period, primarily driven by capital accumulation rather than asset revaluation. Our framework further distinguishes the value of existing data assets from economic rents associated with future data production, whose relative importance depends on the degree of decreasing returns in data production. The estimated economic value of existing data assets is 3.17 times their labour-cost valuation and 1.57 times their estimated full production cost.",
+      "takeaways": [
+        "The object is an investment-based decomposition of firm value extended to include internally produced data capital for listed US firms.",
+        "A visible limit is the reliance on occupational information to construct data capital stocks, which may not capture all aspects of data production.",
+        "The artifact status is not established in the listing, as no code or dataset is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that the total value related to data is $345 billion in 2025, which is 1.4 percent of the total predicted value of the companies in their study.",
+        "brief": "The authors use a method to break down the value of a company to include the value of data that the company creates itself. They use job information to estimate how much data capital these US companies have from 1995 to 2025.\n\nThey say the total value of data is $345 billion in 2025, which is 1.4 percent of the total value of the companies they studied. The value of existing data is 3.17 times the cost of the labor used to create it. The listing does not say what the specific limits or problems are, other than using job information and separating the value of current data from future data production.\n\nPeople who study how to calculate the value of companies, the value of data, or the economic effect of data in US companies might find this useful. People who are not interested in these topics might not need to read it.",
+        "takeaways": [
+          "The thing being studied is a way to calculate the value of a company that includes the value of data the company makes itself.",
+          "A possible problem is that they use job information to estimate data capital, which might not show everything about how data is made.",
+          "It is not known if there is any code or data available because the listing does not say."
+        ]
+      },
+      "actions": [
+        "Verify the PDF to confirm the methodology for constructing data capital stocks using occupational information.",
+        "Check the PDF for any declared code or dataset availability to assess reproducibility."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-16",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.23319"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-16T06:40:35.836Z"
+      }
+    }
+  ]
+}
