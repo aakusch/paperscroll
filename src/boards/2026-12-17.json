@@ -1,0 +1,670 @@
+{
+  "date": "2026-12-17",
+  "label": "Thu, Dec 17",
+  "minutes": 10,
+  "poolSize": 146,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-17T18:30:27.932Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.21936",
+      "arxivId": "2612.21936",
+      "url": "https://arxiv.org/abs/2612.21936",
+      "topic": "AI",
+      "reported": "The authors report that evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+      "metrics": [
+        "21.6K pairs of hazardous and safe tasks",
+        "9 risk categories",
+        "23 models"
+      ],
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "authors": "Chaozhuo Li, Xin Yao, Yuhui Wang, Zihao Xiao, Zelong Yu, You Wu, Yuanbo Zhao, Chenxi Li, Litian Zhang, Yiming Hei, Lin Shi, Zhiwei Yu, Tian Tian, Huanran Wang, Zheng Liu, Qiwei Ye, Zhongyuan Wang",
+      "takeaway": "The paper proposes Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI that extends beyond machine-centric safety to evaluate whether robotic behaviors cause real-world harm to humans.",
+      "brief": "The authors introduce a benchmark designed to assess human-centric safety in embodied AI, arguing that existing machine-centric evaluations overlook real-world harm to humans and stakeholders. They describe a pipeline generating hazardous scenarios and two components, ESW-Vista and ESW-Arena, containing 21.6K task pairs across 9 risk categories and 6 task dimensions, plus a dynamic self-evolving red teaming module.\n\nThe strongest reported result is that evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies. The listing does not specify the quantitative magnitude of these deficiencies, the specific metrics used to measure harm, or the performance of any individual model. It also does not state whether the benchmark code or data is publicly available.\n\nResearchers working on embodied AI safety, robotic behavior generation, or safety evaluation frameworks may find this relevant. Those focused solely on physical motion constraints or non-embodied AI safety may find the human-centric focus less applicable.",
+      "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+      "takeaways": [
+        "The object is a benchmark (Embodied-SafeWorld) with two sub-components (ESW-Vista, ESW-Arena) and a red teaming module for evaluating human-centric safety in embodied AI.",
+        "A visible limit is that the abstract reports only the qualitative finding of 'widespread deficiencies' without providing specific safety scores, harm rates, or comparative baselines against machine-centric metrics.",
+        "The artifact status is not established in the listing; no code repository, dataset link, or release date is provided."
+      ],
+      "plain": {
+        "reported": "The authors state that when they tested 23 different AI models from 4 different groups, they found that these models generally failed to ensure safety for humans in real-world scenarios.",
+        "brief": "The creators of this paper built a new testing tool called Embodied-SafeWorld. They argue that current safety tests for robots only check if the robot moves safely within physical limits, but do not check if the robot's actions actually hurt people. Their new tool creates many dangerous and safe situations to test robots. It includes 21,600 pairs of tasks covering 9 types of risks and 6 different task types. It also has a system that tries to find weaknesses in specific AI models.\n\nThe main result they report is that the 23 AI models they tested showed widespread problems with keeping humans safe. The summary does not say how bad these problems were, what specific numbers they used to measure safety, or how well any single model performed. It also does not say if the testing tool is available for others to use.\n\nPeople who study robot safety, how robots decide what to do, or how to test AI safety might find this useful. People who only care about robot movement physics or safety in non-robot AI systems might not find it relevant.",
+        "takeaways": [
+          "The main thing this paper presents is a testing tool for checking if AI robots are safe for humans, not just safe in terms of their own movement.",
+          "A clear limitation is that the summary only says the models had 'widespread deficiencies' but does not give specific scores or details on how much harm was measured.",
+          "It is not stated in the summary whether the testing tool or the data used for testing is available for download or use by other researchers."
+        ]
+      },
+      "actions": [
+        "Verify the availability of the Embodied-SafeWorld benchmark code and the ESW-Vista/ESW-Arena datasets by checking the arXiv page or associated project website.",
+        "Review the full PDF to identify the specific quantitative metrics used to measure 'human-centric safety deficiencies' and the detailed performance breakdown of the 23 evaluated models."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-14",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.21936",
+            "upvotes": 191
+          }
+        ]
+      },
+      "trend": {
+        "votes": 191,
+        "rank": 1,
+        "of": 35,
+        "perDay": 64
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 191,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-14"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.11568",
+      "arxivId": "2612.11568",
+      "url": "https://arxiv.org/abs/2612.11568",
+      "topic": "AI",
+      "reported": "The authors report that all evaluated LLMs score below 46% in top-1 hit rate on mid-response turns, measuring the ability to anticipate user focus against explicit focus in follow-up replies.",
+      "metrics": [
+        "40,375-turn real-world benchmark",
+        "below 46% in top-1 hit rate",
+        "under 1% proactive uptake"
+      ],
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "authors": "Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng, Xipeng Qiu",
+      "takeaway": "The paper claims to formulate the User Attention Prediction task and demonstrate that anticipating user focus in multi-turn interactions remains a key challenge for attention-aligned interactive AI.",
+      "brief": "The authors introduce the User Attention Prediction task and construct a 40,375-turn real-world benchmark to test whether models can anticipate user focus against explicit focus in follow-up replies. They report that focus falls before the end of the reply in nearly half of all turns, while new post-focus content sees under 1% proactive uptake. Controlled experiments show that limiting per-turn reception degrades task success, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion.\n\nThe authors state that all evaluated LLMs score below 46% in top-1 hit rate on mid-response turns, where accuracy does not reliably scale with general capability. They note that user profiling, long-term memory, and personal agent frameworks yield limited gains. Supervised fine-tuning captures partial signal but introduces position shortcuts and catastrophic forgetting, leaving the problem of accurately predicting user focus unresolved.\n\nResearchers studying human-AI interaction, attention mechanisms, or multi-turn dialogue systems may find the benchmark and findings relevant. Practitioners building AI assistants may consider the reported friction and communication costs when designing response structures. Those not focused on attention alignment or multi-turn interaction dynamics may find the specific task formulation less directly applicable.",
+      "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+      "takeaways": [
+        "The object is a 40,375-turn real-world benchmark for User Attention Prediction, testing model ability to anticipate user focus in multi-turn interactions.",
+        "A visible limit is that all evaluated LLMs score below 46% in top-1 hit rate on mid-response turns, and accuracy does not reliably scale with general capability.",
+        "The artifact status is a declared code repository at https://github.com/Linxi000/attention-misalignment, though the listing does not confirm its completeness or functionality."
+      ],
+      "plain": {
+        "reported": "The authors report that all tested large language models scored less than 46% on a top-1 accuracy measure for predicting what part of a response a user is focused on, using a benchmark of 40,375 conversation turns.",
+        "brief": "The authors created a new task called User Attention Prediction and built a dataset of 40,375 real conversation turns to test if AI models can guess what part of a response a user is paying attention to. They found that in almost half of the turns, the user's focus was on content that appeared before the end of the AI's reply, and new content added after that point was rarely used by users. Experiments showed that restricting how much information a user receives per turn hurts task success, but putting the predicted focus content at the start of the reply, without changing the rest of the text, reduced the number of turns needed and helped complete tasks.\n\nThe authors state that all the large language models they tested scored below 46% on a top-1 hit rate for predicting user focus in the middle of responses. They also note that this accuracy does not get better just because the model is generally more capable. Methods like user profiling, long-term memory, and personal agent frameworks did not help much. Training models with specific examples captured some of the signal but created problems like relying on position cues and forgetting previously learned information.\n\nPeople who study how humans and AI interact, how attention works in AI, or how multi-turn conversations work might find this useful. People who build AI assistants might think about the communication friction and costs mentioned when designing how responses are structured. People who do not work on attention alignment or multi-turn interactions might not find the specific task directly useful for their work.",
+        "takeaways": [
+          "The main thing being studied is a benchmark of 40,375 conversation turns designed to test if AI can predict what part of a response a user is focused on.",
+          "A clear limitation is that all the AI models tested scored below 46% on predicting user focus in the middle of responses, and this accuracy did not improve with general model capability.",
+          "The authors provide a link to a code repository, but the listing does not confirm whether the code is complete or works as described."
+        ]
+      },
+      "actions": [
+        "Verify the declared code repository at https://github.com/Linxi000/attention-misalignment to confirm it contains the benchmark data and evaluation scripts described in the abstract.",
+        "Review the full PDF to examine the specific experimental setup for the controlled multi-turn experiments and the details of the supervised fine-tuning results."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Linxi000/attention-misalignment",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.11568",
+            "upvotes": 97
+          }
+        ]
+      },
+      "trend": {
+        "votes": 97,
+        "rank": 2,
+        "of": 35,
+        "perDay": 10
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 97,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.25958",
+      "arxivId": "2612.25958",
+      "url": "https://arxiv.org/abs/2612.25958",
+      "topic": "AI",
+      "reported": "The authors report that PixVerse-Omni ranks first on all six V-Pitfalls dimensions under the three-judge aggregate and achieves the highest overall score in the reported RBench comparison.",
+      "metrics": [
+        "90-second videos at 2K resolution",
+        "up to 99% video attention sparsity",
+        "reducing serving compute cost by approximately 60%"
+      ],
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "authors": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen, Yinuo Chen, Jingyi Chi, Xinyue Deng, Yuanshu Hu, Henry Huang, Yuchen Jia, Zeyu Jiang, Power Law, Nan Li, Wenxi Li, Xiaoyu Li, Jack Lin, Chengyu Liu, Ethan Liu, Jingyi Liu, Xiaoran Liu, Yiran Liu, Yuanxi Luo, Jensen Ma, Zhixia Pan, Zimo Qu, Yuchen Ren, Limpid Si, Jasper Tian, Ruoxi Tian, Chenyu Wang, Xuanchen Wang, Yiran Wang, Chenxi Xu, Zimo Xu, Yiran Ye, Kevin Zhang, Ryan Zhang, Zixuan Zhang, Jingran Zhou, Snow Yuri, Daquan Zhou, Changhu Wang",
+      "takeaway": "The paper claims to introduce PixVerse-Omni, described as the world's first video model to natively generate 90-second videos at 2K resolution using a single backbone for generation and editing.",
+      "brief": "The authors present PixVerse-Omni as a unified video model that natively generates 90-second 2K videos and handles editing from text, images, and multimodal references without routing to specialist models. They report that the model ranks first on all six V-Pitfalls dimensions under a three-judge aggregate and achieves the highest overall score in the reported RBench comparison, while also claiming a 60% reduction in serving compute cost relative to a full-precision baseline. The listing does not establish the specific hardware, dataset sizes, or independent verification of the leaderboard rankings or the V-Pitfalls evaluation protocol.\n\nResearchers working on long-horizon video generation, sparse attention mechanisms, or multimodal video editing may find the architectural details and reported efficiency gains relevant. Those focused on short-form video generation or models requiring strict task-specific routing may find the unified approach less applicable. The paper is positioned for cinematic and commercial creation, suggesting a focus on high-fidelity, multi-shot content.\n\nThe authors state that the model supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. They introduce V-Pitfalls to evaluate physical plausibility and causal event progression. The reported results are based on the December 15, 2026 Artificial Analysis leaderboards and the RBench comparison.",
+      "abstract": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards, PixVerse-Omni, listed as PixVerse V7, ranks first in both text-to-video tracks and in the top two across all four video tracks. We introduce V-Pitfalls to evaluate physical plausibility and causal event progression. PixVerse-Omni ranks first on all six V-Pitfalls dimensions under the three-judge aggregate and achieves the highest overall score in the reported RBench comparison.",
+      "takeaways": [
+        "The object is a unified video generation and editing model that claims to natively produce 90-second 2K videos without modality-based routing.",
+        "A visible limit is the reliance on specific leaderboard rankings and a newly introduced evaluation metric, V-Pitfalls, whose external validity is not established in the listing.",
+        "The artifact status is indicated by a declared GitHub repository, but the listing does not confirm the availability of weights, code, or the V-Pitfalls evaluation suite."
+      ],
+      "plain": {
+        "reported": "The authors report that their model, PixVerse-Omni, scored highest on all six categories of a new test called V-Pitfalls, which checks if video events follow logical cause-and-effect rules, and also scored highest on a benchmark called RBench.",
+        "brief": "The authors describe a new video creation tool called PixVerse-Omni. They say it is the first to create 90-second videos in high definition (2K resolution) without needing separate tools for different tasks. They claim it is more efficient, using about 60% less computing power than a standard high-precision version, while keeping the same quality. They also say it ranks first on a new test for physical realism and a standard benchmark. However, the text does not explain how the new test was created or if other experts have verified these rankings.\n\nPeople who make long videos or want to edit videos using text and images might find this useful. People who only make short videos or need very specific, separate tools for each task might not find it as helpful. The tool is designed for making movies and commercial ads, so it focuses on high-quality, multi-scene content.\n\nThe authors say the tool can handle up to 40 different camera shots and can use up to 30 images, 5 video clips, and 5 audio clips as guides. They created a new test called V-Pitfalls to check if the video makes physical sense. The results are based on a leaderboard from December 15, 2026, and a comparison on a benchmark called RBench.",
+        "takeaways": [
+          "The main thing is a video tool that claims to make long, high-quality videos and edit them using one system instead of many separate ones.",
+          "A limit is that the results depend on a new test the authors made and a specific leaderboard, which may not be widely accepted or verified by others.",
+          "The authors say they have a code repository, but the text does not say if you can actually download the model or the test tools."
+        ]
+      },
+      "actions": [
+        "Verify the existence and contents of the declared GitHub repository to confirm the availability of the model weights and the V-Pitfalls evaluation code.",
+        "Cross-reference the December 15, 2026 Artificial Analysis leaderboard entries to independently confirm the claimed rankings in the text-to-video and all four video tracks."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.25958",
+            "upvotes": 53
+          }
+        ]
+      },
+      "trend": {
+        "votes": 53,
+        "rank": 3,
+        "of": 35,
+        "perDay": 53
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 53,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.26075",
+      "arxivId": "2612.26075",
+      "url": "https://arxiv.org/abs/2612.26075",
+      "topic": "AI",
+      "reported": "The authors report that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+      "metrics": [],
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "authors": "Junwei Chen, Jinrui Zhang, Zhiyuan Qi, Lei Zhang",
+      "takeaway": "The paper introduces StreamDuo, a complementary on-policy self-distillation framework that harmonizes past and present in streaming video understanding by distilling specialized guidance from history and realtime teachers into a unified student.",
+      "brief": "The authors propose StreamDuo to resolve an intrinsic conflict where retaining visual history improves long-term recall but interferes with real-time perception. They construct two views of privileged information: a History teacher using compact semantic captions and a Realtime teacher using recent frames, then distill their guidance into a unified student via evidence-based routing.\n\nThe authors state that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench. The listing does not provide specific numerical scores, accuracy percentages, or latency measurements for these benchmarks. It also does not specify the exact memory budget constraints or the specific MLLM backbone used for the experiments.\n\nResearchers working on streaming video understanding, multimodal large language models, or on-policy self-distillation may find the complementary input representation strategy relevant. Those focused on static video summarization or non-streaming video question answering may find the specific streaming constraints and memory budget focus less applicable.",
+      "abstract": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+      "takeaways": [
+        "The object is a self-distillation framework for streaming video understanding that uses complementary history and realtime teacher views.",
+        "The visible limit is the lack of specific quantitative metrics in the abstract, leaving the magnitude of performance gains and computational costs unverified.",
+        "The artifact status is indicated by a declared GitHub repository URL, though the listing does not confirm code availability or completeness."
+      ],
+      "plain": {
+        "reported": "The authors report that their model, StreamDuo, performs much better than current leading methods that use only recent frames, memory-based systems, and online video agents when tested on two specific video understanding benchmarks called OVO-Bench and StreamingBench.",
+        "brief": "The authors suggest a new method called StreamDuo to fix a problem in video processing where looking at old video clips helps remember long-term events but hurts the ability to see what is happening right now. They create two separate 'teacher' models: one that looks at short text summaries of past events and another that looks at the most recent video frames. They then combine the lessons from these two teachers into a single student model.\n\nThe authors say their model beats other top-performing systems on two specific tests for video understanding. However, the summary does not give exact scores, percentages, or details about how much computer memory the system uses. It also does not say which specific large language model was used as the base for their system.\n\nPeople who work on processing live video feeds or building AI models that watch videos in real-time might find this useful. People who only work with finished, static videos or do not care about real-time processing might find this less relevant.",
+        "takeaways": [
+          "The main idea is a training method for AI that watches live video, using two different ways of looking at the past and present to improve performance.",
+          "A clear limitation is that the summary does not show the actual numbers or scores, so we cannot see how much better the new method is or how much it costs to run.",
+          "The authors provide a link to a code repository, but the summary does not confirm if the code is complete or ready to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark scores and memory budget constraints by reading the full PDF, as the abstract only claims substantial outperformance without numbers.",
+        "Check the declared GitHub repository to confirm the availability of the StreamDuo code and any associated model weights or evaluation scripts."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/PolyU-VCLab/StreamDuo",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-16",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.26075",
+            "upvotes": 41
+          }
+        ]
+      },
+      "trend": {
+        "votes": 41,
+        "rank": 4,
+        "of": 35,
+        "perDay": 41
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 41,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-16"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.25171",
+      "arxivId": "2612.25171",
+      "url": "https://arxiv.org/abs/2612.25171",
+      "topic": "Physics",
+      "reported": "The authors report that their method achieves 89.99 ACC and 94.54 AUROC on the BindingDB drug-protein interaction benchmark using the Gao/BridgeDPI split.",
+      "metrics": [
+        "89.99 ACC",
+        "94.54 AUROC",
+        "86.80 ACC"
+      ],
+      "title": "Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks",
+      "authors": "Soham Pawar, Madhav Patil, Parthsarathi Samanta, Aryan Sujay, Abhirath Adamane, Ved Savjani, Aryan Bansal",
+      "takeaway": "The paper claims to propose a local-cost-supervised quantum siamese architecture that improves unseen-protein generalization without a post-quantum classical head.",
+      "brief": "The authors propose a local-cost-supervised quantum siamese architecture using switch-controlled local observable blocks for intermediate supervision. They report improved generalization on BindingDB and PneumoniaMNIST datasets without a post-quantum classical head. The listing does not establish whether the reported improvements are statistically significant or robust across different random seeds.\n\nThe strongest reported result is 89.99 ACC and 94.54 AUROC on the BindingDB Gao/BridgeDPI split, compared to 87.71 ACC and 93.11 AUROC for the best baseline. The authors also report 86.80 ACC and 90.24 AUROC on PneumoniaMNIST. The abstract states that the method reduces dependence on classical post-processing but does not specify the computational cost of the weighted aggregation circuit.\n\nResearchers working on quantum machine learning architectures or pairwise similarity learning may find the proposed local observable supervision relevant. Those requiring rigorous statistical validation or code availability may need to verify the implementation details independently.",
+      "abstract": "Quantum siamese networks provide a parameter-efficient way to learn pairwise similarity, but switch-multiplexed designs trained only with final global measurements can lose useful VQC-dependent signal or rely on post-quantum classical heads. We propose a local-cost-supervised quantum siamese architecture. The method introduces switch-controlled local observable blocks for intermediate quantum embeddings distance/overlap supervision and a weighted aggregation circuit that estimates a combined local-global cost term using a single circuit run. This would otherwise have required multiple circuit runs for each of the local cost terms as the state of the circuit collapses after each measurement for the local cost terms. On the BindingDB drug-protein interaction benchmark using the Gao/BridgeDPI split, our method improves unseen-protein generalization without a post-quantum classical head, achieving 89.99 ACC and 94.54 AUROC as compared to 87.71 ACC and 93.11 AUROC for the best Qiamese with post-quantum classical head baseline. We also conduct testing on the PneumoniaMNIST dataset and achieve best metrics of 86.80 ACC and 90.24 AUROC. The results suggest that local observable supervision can improve trainability and reduce dependence on classical post-processing in quantum siamese models.",
+      "takeaways": [
+        "The object is a quantum siamese network architecture with local observable supervision for pairwise similarity learning.",
+        "A visible limit is the lack of reported statistical significance tests or variance across multiple runs in the abstract.",
+        "The artifact status is unclear as no code repository or dataset link is provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their method achieves 89.99 accuracy and 94.54 area under the receiver operating characteristic curve on the BindingDB drug-protein interaction benchmark using the Gao/BridgeDPI split.",
+        "brief": "The authors propose a quantum neural network design that uses local measurements to guide training, aiming to improve how well the model generalizes to new proteins without needing a separate classical computer step after the quantum part. They report better performance on two datasets: BindingDB for drug-protein interactions and PneumoniaMNIST for medical imaging. The abstract does not say if these improvements are statistically significant or if the results hold up across different random initializations.\n\nThe best result they report is 89.99 accuracy and 94.54 AUROC on the BindingDB dataset, which is higher than the best previous method they compared against, which got 87.71 accuracy and 93.11 AUROC. They also report 86.80 accuracy and 90.24 AUROC on the PneumoniaMNIST dataset. The abstract mentions that their method reduces the need for classical post-processing but does not explain how computationally expensive their new circuit design is.\n\nPeople who work on quantum computing for machine learning or who are interested in how to measure similarity between pairs of data using quantum circuits might find this useful. People who need to be sure the results are statistically solid or who want to run the code themselves should check the full paper and look for any released code.",
+        "takeaways": [
+          "The thing being studied is a type of quantum neural network that learns how similar two things are by using measurements taken at different stages of the quantum computation.",
+          "A clear limitation is that the abstract does not show if the performance gains are statistically significant or if they vary a lot between different runs of the experiment.",
+          "It is not clear from the listing whether the code or data used to get these results is available for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the exact implementation of the weighted aggregation circuit and local observable blocks by reviewing the full PDF.",
+        "Check for the availability of code or supplementary materials to reproduce the reported BindingDB and PneumoniaMNIST results."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.25171"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.25174",
+      "arxivId": "2612.25174",
+      "url": "https://arxiv.org/abs/2612.25174",
+      "topic": "Engineering",
+      "reported": "The authors report that their 4D Radar Array-Informed Network improves mAP3D by 7.0% over prior radar networks.",
+      "metrics": [
+        "mAP3D by 7.0%",
+        "39.5 \\times 43.5\\,\\lambda aperture",
+        "180^\\circ-rolled mounting"
+      ],
+      "title": "K-Radar+: 4D Radar Raw ADC Dataset and Array-Informed Network for Autonomous Driving",
+      "authors": "Dong-Hee Paek, Seung-Hyun Song, Woong-Chan Byun, Seung-Hyun Kong",
+      "takeaway": "The paper claims to release a 4D radar dataset with raw ADC samples and array information, and proposes an end-to-end detector using array-informed beamforming.",
+      "brief": "The authors present K-Radar+, a dataset providing raw ADC samples with explicit antenna-array coordinates, and 4DRAIN, a detector using array-informed neural beamforming. They report a 7.0% improvement in mAP3D over prior radar networks and comparable performance to LiDAR and camera detectors. The listing states that code will be publicly available but does not specify a repository URL or current access status.\n\nThe strongest reported result is the 7.0% mAP3D improvement measured against prior radar networks. The authors state the network performs comparably to LiDAR- and camera-based detectors, but the specific benchmark metrics for those comparisons are not detailed in the abstract. The listing does not establish whether the dataset or code is currently accessible or if the reported results are reproducible without the full PDF.\n\nResearchers working on 4D radar perception, raw signal processing, or autonomous driving sensor fusion may find the explicit array physics approach relevant. Those relying solely on point-cloud or power-only radar data without access to raw ADC samples may find the dataset requirements restrictive. The paper is positioned as a contribution to exposing array physics to learning in radar detection.",
+      "abstract": "Four-dimensional (4D) radar remains robust under adverse weather that degrades cameras and LiDAR, yet most public datasets are tapped far downstream of the signal-processing chain---point clouds or power-only tensors---irreversibly discarding phase and any use of the antenna array. This paper presents two contributions built on one principle: expose the array physics to learning. (1) We release K-Radar+, a multimodal 4D radar dataset spanning four weather conditions and, to our knowledge, the first to provide raw analog-to-digital-converter (ADC) samples with explicit array information (antenna-array coordinates and phase calibration)---a $39.5 \\times 43.5\\,\\lambda$ aperture delivering truly 4D imaging. (2) We propose the 4D Radar Array-Informed Network (4DRAIN), to our knowledge the first fully end-to-end 4D radar detector whose beamforming is driven by explicit antenna-array coordinates: Array-Informed Neural Beamforming (AINB) injects the released array information through parameter-free operations, and learns only a zero-initialized Residual Steering (RS) on the physical steering basis. 4DRAIN improves ${\\rm mAP}_{3D}$ by $7.0\\%$ over prior radar networks and performs comparably to LiDAR- and camera-based detectors. Because the array is an explicit input, a single trained 4DRAIN serves both the standard and a $180^\\circ$-rolled mounting by switching only the antenna-array coordinates. K-Radar+ and all code will be publicly available.",
+      "takeaways": [
+        "The object is a 4D radar dataset with raw ADC samples and an array-informed neural network for detection.",
+        "A visible limit is that the dataset requires raw ADC samples and explicit array information, which may not be available in standard radar pipelines.",
+        "The artifact status is stated as publicly available, but no repository URL or access link is provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their 4D Radar Array-Informed Network improves mAP3D by 7.0% over prior radar networks.",
+        "brief": "The authors present K-Radar+, a dataset providing raw ADC samples with explicit antenna-array coordinates, and 4DRAIN, a detector using array-informed neural beamforming. They report a 7.0% improvement in mAP3D over prior radar networks and comparable performance to LiDAR and camera detectors. The listing states that code will be publicly available but does not specify a repository URL or current access status.\n\nThe strongest reported result is the 7.0% mAP3D improvement measured against prior radar networks. The authors state the network performs comparably to LiDAR- and camera-based detectors, but the specific benchmark metrics for those comparisons are not detailed in the abstract. The listing does not establish whether the dataset or code is currently accessible or if the reported results are reproducible without the full PDF.\n\nResearchers working on 4D radar perception, raw signal processing, or autonomous driving sensor fusion may find the explicit array physics approach relevant. Those relying solely on point-cloud or power-only radar data without access to raw ADC samples may find the dataset requirements restrictive. The paper is positioned as a contribution to exposing array physics to learning in radar detection.",
+        "takeaways": [
+          "The object is a 4D radar dataset with raw ADC samples and an array-informed neural network for detection.",
+          "A visible limit is that the dataset requires raw ADC samples and explicit array information, which may not be available in standard radar pipelines.",
+          "The artifact status is stated as publicly available, but no repository URL or access link is provided in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the existence and accessibility of the K-Radar+ dataset and 4DRAIN code by checking the authors' institutional pages or arXiv comments for a repository link.",
+        "Read the full PDF to confirm the specific benchmark datasets and baselines used for the 7.0% mAP3D improvement and the comparisons to LiDAR and camera detectors."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.CV"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.25174"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.25181",
+      "arxivId": "2612.25181",
+      "url": "https://arxiv.org/abs/2612.25181",
+      "topic": "Econ",
+      "reported": "The authors report that welfare-optimal public provision increases cumulative private investment relative to laissez-faire across broad regions of the explored parameter plane.",
+      "metrics": [],
+      "title": "Welfare-optimal epidemic control can increase the private burden of distancing",
+      "authors": "WooJoong Kim, Cheol-Min Ghim",
+      "takeaway": "The paper claims that welfare-optimal epidemic control can increase the private burden of distancing despite perfect instantaneous substitutability between public and private effort.",
+      "brief": "The authors model epidemic intervention in a Stackelberg framework where an authority commits to a mitigation schedule while anticipating individual distancing decisions. They argue that optimal public provision can crowd in private investment rather than substituting for it.\n\nThe reported evidence is theoretical, derived from the explored parameter plane, showing that individuals supply most pre-peak investment while public provision concentrates after private distancing ends. The listing does not establish empirical validation or specific quantitative thresholds for this effect.\n\nResearchers studying the interaction between public health policy and individual economic behavior may find this relevant. Those seeking empirical epidemiological data or specific numerical policy prescriptions should note the listing lacks these details.",
+      "abstract": "Public mitigation might be expected to relieve the private burden of distancing when it supplies the same protective input. We study welfare-optimal epidemic intervention in a Stackelberg framework, in which an authority commits to a mitigation schedule while anticipating the equilibrium of individual distancing decisions it induces. Despite perfect instantaneous substitutability between public and private effort, welfare-optimal public provision increases cumulative private investment relative to laissez-faire across broad regions of the explored parameter plane. This crowding-in can occur even where laissez-faire investment already exceeds the centralized prescription. The optimal temporal allocation offers a clue: individuals supply most pre-peak investment, while public provision concentrates after private distancing ends. Our interpretation is that individuals value earlier distancing more when they anticipate later public protection against the infection risk their effort defers. Individual-level analysis reveals a related complementarity: individuals can increase their cumulative investment when others invest more in mitigation, despite the contemporaneous incentive to free-ride. The response depends on the timing of infection risk. Lower risk before planned effort allows individuals to carry out more of the same plan before infection interrupts it; lower risk afterward makes earlier effort more worthwhile by reducing the chance that it merely postpones infection. Welfare improvement under optimal intervention therefore need not bring relief from private distancing burdens, and when protection is provided---not only how much---shapes how policy interacts with voluntary effort.",
+      "takeaways": [
+        "The object is a theoretical Stackelberg game model of epidemic control and individual distancing.",
+        "A visible limit is that the results are described as occurring across broad regions of the explored parameter plane without specific empirical benchmarks.",
+        "The artifact status is not established in the listing, as no code or dataset is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that the best possible government health measures can lead people to do more of their own protective actions, compared to a situation with no government intervention, in many different scenarios they tested.",
+        "brief": "The authors use a mathematical model where a government decides on health measures while predicting how individuals will react. They suggest that good government action might actually encourage people to do more for themselves, rather than less.\n\nThe evidence comes from their mathematical model, not from real-world data. They show that people tend to act early, while the government acts later. The listing does not say if this was tested with real people or specific numbers.\n\nPeople interested in how government health rules affect personal choices might find this useful. People looking for real-world statistics or specific numbers should know this listing does not provide them.",
+        "takeaways": [
+          "The subject is a mathematical model of how government health rules and personal protective actions interact.",
+          "A clear limitation is that the findings are based on a theoretical model and do not include real-world data or specific numbers.",
+          "It is not stated in the listing whether the authors have shared their code or data."
+        ]
+      },
+      "actions": [
+        "Verify the specific parameter regions and model assumptions by reading the full PDF.",
+        "Check the paper's supplementary materials for any available code or data supporting the theoretical claims."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "physics.soc-ph",
+        "q-bio.PE",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.25181"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.25210",
+      "arxivId": "2612.25210",
+      "url": "https://arxiv.org/abs/2612.25210",
+      "topic": "Stats",
+      "reported": "The authors report that the ambiguity spectrum visualizes and compares different aspects of distributional uncertainty using AR(1)-filtered S&P 500 log returns.",
+      "metrics": [],
+      "title": "Ambiguity operator under sublinear expectation",
+      "authors": "Yifan Li, Hao Yu, Reg Kulperger",
+      "takeaway": "The paper introduces and studies the ambiguity operator under sublinear expectation, defined as the difference between upper and lower expectations.",
+      "brief": "The authors define the ambiguity operator as the difference between upper and lower expectations under sublinear expectation. They establish its properties and introduce the ambiguity spectrum using Fourier test functions to analyze distributional uncertainty.\n\nThe strongest reported result is the visualization of distributional uncertainty features using AR(1)-filtered S&P 500 log returns. The listing does not specify quantitative performance metrics or statistical significance for these examples. It does not establish whether the method outperforms existing probability metrics in a comparative benchmark.\n\nResearchers working on sublinear expectation, robust statistics, or distributional uncertainty may find the structural perspective on test functions relevant. Those seeking standard frequentist hypothesis testing or specific predictive accuracy benchmarks may find the listing insufficient for their immediate needs.",
+      "abstract": "We introduce and study the ambiguity operator under sublinear expectation, defined as the difference between the upper and lower expectations. We establish its basic properties and representations and investigate its behavior under algebraic operations, clarifying how expectation uncertainty behaves under different notions of independence. We then study distributional uncertainty through test functions, interpreting the ambiguity of a transformed random variable as the directional width of the distributional uncertainty set along the direction specified by the test function. This viewpoint reveals connections with probability metrics and leads to the ambiguity null space, a linear space of test functions whose expectations are invariant across the representing probability measures. The null space provides a structural perspective on the choice of test functions for investigating distributional uncertainty. As a concrete illustration, we introduce the ambiguity spectrum based on Fourier test functions, providing a frequency-indexed view of distributional uncertainty. We examine the spectra of classical normal, M-normal, and G-normal distributions and illustrate the approach using AR(1)-filtered S&P 500 log returns. These examples demonstrate how the ambiguity spectrum can visualize and compare different aspects of distributional uncertainty, helping identify features of the underlying uncertainty structure that warrant further investigation. Overall, the ambiguity operator provides a simple and coherent language for describing expectation and distributional uncertainty under sublinear expectation.",
+      "takeaways": [
+        "The object is a mathematical operator measuring the gap between upper and lower expectations in sublinear expectation frameworks.",
+        "A visible limit is the lack of quantitative benchmarks or comparative performance metrics against established probability metrics in the provided abstract.",
+        "The artifact status is theoretical and illustrative, with no code repository declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their new method shows how uncertain a probability distribution is by looking at stock market data from the S&P 500 index.",
+        "brief": "The authors create a new mathematical tool called the ambiguity operator. It measures how much uncertainty exists when we do not know the exact probability distribution, only a range of possible distributions.\n\nThey show this works by applying it to stock market data. The listing does not say if this tool is better than other existing tools or give specific numbers proving its accuracy. It also does not say if the results are statistically significant.\n\nPeople studying advanced probability theory or financial risk might find this useful. People looking for simple, standard statistical tests or specific prediction scores might not find what they need in this summary.",
+        "takeaways": [
+          "The main idea is a new way to measure uncertainty when the exact probability rules are unknown.",
+          "The summary does not show how this method compares to other methods using specific numbers.",
+          "There is no computer code provided with this listing."
+        ]
+      },
+      "actions": [
+        "Verify the specific definitions of upper and lower expectations and the construction of the ambiguity spectrum in the full PDF.",
+        "Check the full paper for any quantitative comparisons or error bounds associated with the S&P 500 log return examples."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "math.PR",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.25210"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.25271",
+      "arxivId": "2612.25271",
+      "url": "https://arxiv.org/abs/2612.25271",
+      "topic": "Security",
+      "reported": "The authors report that their training-free defense keeps 62% of the benefit while recovering 73% of the damage against an adaptive attacker on the same backbone.",
+      "metrics": [
+        "ANLS falls from 0.83 with the correct box to 0.41",
+        "keeps 62% of the benefit",
+        "recovering 73% of the damage"
+      ],
+      "title": "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface",
+      "authors": "Mikhail Tregubov, Pavel Kuznetsov, Yaroslav Starikov",
+      "takeaway": "The paper claims that treating bounding boxes as unverified evidence creates a security interface in vision-language models, which can be defended via a training-free permutation of recurrent state content.",
+      "brief": "The authors define inverse grounding as the reliance on unverified bounding boxes and identify it as a security surface where an attacker controlling four integers can break correct answers. They report that on Qwen3.5-9B, ANLS drops from 0.83 to 0.41 when a correct box is replaced by an attack, and that their defense recovers 73% of this damage against an adaptive attacker. The listing does not establish whether the defense generalizes to non-hybrid backbones or other model families beyond the tested architecture.\n\nResearchers working on vision-language model security or robustness to input manipulation should open this paper to evaluate the proposed recurrent state defense. Those focused solely on OCR accuracy without adversarial considerations may ignore it, as the contribution centers on the security interface rather than baseline performance improvements.\n\nThe artifact status is not established in the listing, as no code repository or dataset link is provided. The visible limit is the reliance on hybrid backbones with explicit recurrent states, which may not apply to all VLM architectures. The object is the security interface created by unverified bounding boxes in VLMs.",
+      "abstract": "A vision-language model reading a document is routinely handed a localisation hint - a bounding box from an OCR or layout model upstream, or from an annotator - and treats it as evidence it did not verify. We call reading such a box inverse grounding and show that it is a security interface: an attacker who controls only those four integers breaks answers a VLM gives correctly without a box: on Qwen3.5-9B its ANLS falls from 0.83 with the correct box to 0.41. A box acts through its authority, which a correct and a random box share and an attack raises, and its content, which decides whether it helps or hurts; no signal we found inside the model tells per item which content to trust, so filtering boxes does little better than dropping them. We therefore defend inside the model. In hybrid backbones, whose linear-attention layers carry an explicit recurrent state, the hint is written at the keys of its own tokens and its influence reaches later reads only through their span, where authority is one direction and content a low-rank rest. A training-free, norm-preserving permutation of the content, drawn afresh per request, keeps the authority and makes the content less informative: the hint is moved rather than erased, and a correct box still helps. Against an adaptive attacker re-run on the defended model, on the same backbone it keeps 62% of the benefit while recovering 73% of the damage.",
+      "takeaways": [
+        "The object is the security interface created by unverified bounding boxes in vision-language models.",
+        "A visible limit is the reliance on hybrid backbones with explicit recurrent states for the defense mechanism.",
+        "The artifact status is not established in the listing, as no code or dataset is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their method without retraining keeps 62% of the helpful effect of the box while fixing 73% of the harm caused by an attacker on the same model type.",
+        "brief": "The authors say that when a visual model reads a document, it often trusts a box drawn around text without checking if it is right. They call this trust a security weakness because a hacker can change the box numbers to make the model give wrong answers. They show that on a specific model, the accuracy score drops from 0.83 to 0.41 when the box is attacked. Their fix changes the internal math of the model without retraining it, and it fixes 73% of the damage caused by a smart attacker. The text does not say if this fix works for other types of models that do not have the specific internal structure they tested.\n\nPeople who study how to make visual models safe from hackers should look at this paper to see how their fix works. People who only care about making the model read text better, without worrying about hackers, might not need this paper because it is about security, not basic reading accuracy.\n\nThe paper does not say if there is a website with the code or data, so we do not know if the tools are available to use. A limit is that the fix only works for models with a specific internal design called hybrid backbones. The main thing they are studying is the security risk created by trusting unverified boxes in visual models.",
+        "takeaways": [
+          "The main thing studied is the security risk created by trusting unverified boxes in visual models.",
+          "A limit is that the fix only works for models with a specific internal design called hybrid backbones.",
+          "The paper does not say if there is a website with the code or data, so we do not know if the tools are available to use."
+        ]
+      },
+      "actions": [
+        "Verify the PDF to confirm the specific model architecture details and the adaptive attacker setup.",
+        "Check for any supplementary material or code release that might clarify the generalizability of the defense to non-hybrid backbones."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.25271"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    },
+    {
+      "id": "2612.25521",
+      "arxivId": "2612.25521",
+      "url": "https://arxiv.org/abs/2612.25521",
+      "topic": "Health",
+      "reported": "The authors report that syntaxin has a significant stabilizing effect on the rate of undocking, in particular in the first minute after granules appear at the cell membrane.",
+      "metrics": [],
+      "title": "Dynamic survival modelling of live-cell imaging data: time-varying effects of syntaxin on the residence time of insulin granules at the membrane",
+      "authors": "Giuliana Cortese, Huong T. Phan, Fabio Scarpa, Nikhil R. Gandasi, Sebastian Barg, Morten Gram Pedersen",
+      "takeaway": "The paper claims that adapting dynamic time-to-event analysis to live-cell imaging data reveals the time-varying stabilizing effect of syntaxin on insulin granule undocking rates.",
+      "brief": "The authors propose a statistical methodology that combines automatic image analysis with dynamic time-to-event models to quantify how syntaxin levels affect the undocking rate of insulin granules over time.\n\nThey report that syntaxin significantly stabilizes undocking, especially within the first minute of membrane appearance, and state that these conclusions are robust to parameter choices in the image analysis algorithm. The listing does not specify quantitative effect sizes, confidence intervals, or the specific benchmark used to measure robustness.\n\nResearchers working on live-cell imaging analysis, statistical methods for time-varying covariates, or the biophysics of insulin secretion may find the methodology relevant. Those not interested in granule docking kinetics or advanced survival analysis may ignore it.",
+      "abstract": "Live cell imaging can simultaneously visualize protein kinetics and the behavior of secretory granules as they approach, attach to (\"dock\") or detach (\"undock\") from the cell membrane. These processes underlie hormone secretion and neurotransmitter release and are disturbed in several diseases. Current data analysis approaches do not exploit the rich temporal and spatial information in the data, and we show here how advanced statistical methods can provide insight into the dynamic effects of proteins on granule docking. We analyzed live cell data of insulin secretory granules and the protein syntaxin. Automatic image analysis was used to extract individual docking and undocking events, as well as dynamic, single-granule syntaxin levels, from the movies. We adapted dynamic time-to-event analysis to account for the time-varying effect of syntaxin on the undocking rate and found that syntaxin has a significant stabilizing effect on the rate of undocking, in particular in the first minute after granules appear at the cell membrane. Our methodology extracts the dynamics of this time-varying effect, revealing how it evolves over time, which remains hidden when simpler approaches are applied. Importantly, the conclusions are robust to the choice of parameters in the image analysis algorithm, suggesting that automatic image analysis combined with advanced statistics are highly useful for analyzing live cell imaging movies.",
+      "takeaways": [
+        "The object is a statistical framework for analyzing time-varying protein effects on granule docking/undocking events in live-cell movies.",
+        "A visible limit is the lack of reported quantitative metrics or specific robustness benchmarks in the abstract, leaving the magnitude of the effect and the scope of parameter sensitivity unspecified.",
+        "The artifact status is unclear because no code, dataset, or repository URL is provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that the protein syntaxin helps keep insulin granules attached to the cell membrane, particularly during the first minute after they arrive.",
+        "brief": "The authors created a new way to analyze video footage of living cells. This method uses computer algorithms to track how insulin granules attach to and detach from the cell surface, and how the amount of a protein called syntaxin changes over time.\n\nThey found that syntaxin makes it less likely for granules to detach, especially in the first minute. They also state that their results hold up even if the settings of the image-tracking software are changed slightly. However, the summary does not say exactly how strong this effect is or how they tested the software settings.\n\nScientists who study how cells release hormones or who develop statistical tools for video data might find this useful. People who do not work in these specific areas might not need to look at it.",
+        "takeaways": [
+          "The main thing being studied is a new statistical method for tracking how proteins affect the movement of tiny sacs inside cells.",
+          "A limitation is that the summary does not give specific numbers showing how strong the effect is or exactly how they tested the reliability of their software.",
+          "It is not known if the computer code or the video data are available for others to use because no links are provided in the summary."
+        ]
+      },
+      "actions": [
+        "Verify the specific statistical model details and the definition of 'robustness' by reading the full PDF.",
+        "Check the supplementary materials or associated repository for the automatic image analysis code and the raw live-cell imaging data used in the study."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "stat.AP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-17",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.25521"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-17T18:30:27.932Z"
+      }
+    }
+  ]
+}
