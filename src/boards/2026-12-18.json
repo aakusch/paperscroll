@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-18",
+  "label": "Fri, Dec 18",
+  "minutes": 10,
+  "poolSize": 155,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-18T18:13:41.144Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.23279",
+      "arxivId": "2612.23279",
+      "url": "https://arxiv.org/abs/2612.23279",
+      "topic": "AI",
+      "reported": "The authors report that AASIST4 reaches a pooled EER of 4.05% on 15 public test benchmarks.",
+      "metrics": [
+        "pooled EER of 4.05%",
+        "best released detector scored on all of them (16.3%)",
+        "pooled EER rises by 59%"
+      ],
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "authors": "Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev, German Berezin, Ksenia Lysikova, Nikita Vasiliev, Ivan Viakhirev, Grach Mkrtchian",
+      "takeaway": "AASIST4 is a speech deepfake detector that generalises across new generators, languages, and channels using a W2V-BERT 2.0 front-end and scaled AASIST graph back-end.",
+      "brief": "The authors present AASIST4, a speech deepfake detector designed to generalise across new generators, languages, and channels. It uses a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages.\n\nThe authors report a pooled EER of 4.05% on 15 public test benchmarks, four times lower than the best released detector scored on all of them (16.3%). They state it is the best system on 16 of the 20 test sets and stays below 1% EER on ten benchmarks. They note that unseen generator families, adversarial filtering, unit selection, and commercial voices remain hard.\n\nResearchers working on speech anti-spoofing, foundation model evaluation, or multilingual audio forensics may find the benchmark comparisons and failure analysis relevant. Those not focused on speech deepfake detection or large-scale audio model evaluation may ignore it.",
+      "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+      "takeaways": [
+        "The object is a speech deepfake detector combining a W2V-BERT 2.0 front-end with a scaled AASIST graph back-end.",
+        "A visible limit is that unseen generator families, adversarial filtering, unit selection, and commercial voices remain hard for the system.",
+        "The artifact status is that the authors release the model, code, data, and the Speech Anti-Spoofing Arena."
+      ],
+      "plain": {
+        "reported": "The authors report that their system achieves a 4.05% error rate on 15 public test sets for detecting fake speech.",
+        "brief": "The authors present a system called AASIST4 that detects fake speech. It is designed to work well even when the fake speech comes from new types of software, different languages, or noisy audio channels. The system uses a specific audio processing component called W2V-BERT 2.0 and a deeper network structure called an AASIST graph back-end. It was trained on 26,000 hours of audio from 42 different collections of speech in more than 40 languages.\n\nThe authors say their system has a 4.05% error rate on 15 public test sets. This is four times better than the best previously released system, which had a 16.3% error rate on the same sets. Their system performed best on 16 out of 20 test sets. They also note that their system still has trouble with certain types of fake speech, such as those from unseen generator families, adversarial filtering, specific unit selections, and commercial voice services.\n\nPeople who study how to detect fake speech, evaluate large AI models for audio, or work with multilingual audio security might find this useful. People who do not work in these specific areas might not need to look at this paper.",
+        "takeaways": [
+          "The main thing being studied is a system for detecting fake speech that combines two specific AI components.",
+          "A clear limitation is that the system still struggles with certain types of fake speech, including those from new software types and commercial voice services.",
+          "The authors have made their model, code, data, and a public leaderboard available for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the reported pooled EER of 4.05% and the comparison against the 16.3% baseline by checking the full PDF and supplementary materials.",
+        "Inspect the released code and data at the provided GitHub repository to confirm the training corpus size and benchmark setup."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/lab260ai/AASIST4",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-14",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.23279",
+            "upvotes": 316
+          }
+        ]
+      },
+      "trend": {
+        "votes": 316,
+        "rank": 1,
+        "of": 50,
+        "perDay": 79
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 316,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-14"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.29160",
+      "arxivId": "2612.29160",
+      "url": "https://arxiv.org/abs/2612.29160",
+      "topic": "AI",
+      "reported": "The authors report that ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory.",
+      "metrics": [
+        "1.6T-parameter model",
+        "24 GB GPU",
+        "748B-parameter model"
+      ],
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "authors": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu, Yufan Deng, Ruiyang Si, Kewei Zhang, Zhen Dong, Yuqi Su, Daquan Zhou",
+      "takeaway": "ESPA is an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution.",
+      "brief": "The authors propose ESPA, a system for running large language models locally on consumer devices by distributing weights across the memory hierarchy and co-optimizing computation with data movement. They report that the system supports models significantly larger than prior local systems and achieves substantial speedups in decoding and time-to-first-token compared to oMLX. The listing does not specify the hardware models, operating systems, or specific benchmark tasks used to generate these performance figures.\n\nThe strongest reported evidence is the execution of a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory. The authors state that this represents models 2.1 times and 16 times larger than prior local systems. They also report up to 15 times faster decoding than oMLX and a reduction in follow-up time-to-first-token from 3 seconds to below 0.1 seconds. The listing does not provide details on the accuracy or quality of the generated outputs relative to cloud-based inference.\n\nResearchers working on on-device inference, memory hierarchy optimization, or local AI privacy may find the architectural details of LUMI, Log-Structured Context, and FusedSearch relevant. Those focused on cloud-based large model training or general-purpose GPU computing may find the specific consumer device constraints less applicable. The paper targets a niche intersection of hardware-aware software engineering and privacy-preserving AI.",
+      "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
+      "takeaways": [
+        "The object is a software system, ESPA, designed to run trillion-parameter models on consumer hardware by leveraging the full memory hierarchy rather than just GPU memory.",
+        "A visible limit is the lack of specified hardware models or benchmark tasks in the abstract, making it difficult to assess the generalizability of the reported speedups and memory capacities.",
+        "The artifact status is indicated by a declared GitHub repository URL, suggesting that code is available for inspection, though the listing does not confirm the completeness or reproducibility of the results."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, ESPA, can run a very large AI model with 1.6 trillion parameters on a laptop that has a graphics card with 24 gigabytes of memory, and a model with 748 billion parameters on a phone with 12 gigabytes of memory.",
+        "brief": "The authors created a system called ESPA that allows large AI models to run directly on personal computers and phones instead of on remote servers. They achieve this by cleverly using all the available memory on the device, not just the fast memory on the graphics card, and by organizing data movement to overlap with calculations. They claim this system can handle models much larger than previous local solutions and is significantly faster at generating text and responding to follow-up questions. The abstract does not say which specific laptop or phone models were used, nor does it describe the specific tests used to measure speed and memory usage.\n\nThe main evidence provided is that the system ran a 1.6 trillion parameter model on a laptop with 24 gigabytes of graphics memory and a 748 billion parameter model on a phone with 12 gigabytes of memory. The authors say these models are 2.1 times and 16 times larger than what previous local systems could handle. They also state that their system is up to 15 times faster at decoding text than a competing tool called oMLX, and that it reduces the time to start generating a response to a follow-up question from 3 seconds to less than 0.1 seconds. The abstract does not mention whether the quality of the AI's answers is the same as when running on cloud servers.\n\nPeople who work on making AI run on personal devices, optimizing how memory is used, or protecting user privacy in local AI might find the technical details of the system's components useful. People who focus on training AI models in data centers or using general-purpose computing power might find the specific constraints of consumer devices less relevant. The paper is aimed at a specific area that combines hardware-aware software design with privacy-focused AI.",
+        "takeaways": [
+          "The thing being described is a software program called ESPA that is designed to run huge AI models on regular consumer electronics by using all the memory available on the device, not just the fast memory on the graphics chip.",
+          "A clear limitation is that the abstract does not list the specific brands or models of the laptops and phones used, nor does it describe the specific tasks or tests used to measure the speed and memory performance, which makes it hard to judge how widely applicable the results are.",
+          "The status of the actual code is indicated by a link to a GitHub repository, which suggests the code is public, but the abstract does not confirm if the code is complete or if the results can be exactly reproduced by others."
+        ]
+      },
+      "actions": [
+        "Verify the specific hardware configurations and benchmark tasks used in the experiments by reading the full PDF, as the abstract only provides general device categories and memory sizes.",
+        "Inspect the declared GitHub repository to confirm the availability of the LUMI, Log-Structured Context, and FusedSearch components and to check for any additional documentation on setup or limitations."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/DAGroup-PKU/ESPA",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.29160",
+            "upvotes": 58
+          }
+        ]
+      },
+      "trend": {
+        "votes": 58,
+        "rank": 2,
+        "of": 50,
+        "perDay": 58
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 58,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.29238",
+      "arxivId": "2612.29238",
+      "url": "https://arxiv.org/abs/2612.29238",
+      "topic": "AI",
+      "reported": "The authors report that among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17.",
+      "metrics": [
+        "5,000 core image-conditioned world specifications",
+        "960 duration-specific memory inputs",
+        "4,961 evaluator-side reference videos"
+      ],
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "authors": "Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang, Hanqing Wang, Zhenhao Zhang, Haitian Zheng, Zhifei Zhang, Truong Nguyen, Jianfei Yang, Yeying Jin, Ming-Hsuan Yang, Felix Heide, Wei Xiong, Enze Xie, Wanhua Li",
+      "takeaway": "The paper presents WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos.",
+      "brief": "The authors introduce a unified benchmark designed to evaluate world generation models across different paradigms using a shared next-state protocol. The benchmark measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, including long-horizon revisitation tests for memory.\n\nThe authors report a recurring tension between perceptual fidelity and world consistency across 44 models and 113 leaderboard runs. They note that strong visual quality often accompanies weak camera control or implausible dynamics, with strict action accuracy decreasing for 18 of 19 models at longer durations.\n\nResearchers working on video synthesis, 3D/4D generation, or interactive world models may find the unified evaluation protocol useful. Those focused solely on static image generation or non-physical simulations may find the specific physical plausibility metrics less relevant.",
+      "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
+      "takeaways": [
+        "The object is a unified benchmark with 5,000 core specifications and 4,961 reference videos for evaluating world generation.",
+        "A visible limit is the reported tension where strong visual quality often accompanies weak camera control or implausible dynamics.",
+        "The artifact status is declared as a public GitHub repository at https://github.com/OpenEnvision/WorldAtlas."
+      ],
+      "plain": {
+        "reported": "The authors report that among 19 models tested at both 30 and 60 seconds, strict action accuracy decreased for 18 models and rendering recovery decreased for 17 models.",
+        "brief": "The authors created a standardized test set to judge AI systems that create persistent virtual worlds. This test set includes 5,000 starting images, 960 memory inputs, and 4,961 reference videos to compare different types of AI models fairly.\n\nThe authors found that models that look visually impressive often fail to maintain consistent physics or respond correctly to user actions. Specifically, when tested over longer time periods, most models became less accurate in following specific actions and recovering scene details.\n\nPeople who build AI systems for video creation, 3D environments, or interactive simulations might find this test set helpful. People who only care about creating single static images or non-physical animations might not need this specific benchmark.",
+        "takeaways": [
+          "The main item is a standardized test set with 5,000 starting images and 4,961 reference videos for judging AI world builders.",
+          "A clear limitation is that models looking good often fail to follow physical rules or user commands consistently.",
+          "The authors state that the code and data are available in a public GitHub repository."
+        ]
+      },
+      "actions": [
+        "Verify the declared GitHub repository URL to confirm the availability of the benchmark code and data.",
+        "Check the PDF to confirm the specific definitions of the 113 leaderboard runs and the 44 models/variants evaluated."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/OpenEnvision/WorldAtlas",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.29238",
+            "upvotes": 56
+          }
+        ]
+      },
+      "trend": {
+        "votes": 56,
+        "rank": 3,
+        "of": 50,
+        "perDay": 56
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 56,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.28817",
+      "arxivId": "2612.28817",
+      "url": "https://arxiv.org/abs/2612.28817",
+      "topic": "AI",
+      "reported": "The authors report that the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960) in High-Level evaluations.",
+      "metrics": [
+        "45.8% of independent variants",
+        "88.1% for humans",
+        "4/240"
+      ],
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "authors": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma, Zhongjie Lao, Hongzhan Lin, Enqiao Lu, Guangyang Wu, Zeyu Liang, Meng Luo, Jinchang Zhang, Yanlin Li, Jixian Liu, Run Liu, Bolong Feng, Yi Zhang, Chongbin Yu, Wangbo Zhao, Lei Wang, Jun Cheng, Pengfei Zhou",
+      "takeaway": "The paper introduces ARC-AGI-3D, a physics-based benchmark for evaluating agent task execution from abstract goals in simulated 3D environments.",
+      "brief": "The authors present ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks along axes of instruction abstraction and robot control. The benchmark includes High-Level and Native tracks to probe rule discovery, planning, memory, and emergencies under matched starts and predicates.\n\nIn High-Level evaluations, the top agent solved 45.8% of independent variants compared to 88.1% for humans, while visual exploration narrowed the abstraction gap but left execution loss. Emergencies remained largely unsolved with a score of 4/240, and the Native track confirmed 48/48 fixed-start task solvability via privileged-state replay, leaving autonomous visuomotor benchmarking open.\n\nResearchers evaluating 3D agent capabilities in physics-based simulations may find the dual-track structure relevant. Teams focused on high-level cognitive decision-making or native robot control interfaces may examine the specific task variants and control constraints. Those without interest in simulated 3D task execution or abstract goal interpretation may ignore this listing.",
+      "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+      "takeaways": [
+        "The object is a physics-based benchmark with 48 tasks across 12 scenes and five domains, structured by instruction abstraction and robot control levels.",
+        "A visible limit is that emergencies remain largely unsolved, with only 4/240 instances resolved in the reported High-Level evaluations.",
+        "The artifact status is established as a code repository at https://github.com/Tulirous/ARC-AGI-3D, though the listing does not confirm if the repository contains the full benchmark implementation or just partial assets."
+      ],
+      "plain": {
+        "reported": "The authors state that their best computer program completed 45.8% of the test scenarios, while human participants completed 88.1% of the same scenarios in the high-level evaluation track.",
+        "brief": "The researchers created a test suite called ARC-AGI-3D to see how well computer agents can perform tasks in 3D computer worlds based on vague instructions. The test has two main parts: one where the agent uses simple commands to move and interact, and another where it controls the robot's parts directly. The test covers 12 different environments and 48 specific tasks.\n\nIn the simple command track, the best computer agent finished 45.8% of the tasks, while humans finished 88.1%. The computer agents got better at understanding the vague instructions but still struggled with actually performing the actions. They also failed at most of the unexpected problem scenarios, solving only 4 out of 240. In the direct control track, the system could complete all 48 tasks when given perfect internal data, but it has not yet been tested with only visual input.\n\nPeople who study how computers can act in 3D worlds might find this test useful. Groups working on making computers understand vague instructions or control robots directly might look at the specific tasks. People who do not care about computer agents in 3D simulations might not need to look at this paper.",
+        "takeaways": [
+          "The main thing being tested is a set of 48 tasks in 12 different 3D computer environments, designed to check if agents can understand vague goals and control robots.",
+          "A clear weakness is that the agents could not handle unexpected problems, solving only 4 out of 240 such situations in the tests.",
+          "The code is available at a specific website, but the listing does not say if the website has all the necessary files to run the full test suite."
+        ]
+      },
+      "actions": [
+        "Verify the GitHub repository to confirm whether it contains the full benchmark code, task definitions, and evaluation scripts for both High-Level and Native tracks.",
+        "Check the PDF to confirm the specific definitions of the 48 tasks and the exact criteria for the 'emergencies' subset that resulted in the 4/240 score."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Tulirous/ARC-AGI-3D",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-17",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.28817",
+            "upvotes": 48
+          }
+        ]
+      },
+      "trend": {
+        "votes": 48,
+        "rank": 4,
+        "of": 50,
+        "perDay": 48
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 48,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-17"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.27233",
+      "arxivId": "2612.27233",
+      "url": "https://arxiv.org/abs/2612.27233",
+      "topic": "Physics",
+      "reported": "The authors report that for q ≤ q_b ≈ 0.1838, the maximally mixed input is a strict local maximizer of the n-letter coherent information for every n.",
+      "metrics": [
+        "q_b=\\frac34(2-\\varrho^2)\\approx0.1838",
+        "q\\le(2-\\sqrt3)/4\\approx0.0670",
+        "q_c=\\frac34(1-\\sqrt{2\\sqrt2-2})\\approx0.06737"
+      ],
+      "title": "On the Low-Noise Quantum Capacity of the Depolarizing Channel",
+      "authors": "Hassan Khodaiemehr, Chen Feng",
+      "takeaway": "The paper claims to determine whether the hashing rate is exact for the quantum capacity of the qubit depolarizing channel at low noise by establishing sharp local theory and converses at every block length.",
+      "brief": "The authors investigate the quantum capacity of the qubit depolarizing channel, specifically whether the hashing rate is exact at low noise levels. They introduce an identity relating input performance to the information learned by the environment versus the receiver about a random Pauli twirl.\n\nThey report a sharp local theory showing the maximally mixed input is a strict local maximizer for q ≤ 0.1838. They also provide converses showing stabilizer and CSS code states never beat hashing below specific thresholds around 0.067. The listing does not establish experimental validation or a complete proof of the full conjecture.\n\nResearchers working on quantum channel capacities, specifically the depolarizing channel, should open this paper. Those not interested in the mathematical bounds of quantum error correction may ignore it.",
+      "abstract": "The qubit depolarizing channel is the standard model of quantum noise. Its quantum capacity vanishes when the total error probability $q$ is at least $1/4$, but it is not known at any $q\\in(0,1/4)$. At low noise the hashing rate is the natural candidate, and degenerate codes improve on it by at most $O(q^2\\log(1/q))$. We study whether hashing is exact at low noise through an identity in which an input beats hashing precisely when the environment learns more than the receiver about a random Pauli twirl of that input. First, a sharp local theory: for $q\\le q_b=\\frac34(2-\\varrho^2)\\approx0.1838$, with $\\varrho$ the plastic number, the maximally mixed input is a strict local maximizer of the $n$-letter coherent information for every $n$, while for every $q$ between $q_b$ and the hashing threshold some finite block beats hashing. Any interval of hashing optimality therefore lies in $[0,q_b]$. Second, converses at every block length: the maximally mixed state of a stabilizer code never beats hashing when $q\\le(2-\\sqrt3)/4\\approx0.0670$, and that of a CSS code never does when $q\\le q_c=\\frac34(1-\\sqrt{2\\sqrt2-2})\\approx0.06737$. The CSS bound rests on a correlation inequality for product measures, proved at every noise level: heavier syndrome classes are, on average, more concentrated. The receiver-step inequality that adds the checks of a binary code one at a time holds for every code exactly when $q\\le q_c$. Further converses cover single stabilizers with arbitrary bias up to $q_b$, codes with a prescribed weight profile or bounded check weight, and outer codes on parity blocks. Third, the full conjecture is equivalent to a single inequality for inputs of total spin zero on the central error shell, while a sharpened receiver-step inequality for CSS codes and a strong data-processing inequality for diagonal inputs are false.",
+      "takeaways": [
+        "The object is the quantum capacity of the qubit depolarizing channel at low noise.",
+        "A visible limit is that the quantum capacity is not known at any q in (0, 1/4) outside the specific bounds provided.",
+        "The artifact status is not established in the listing, as no code or dataset is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that for noise levels up to approximately 0.1838, the simplest input signal is the best local choice for measuring information flow in every block size.",
+        "brief": "The authors study how much information can be sent through a noisy quantum channel, specifically the depolarizing channel. They check if a standard method called the hashing rate gives the exact limit for low noise levels. They use a mathematical identity to compare what the receiver learns versus what the environment learns.\n\nThey show that for noise levels below 0.1838, the simplest input is locally optimal. They also prove that certain error-correcting codes do not improve on the hashing rate for noise levels below 0.067. The listing does not say if these results were tested in a physical experiment or if the full conjecture is proven.\n\nPeople studying the mathematical limits of quantum communication should open this paper. People not interested in the specific math of quantum error correction may ignore it.",
+        "takeaways": [
+          "The subject is the maximum information rate of a specific noisy quantum channel.",
+          "A limit is that the exact capacity is unknown for most noise levels between zero and 0.25.",
+          "The status of any code or data is not stated in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the derivation of the correlation inequality for product measures in the PDF.",
+        "Check the PDF for the specific conditions under which the full conjecture is equivalent to the single inequality for total spin zero inputs."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cs.IT",
+        "math.IT"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-18",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.27233"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.27253",
+      "arxivId": "2612.27253",
+      "url": "https://arxiv.org/abs/2612.27253",
+      "topic": "Engineering",
+      "reported": "The authors report that the proposed router maintains the user-requested operating point across varied scenarios and under time-varying channels.",
+      "metrics": [
+        "6G"
+      ],
+      "title": "Channel-State-Aware Decoder Routing Using Conformal Prediction",
+      "authors": "Omer Levi, Alon Amar, Nir Weinberger",
+      "takeaway": "The paper proposes a decoder routing method using a lightweight classifier and conformal prediction to select operating points for low-density parity-check code decoding.",
+      "brief": "The authors propose a decoder routing method based on a lightweight classifier and a conformal prediction layer. It selects an operating point on the resource-performance tradeoff through a single, interpretable parameter. The method is based on statistical guarantees and is exemplified for decoding low-density parity-check codes.\n\nThe authors state that the router maintains the user-requested operating point across varied scenarios and under time-varying channels. They also state that the guarantee is empirically preserved even when some channel assumptions are relaxed. The abstract does not specify the quantitative performance gains or the exact channel assumptions relaxed.\n\nResearchers working on adaptive decoding for 6G wireless systems or conformal prediction in communication links may find this relevant. Those not interested in dynamic decoder selection or statistical guarantees for channel state adaptation may ignore it.",
+      "abstract": "Wireless communication systems face a fundamental tradeoff between resources and performance at every stage of the communication link. The high data rate demands and stringent reliability requirements of 6G make this tradeoff hard to meet. Typically, the communication channel state varies over time, so a single fixed decoder, tied to a single operating point, is suboptimal in both resources and performance. Prior works target one end of this tradeoff, either high performance or low resource use, but do not adapt the performance or resources to the time-varying channel. In this paper, we propose a decoder routing method based on a lightweight classifier and a conformal prediction layer. The method selects an operating point on this tradeoff through a single, interpretable parameter, and is based on statistical guarantees. We exemplify its use for decoding of low-density parity-check codes, though it is generally applicable to other stages of the communication link that raise the same tradeoff. We show that our proposed router maintains the user-requested operating point across varied scenarios, and under time-varying channels. We also show that the guarantee is empirically preserved even when some of the channel assumptions are relaxed.",
+      "takeaways": [
+        "The object is a decoder routing method for low-density parity-check codes using conformal prediction.",
+        "A visible limit is that the abstract does not quantify the resource-performance tradeoff improvements or specify the exact relaxed channel assumptions.",
+        "The artifact status is not established in the listing, as no code or dataset is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that their routing system keeps the performance level requested by the user consistent across different test situations and changing wireless conditions.",
+        "brief": "The authors suggest a way to choose how much computing power to use for decoding data in wireless networks. They use a simple classifier and a statistical method called conformal prediction to make this choice. The system uses one adjustable setting to balance speed and reliability, and they tested it on a specific type of error-correcting code.\n\nThe authors say their system works well in various scenarios and when the wireless signal changes over time. They also say the statistical reliability of their method holds up even when some of their initial assumptions about the wireless channel are not strictly true. The summary does not say exactly how much better the system is in terms of numbers or which specific assumptions were relaxed.\n\nPeople who design decoding algorithms for next-generation wireless networks or who use statistical prediction methods in communications might find this useful. People who do not care about dynamically adjusting decoder settings or statistical guarantees for wireless channels might skip it.",
+        "takeaways": [
+          "The main thing being studied is a method for choosing how hard a decoder should work on correcting errors in wireless data.",
+          "A clear limitation is that the summary does not give specific numbers showing how much better the method is, nor does it list exactly which assumptions about the wireless channel were relaxed.",
+          "It is not stated in the summary whether the authors have released their code or data for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative metrics for resource and performance tradeoffs in the full PDF.",
+        "Check the full PDF for the definition of the 'single, interpretable parameter' and the specific channel assumptions relaxed."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-18",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.27253"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.27327",
+      "arxivId": "2612.27327",
+      "url": "https://arxiv.org/abs/2612.27327",
+      "topic": "Stats",
+      "reported": "The authors report that mixtures of folded von Mises-Fisher distributions have a better or equal fit than von Mises-Fisher mixtures on text corpora and compositional datasets.",
+      "metrics": [],
+      "title": "The folded von Mises-Fisher distribution",
+      "authors": "Eduardo Garc\\'ia-Portugu\\'es, Jose Guardiola",
+      "takeaway": "The paper presents the folded von Mises-Fisher distribution, a model with a closed-form density and normalizing constant that enables direct likelihood-based inference on the nonnegative orthant of the hypersphere.",
+      "brief": "The authors introduce a distribution derived by applying a componentwise absolute-value transformation to a von Mises-Fisher distribution. They state that this model has a closed-form density and normalizing constant, making likelihood-based inference direct. They also derive maximum-likelihood theory and computationally convenient formulae for specific distance measures.\n\nThe authors report that mixtures of this distribution show better or equal fit compared to standard von Mises-Fisher mixtures on text corpora and compositional datasets. They also note that the resulting prediction regions are much smaller. The listing does not specify the exact quantitative improvements or the specific datasets used for these comparisons.\n\nResearchers working with directional or compositional data on the nonnegative orthant may find the closed-form properties useful. Those requiring specific benchmark comparisons or code implementations should verify the details in the full text, as the abstract does not provide them.",
+      "abstract": "We study the distribution on the nonnegative orthant of the hypersphere obtained by applying a componentwise absolute-value transformation to a von Mises-Fisher distribution. The resulting distribution, known as the folded von Mises-Fisher distribution, has a closed-form density and normalizing constant, hence likelihood-based inference is direct. We derive the maximum-likelihood theory, model properties, such as mode and highest density regions, and computationally convenient formulae for the $L^2$ distance and the Kullback-Leibler divergence. A square-root transformation maps the model to an equally tractable distribution for compositional data and motivates a score test of uniformity on the orthant. On text corpora and compositional datasets, mixtures of folded von Mises-Fisher distributions have a better or equal fit than von Mises-Fisher mixtures, renormalized to the orthant or not, and much smaller prediction regions.",
+      "takeaways": [
+        "The object is a probability distribution on the nonnegative orthant of the hypersphere with a closed-form density.",
+        "The visible limit is the lack of specific quantitative metrics or dataset names in the abstract to substantiate the fit claims.",
+        "The artifact status is unknown because no code repository or supplementary material is declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their new statistical model fits text and composition data at least as well as existing models, with smaller areas of uncertainty.",
+        "brief": "The authors create a new way to describe data that lives on a curved surface, specifically the part where all values are positive. They show that this new description has a simple mathematical formula, which makes it easy to calculate probabilities and find the best fit for data.\n\nThey tested this new model against older models on text data and data about parts of a whole. They say their model fits the data just as well or better, and it predicts outcomes with less uncertainty. The summary does not say exactly how much better or which specific datasets were used.\n\nPeople who analyze data that must be positive or represent parts of a whole might find this useful. People who need to see the exact numbers or use the code should look at the full paper, as the summary does not include them.",
+        "takeaways": [
+          "The main thing is a new mathematical formula for describing positive directional data.",
+          "The limitation is that the summary does not give specific numbers or names of the data used.",
+          "It is not known if the authors provided computer code for this work."
+        ]
+      },
+      "actions": [
+        "Verify the specific datasets and quantitative fit metrics in the full PDF to confirm the reported improvements.",
+        "Check the full text for the derivation of the square-root transformation and the score test for uniformity."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "stat.ME",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-18",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.27327"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.27481",
+      "arxivId": "2612.27481",
+      "url": "https://arxiv.org/abs/2612.27481",
+      "topic": "Econ",
+      "reported": "The authors report constructing a joint test of the 16 inequalities implied by the revealed preference model for the distributions of earnings and welfare receipt under two policies in Connecticut's Jobs First experiment.",
+      "metrics": [
+        "16 inequalities"
+      ],
+      "title": "Permutation Tests for Compatibility",
+      "authors": "Federico A. Bugni, Ivan A. Canay, Deborah Kim",
+      "takeaway": "The paper establishes the finite-sample validity of the standard permutation test for a general class of compatibility hypothesis testing problems.",
+      "brief": "The authors claim to prove that standard permutation tests control size in finite samples for testing whether two independent samples are compatible with a given restriction, even when the null hypothesis does not imply the randomization hypothesis. They report applying a three-step template to Connecticut's Jobs First experiment to construct a joint test of 16 inequalities derived from a revealed preference model of earnings and welfare receipt. The listing does not state specific numerical test results, p-values, or rejection decisions for the empirical application, nor does it specify the exact condition on the test statistic required for validity.\n\nThe strongest reported result is the construction of the joint test for the 16 inequalities in the Jobs First experiment, but the listing does not disclose the outcome of that test. The theoretical contribution relies on a suitable condition on the test statistic and a connection to optimal transport, but the specific form of the condition is not detailed in the abstract. The empirical illustration is limited to one experiment and one specific model of entry games or revealed preference.\n\nResearchers working on hypothesis testing with independent samples, optimal transport applications in econometrics, or the Jobs First experiment may find the framework relevant. Those seeking specific numerical results from the Jobs First application or detailed proofs of the finite-sample validity condition should verify the full text.",
+      "abstract": "This paper establishes the finite-sample validity of the standard permutation test for a general class of problems in which the null hypothesis need not imply the randomization hypothesis on which the usual justification rests. We consider a setting in which a researcher observes two independent random samples from possibly different distributions and wishes to test whether these distributions are compatible with a given restriction. By compatibility, we mean that there exists a joint distribution with the two distributions as marginals under which the restriction holds with probability one. We refer to this null hypothesis as a \\emph{compatibility hypothesis}. Under a suitable condition on the test statistic, we show that the standard permutation test controls size in finite samples. We also exploit a connection to the optimal transport literature to provide a general construction of test statistics that satisfy this restriction. We illustrate the usefulness of our framework by showing how several hypothesis testing problems of interest in economics can be formulated as compatibility hypotheses. These include testing for stochastic dominance, testing instrument validity, and testing restrictions implied by models of entry games. Finally, we illustrate a three-step template for empirical practice in Connecticut's Jobs First experiment. We use it to construct a joint test of the 16 inequalities that the revealed preference model of \\citet{kline/tartari:16} implies for the distributions of earnings and welfare receipt under the two policies.",
+      "takeaways": [
+        "The object is a finite-sample validity proof for permutation tests under compatibility hypotheses, not a new estimator or dataset.",
+        "The visible limit is that the abstract does not state the empirical outcome of the 16-inequality test or the precise condition on the test statistic.",
+        "The artifact status is unclear; no code or data repository is declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report building a statistical test that checks 16 specific rules about income and welfare data from a job training experiment in Connecticut.",
+        "brief": "The authors claim to show that a common statistical method called a permutation test works correctly in small samples when checking if two groups of data fit a specific rule, even if the usual assumptions for that method do not hold. They report using this method to check 16 rules about income and welfare in a job training program in Connecticut. The summary does not say whether the test passed or failed, nor does it explain the exact technical requirement for the test to work.\n\nThe main result mentioned is the creation of this test for the 16 rules, but the actual outcome of the test is not given. The theory depends on a specific condition for the test statistic that is not fully described here. The example is limited to one specific experiment and one type of economic model.\n\nPeople studying statistical tests for comparing groups, or those interested in this specific job training experiment, might find this useful. People looking for the actual numbers from the experiment or the full mathematical proof should read the full paper.",
+        "takeaways": [
+          "The paper is about proving a statistical test works in small samples, not about creating new data.",
+          "The summary does not tell us the result of the test or the exact technical rule needed for the proof.",
+          "It is not stated whether code or data are available for download."
+        ]
+      },
+      "actions": [
+        "Verify the specific condition on the test statistic and the empirical results of the Jobs First application in the PDF.",
+        "Check the optimal transport construction details to assess the generality of the proposed test statistics."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.EM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-18",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.27481"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.27492",
+      "arxivId": "2612.27492",
+      "url": "https://arxiv.org/abs/2612.27492",
+      "topic": "Security",
+      "reported": "The authors report that unanimous mining reaches 27.3% and Consensus Mining reaches 45.5% injection coverage on the form-reachable subset of AgentDojo attacks.",
+      "metrics": [
+        "27.3%",
+        "45.5%",
+        "59.3%"
+      ],
+      "title": "Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors",
+      "authors": "Ruiyang Zhang",
+      "takeaway": "The paper claims to formally characterize the cause of the coverage gap in LTL safety specification mining by decomposing it into algorithmic instability and specification language limits.",
+      "brief": "The authors adapt an algorithmic stability framework to LTL specification mining, proving that unanimous mining is beta-stable with a bound that decays exponentially with training size. They report that unanimous mining reaches 27.3% and Consensus Mining reaches 45.5% injection coverage on the form-reachable subset of AgentDojo attacks. A key limit is that 59.3% of attacks are shorter than the minimum two tool calls required by their template family, capping coverage at 40.7%.\n\nThe authors state that their template family was derived from the attacks it is evaluated on, meaning in-sample figures are upper bounds. Under a held-out protocol, re-derived families detect no injections. The stability result is a distance between selected rule sets, not a loss-based uniform stability, and yields no generalization bound. The listing does not establish whether the 40.7% ceiling applies to other template families or only this specific form.\n\nResearchers working on LLM agent runtime monitors or formal verification of agent behavior should open this paper to examine the stability proofs and the specific template family constraints. Those focused on general LLM security without a focus on temporal logic specification mining may ignore it, as the results are tightly coupled to the specific AgentDojo benchmark and the two-tool-call template requirement.",
+      "abstract": "Passive mining of Linear Temporal Logic (LTL) invariants from benign agent trajectories is the prevailing paradigm for constructing runtime safety monitors in LLM agent systems. This paradigm is known to leave large fractions of injection attacks undetected, but the cause of this coverage gap has not been formally characterized: is it algorithmic instability (the mined specification changes with small perturbations to training data) or distributional shift (attacks use tool patterns structurally absent from the benign training distribution)? We adapt the algorithmic stability framework of Bousquet and Elisseeff (2002) to LTL specification mining over finite template families. We prove that unanimous LTL mining is beta-stable with beta <= K_b/K, where K is the template cardinality and K_b is the number of templates with positive benign firing probability, and that E[beta] decays exponentially with training size n. This is a distance between selected rule sets, not a loss-based uniform stability, and yields no generalization bound. Empirically on 147 AgentDojo benign trajectories and K = 8 templates, leave-one-out beta reaches 0 at n = 147, and coverage varies by only 0.003 across a 10x increase in training size. Our main empirical result is a decomposition of the coverage gap. Because every template in our family requires at least two tool calls to fire, and 59.3% of the injection attacks are shorter than that, no family of this form can exceed 40.7% injection coverage: the dominant term is a limit of the specification language, not of the mining algorithm or the benign data. Against that ceiling, unanimous mining reaches 27.3% and Consensus Mining (CMine) 45.5% on the form-reachable subset. Our template family was derived from the attacks it is evaluated on; under a held-out protocol the re-derived families detect no injections, so in-sample figures are upper bounds.",
+      "takeaways": [
+        "The object is a formal stability analysis of LTL invariant mining for LLM agent safety monitors, specifically addressing the gap between benign trajectory mining and attack detection.",
+        "A visible limit is that the template family requires at least two tool calls to fire, which structurally excludes 59.3% of the evaluated injection attacks and caps maximum possible coverage at 40.7%.",
+        "The artifact status is not established in the listing; no code repository or dataset link is provided, and the authors note that in-sample figures are upper bounds due to template derivation from the evaluation set."
+      ],
+      "plain": {
+        "reported": "The authors report that their mining method detects 27.3% of attacks and a competing method detects 45.5% of attacks that fit their specific rule format, using the AgentDojo test set.",
+        "brief": "The authors use a mathematical framework to check if their rule-mining method is stable, meaning small changes in training data don't drastically change the rules. They found that their method detects 27.3% of attacks and a competing method detects 45.5% of attacks that fit their specific rule format. However, 59.3% of the attacks are too short to be detected by their rules, which limits the maximum possible detection rate to 40.7%.\n\nThe authors admit that their rules were created by looking at the attacks they are testing against, so the detection rates are likely too high for real-world use. When they tested with new rules not seen during training, the detection rate dropped to zero. The stability proof only measures how similar the rules are, not how well they generalize to new data. It is not clear if this 40.7% limit applies to other types of rules or just this specific set.\n\nPeople who build safety checks for AI agents using formal logic rules should read this paper to see the mathematical proofs and the specific rule limitations. People interested in general AI security who do not use temporal logic rules may skip it, as the results depend heavily on the specific test set and the requirement that rules need at least two actions to trigger.",
+        "takeaways": [
+          "The paper analyzes the stability of a method that creates safety rules for AI agents from their normal behavior, focusing on why these rules miss some attacks.",
+          "A clear limitation is that the rules require at least two actions to trigger, which means they cannot detect 59.3% of the attacks tested, capping the maximum detection rate at 40.7%.",
+          "The listing does not provide a link to code or data, and the authors state that their test results are upper bounds because the rules were derived from the test attacks themselves."
+        ]
+      },
+      "actions": [
+        "Verify the PDF to confirm the exact definition of 'form-reachable subset' and how the 40.7% ceiling is calculated relative to the full attack set.",
+        "Check the PDF for details on the held-out protocol to understand why re-derived families detect no injections and whether this invalidates the 27.3% and 45.5% figures for practical deployment."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.LG",
+        "cs.LO"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-18",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.27492"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    },
+    {
+      "id": "2612.27901",
+      "arxivId": "2612.27901",
+      "url": "https://arxiv.org/abs/2612.27901",
+      "topic": "Health",
+      "reported": "The authors report that LENS achieved higher mean AUPRC and AUROC than OneNet in the butyrate assembly, Carlström, and Schäfer real systems.",
+      "metrics": [
+        "10 measured interaction labels",
+        "9.0% to 39.9% Relative AUPRC gains"
+      ],
+      "title": "Supervised Calibration of Microbiome Network Scores with Partial Experimental Measurements",
+      "authors": "Daniel Agyapong",
+      "takeaway": "The paper proposes LENS, a partial measurement procedure that uses limited ground-truth labels to improve the accuracy of inferred microbial co-occurrence networks.",
+      "brief": "The authors introduce LENS to address the difficulty of obtaining experimental interaction labels for microbiome networks. It combines scores from existing unsupervised algorithms and updates them using centred ridge logistic regression when limited labelled data is available.\n\nThe authors report that with only 10 measured interaction labels, LENS outperformed the unsupervised consensus method OneNet in three real systems. They measured relative AUPRC gains ranging from 9.0% to 39.9%. The listing does not establish whether these results generalize beyond the specific tested systems or measurement budgets.\n\nResearchers working on microbial network inference with limited experimental validation data may find this relevant. Those relying solely on unsupervised methods without any ground-truth labels may find the procedure inapplicable.",
+      "abstract": "Co-occurrence network interaction labels are extremely difficult to obtain due to its vast costs. Typically, biologists would have to study say two organisms under controlled experimental conditions to obtain their interaction. This limitation has motivated extensive research into algorithms for inferring microbial networks from abundance data. With most of these algorithms being entirely unsupervised (due to lack of ground-truth labels) and using simulated data or network consistency to validate the accuracy of their inferred network. These present a great challenge as to whether their inferred network corresponds to the real experimental interaction labels. We propose LENS, Label-Enriched Network Scores, as a partial measurement procedure to help improve the accuracy of networks inferred especially in the rare case of existence of some ground truth labelled data. LENS begins with the equal mean of score percentiles from some existing algorithms (PLNNetwork, Poisson neighborhood selection, and SparCC) and updates this reference through centred ridge logistic regression, with pair abundance features entering only when supported by the labels. We evaluated the procedure with stratified five fold Cross-validation and nested measurement budgets. Test pairs remained fixed across budgets, so each budget differed only in the interaction labels available for training. With only 10 measured interaction labels, LENS achieved higher mean AUPRC and AUROC than OneNet (an unsupervised consensus method that combines multiple network estimators) in the butyrate assembly, Carlstr\\\"om, and Sch\\\"afer real systems that we tested. Relative AUPRC gains ranged from 9.0% to 39.9%, suggesting that limited experimental measurements can improve interaction ranking.",
+      "takeaways": [
+        "The object is a calibration procedure for microbial network scores using partial experimental measurements.",
+        "A visible limit is the reliance on the rare existence of some ground-truth labelled data for training.",
+        "The artifact status is not established in the listing, as no code repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors state that their method, LENS, produced better ranking scores than a comparison method called OneNet in three specific real-world biological datasets.",
+        "brief": "The authors created a tool called LENS to help map relationships between microorganisms. This is hard because testing every pair of organisms in a lab is too expensive. LENS uses a small number of known relationships to adjust predictions made by other existing computer algorithms.\n\nThe authors say that using just 10 known relationships, their tool ranked the organisms better than a standard comparison tool. They measured this improvement using statistical scores called AUPRC and AUROC. The listing does not say if this works for other types of data or larger datasets.\n\nPeople who study how microbes interact and have some lab data to check their computer models might find this useful. People who do not have any lab data to check their models might not be able to use this specific tool.",
+        "takeaways": [
+          "The thing being described is a method to improve computer predictions of microbial relationships using a small amount of real lab data.",
+          "A clear limitation is that you need some real lab data to start with, which is often hard to get.",
+          "It is not stated in the listing whether the computer code for this method is available for download."
+        ]
+      },
+      "actions": [
+        "Verify the specific real systems and measurement budgets used in the evaluation by reading the full PDF.",
+        "Check the full PDF for details on the centred ridge logistic regression implementation and feature selection criteria."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-18",
+        "publishedOn": "2026-12-18",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.27901"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-18T18:13:41.144Z"
+      }
+    }
+  ]
+}
