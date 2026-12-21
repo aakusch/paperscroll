@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-21",
+  "label": "Mon, Dec 21",
+  "minutes": 10,
+  "poolSize": 132,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-21T21:44:57.174Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.12272",
+      "arxivId": "2612.12272",
+      "url": "https://arxiv.org/abs/2612.12272",
+      "topic": "AI",
+      "reported": "The authors report that training models to use grounding only where input lacks detail reduces grounding with little or no loss of accuracy, measured on Thyme SFT and RL with reduced input.",
+      "metrics": [],
+      "title": "Demystifying Thinking With Images",
+      "authors": "Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo, Di Fu, Nuno Vasconcelos, Yijiang Li",
+      "takeaway": "The paper claims to demystify Thinking With Images (TWI) by showing it functions as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "brief": "The authors claim that Thinking With Images (TWI) is a learned resolution gap-filling strategy rather than a general reasoning scaffold. They support this by systematically ablating TWI components at test time, during SFT, and during RL across three frameworks and thirteen benchmarks. They report that trained models are on average at least as accurate without TWI on general benchmarks, and that proper crop feedback is required to retain comparative advantages on high-resolution tasks.\n\nThe strongest reported result is that training models to use grounding only where input lacks detail reduces grounding with little or no loss of accuracy. This was measured using controlled changes to training in Thyme SFT and RL with reduced input. The listing does not establish specific quantitative performance drops or gains for this specific intervention, nor does it provide a breakdown of accuracy per benchmark.\n\nResearchers investigating multimodal reasoning mechanisms, specifically the role of visual grounding in high-resolution tasks, should open this paper. Those focused solely on general-purpose multimodal model architecture without interest in ablation studies of visual attention may ignore it.",
+      "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+      "takeaways": [
+        "The object of study is the mechanism behind Thinking With Images (TWI) in multimodal models, specifically its role as a resolution gap-filler.",
+        "A visible limit is that the findings are based on ablations across three specific frameworks (Thyme SFT, DeepEyes, Chain-of-Focus) and thirteen benchmarks, which may not generalize to all multimodal architectures.",
+        "The artifact status is established by the declared code repository URL, though the listing does not confirm the completeness or functionality of the code."
+      ],
+      "plain": {
+        "reported": "The authors report that training models to use visual grounding only when the input image lacks detail reduces the use of grounding with little or no loss of accuracy, measured on Thyme SFT and RL with reduced input.",
+        "brief": "The authors claim that Thinking With Images (TWI), a method where models look at specific parts of an image to reason better, is actually a strategy to fill in missing visual details rather than a general tool for thinking. They support this by testing different parts of the TWI process during training and testing across three model setups and thirteen different test sets. They report that models perform just as well without TWI on general tests, and that specific feedback during training is needed to keep the benefits of TWI on high-resolution images.\n\nThe strongest reported result is that teaching models to only use visual grounding when the image is too blurry or low-detail to see clearly reduces the use of grounding with little or no loss in accuracy. This was measured by making controlled changes to how the models were trained in two specific setups. The listing does not provide specific numbers for how much accuracy was lost or gained in this specific scenario, nor does it list the exact performance scores for each of the thirteen test sets.\n\nResearchers studying how AI models use visual attention to understand images, especially in high-resolution scenarios, should open this paper. Those interested only in the overall structure of AI models without a focus on detailed testing of visual attention methods may ignore it.",
+        "takeaways": [
+          "The study focuses on how AI models use visual grounding (looking at specific image parts) to improve reasoning, specifically testing if it helps by filling in missing visual details.",
+          "A limitation is that the tests were done on only three specific model setups and thirteen test sets, so the results might not apply to all AI models.",
+          "The authors provide a link to their code, but the listing does not confirm if the code is complete or works as described."
+        ]
+      },
+      "actions": [
+        "Verify the specific accuracy metrics and benchmark names in the PDF to confirm the 'little or no loss of accuracy' claim.",
+        "Check the declared code repository to ensure the ablation scripts and datasets for the thirteen benchmarks are available for reproduction."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Irisicy4/DemystifyingTWI",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-08",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.12272",
+            "upvotes": 132
+          }
+        ]
+      },
+      "trend": {
+        "votes": 132,
+        "rank": 1,
+        "of": 33,
+        "perDay": 10
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 132,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-08"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.31363",
+      "arxivId": "2612.31363",
+      "url": "https://arxiv.org/abs/2612.31363",
+      "topic": "AI",
+      "reported": "The authors report that their Direct Mode surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score on the extended SpatialBench Dense benchmark.",
+      "metrics": [
+        "improving these metrics by 2.6, 9.7, and 4.6 percentage points",
+        "covering 119 scenes from 16 datasets"
+      ],
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "authors": "Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao, Junta Wu, Penghao Zhao, Jinhao Zhang, Junran Peng, Tengfei Wang, Chunchao Guo, Zhaoxiang Zhang",
+      "takeaway": "The paper presents Delta3R, a streaming 3D reconstruction model built around Frame-wise Delta Attention that preserves geometric evidence with bounded memory and per-frame computation.",
+      "brief": "The authors propose Delta3R, a streaming reconstruction model using Frame-wise Delta Attention to update a fixed-size recurrent state with content-adaptive write strengths. This design aims to preserve long- and short-range geometric evidence while limiting error accumulation over long sequences.\n\nThe authors report that Direct Mode surpasses competing methods in AUC@30, depth accuracy, and point-cloud F-Score on the extended SpatialBench Dense benchmark. They state this benchmark covers 119 scenes from 16 datasets. The listing does not establish specific computational limits or failure modes beyond the stated memory reduction.\n\nResearchers working on online 3D reconstruction, streaming geometry recovery, or bounded-memory video processing may find the architectural details relevant. Those requiring real-time deployment guarantees or specific hardware constraints should verify the implementation details independently.",
+      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
+      "takeaways": [
+        "The core object is a streaming 3D reconstruction model using a frame-wise delta attention mechanism for recurrent state updates.",
+        "The visible limit is the reliance on a specific extended benchmark for performance claims, with no stated generalization to unseen dataset distributions in the listing.",
+        "The artifact status is indicated by a declared code repository URL, but the listing does not confirm the completeness or availability of the code."
+      ],
+      "plain": {
+        "reported": "The authors state that their system performs better than other methods in three specific accuracy measures when tested on a large collection of 3D scenes.",
+        "brief": "The authors created a new computer vision system called Delta3R that processes video to build 3D models in real-time. It uses a specific attention mechanism to manage memory efficiently while keeping track of scene details over time.\n\nThey claim their system beats other approaches in accuracy on a test set containing 119 different scenes. They also say it uses about 40% less memory than a similar method. The provided text does not say if it works well on all types of videos or if it has any specific weaknesses.\n\nPeople who build software that creates 3D models from video streams might find this useful. People who need to know exactly how fast it runs on specific hardware should check the code themselves.",
+        "takeaways": [
+          "The main thing they built is a system that turns video into 3D models as the video plays, using a special memory-saving technique.",
+          "A clear limitation is that the performance claims are based on one specific test set, and it is not clear if it works as well on other types of data.",
+          "They provided a link to the code, but the text does not confirm if the code is complete or ready to use."
+        ]
+      },
+      "actions": [
+        "Verify the claimed 40% memory reduction and benchmark results by inspecting the provided code repository and running the evaluation scripts.",
+        "Check the supplementary videos and full paper to confirm the specific conditions under which the reported metric improvements hold."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Wang-pengfei/WorldMirror-3",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-18",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.31363",
+            "upvotes": 81
+          }
+        ]
+      },
+      "trend": {
+        "votes": 81,
+        "rank": 2,
+        "of": 33,
+        "perDay": 27
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 81,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-18"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.10994",
+      "arxivId": "2612.10994",
+      "url": "https://arxiv.org/abs/2612.10994",
+      "topic": "AI",
+      "reported": "The authors report that on Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+      "metrics": [
+        "pass@1 rises from 42.70% to 62.64%",
+        "pass@4 from 61.80% to 76.40%",
+        "5.8k reviewed trajectories"
+      ],
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "authors": "Derek Li, Shaopeng Guo, Chen Zhong, Zhenhang Weng, Siyu Qi, Qianyi Sun, Kaiyang Guo, Longfei Li, Yingxue Zhang, Feng Wen",
+      "takeaway": "The paper introduces Recursive Task Evolution, a method that uses a model's attempts on existing tasks to decide what new training tasks to build for terminal agents.",
+      "brief": "The authors propose Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment.\n\nThe authors state they perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%. The listing does not specify the baseline model configuration or the exact composition of the 5.8k trajectories beyond them being reviewed.\n\nResearchers working on terminal agents, automated task generation, or curriculum learning for large language models may find the specific grafting mechanisms and the reported benchmark improvements relevant. Those not focused on executable task environments or terminal agent training may find the specialized scope less applicable to their immediate work.",
+      "abstract": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+      "takeaways": [
+        "The object is a task construction pipeline that iteratively modifies training tasks based on agent failure signals, specifically using skill and state grafting.",
+        "A visible limit is that the reported results are based on only two rounds of evolution and a specific model (Qwen3.5-27B), with no indication of how the method scales to more rounds or different model architectures.",
+        "The artifact status is indicated by a declared code repository URL, but the listing does not confirm the availability of the specific 5.8k trajectories or the Environment Builder/Verifier Author implementations within that repository."
+      ],
+      "plain": {
+        "reported": "The authors report that on a benchmark called Terminal-Bench 2.1, a specific AI model's success rate on the first try increased from 42.70% to 62.64%, and its success rate when given four tries increased from 61.80% to 76.40%.",
+        "brief": "The authors propose a method called Recursive Task Evolution. This method looks at how an AI agent tries to solve existing tasks and uses those attempts to decide what new tasks to create. If the agent misses a specific operation, the method creates a task that requires that operation. If the agent gets stuck at a certain point, the method creates a new task that starts from that point. A separate part of the system builds the new task environment, and another part writes the tests to check if the task is solved correctly.\n\nThe authors say they did this process for two rounds and used 5,800 checked examples to train the model. On the Terminal-Bench 2.1 test, the model's first-try success rate went up from 42.70% to 62.64%, and its four-try success rate went up from 61.80% to 76.40%. The text does not say exactly how the 5,800 examples were chosen or what the starting model was like before this training.\n\nPeople who work on AI agents that use command-line interfaces, or who create training tasks automatically, might find the specific ways of changing tasks and the test results useful. People who do not work on command-line AI agents or task creation might find this too specific for their needs.",
+        "takeaways": [
+          "The main thing being described is a system that makes new training tasks by looking at where an AI agent fails or gets stuck, and then adjusting the tasks to fix those issues.",
+          "A clear limitation is that the results only show what happened after two rounds of this process and for one specific AI model, so it is not clear if it works well for more rounds or other models.",
+          "The text gives a link to a code repository, but it does not say for sure if the specific training data or the tools that build the tasks are actually in that link."
+        ]
+      },
+      "actions": [
+        "Verify the contents of the declared GitHub repository to confirm the availability of the Environment Builder, Verifier Author, and the 5.8k reviewed trajectories mentioned in the abstract.",
+        "Check the full PDF to determine the specific baseline configuration for Qwen3.5-27B and the detailed criteria used for the 'reviewed' trajectories to assess the reproducibility of the reported pass@1 and pass@4 improvements."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-07",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.10994",
+            "upvotes": 61
+          }
+        ]
+      },
+      "trend": {
+        "votes": 61,
+        "rank": 3,
+        "of": 33,
+        "perDay": 4
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 61,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-07"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.19990",
+      "arxivId": "2612.19990",
+      "url": "https://arxiv.org/abs/2612.19990",
+      "topic": "AI",
+      "reported": "The authors report that post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone.",
+      "metrics": [],
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "authors": "Hongji Chen, Jingqi Tong, Hangcheng Li, Mingzhe Li, Yurong Mou, Yongzhuo Yang, Haowei Zhang, Zile Wang, Zhide Xie, Shenling Qiu, Ke Chen, Xiaomeng Hu, Chenglin Li, Shihan Dou, Hokin Deng, Yining Zheng, Tsung-Yi Ho, Jun Zhao, Xinchi Chen",
+      "takeaway": "The paper claims that current video generation models cannot really learn to reason through post-training alone, instead replaying familiar task patterns.",
+      "brief": "The authors argue that video generation models do not acquire general reasoning through post-training, but merely fit familiar task patterns.\n\nThey report that base models score near zero on their reasoning tasks, while post-trained models fail on unseen tasks and combined rules despite mastering individual rules. This boundary holds across different backbones and training methods, though the listing does not specify the exact benchmark names or numerical scores beyond the near-zero description.\n\nResearchers investigating the limits of video model reasoning or the necessity of specialized pretraining for visual logic may find this relevant. Those focused solely on standard video generation quality may find the specific reasoning evaluation less applicable.",
+      "abstract": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across different model backbones, training sets, and SFT or RLVR post-training. Thus, current video generation models cannot really learn to reason through post-training alone: they replay familiar task patterns and remain visual renderers. Because standard video pretraining mainly teaches models to render described scenes rather than work out unknown solutions, our results suggest that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks.",
+      "takeaways": [
+        "The object is a benchmark and analysis of video generation models' reasoning capabilities.",
+        "A visible limit is that the reported evidence relies on a specific constructed benchmark (VideoGym) rather than standard general-purpose reasoning suites.",
+        "The artifact status is established as a public code repository is provided, but the listing does not confirm the availability of the specific model weights or training data."
+      ],
+      "plain": {
+        "reported": "The authors report that models trained on specific tasks only get better at those specific tasks and perform very poorly on new or mixed tasks, even if they know the individual parts.",
+        "brief": "The authors say that video creation AI does not actually learn to think through new problems when it is trained further; it just learns to copy patterns it has seen before.\n\nThey show that basic models get almost no points on their logic tests. Models that are trained more only do well on the exact types of problems they practiced, but fail when the problems are new or combine different rules. This happens with different types of AI models and different training methods, but the text does not list the exact test names or specific point values.\n\nPeople studying how AI video tools handle logic or whether they need special training to think might find this useful. People only interested in making pretty videos might not need this specific logic test.",
+        "takeaways": [
+          "The paper is about a test and analysis of whether video AI can solve logic problems.",
+          "A limit is that the evidence comes from a specific test created by the authors, not standard industry tests.",
+          "The code is available online, but the text does not say if the actual AI models or training data are also available."
+        ]
+      },
+      "actions": [
+        "Verify the specific numerical scores and benchmark definitions in the PDF to confirm the 'near zero' characterization.",
+        "Check the provided GitHub repository to confirm the availability of the VideoGym evaluation suite and any associated model checkpoints."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/VideoGym/VideoGym",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-12",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.19990",
+            "upvotes": 50
+          }
+        ]
+      },
+      "trend": {
+        "votes": 50,
+        "rank": 4,
+        "of": 33,
+        "perDay": 6
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 50,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-12"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.29468",
+      "arxivId": "2612.29468",
+      "url": "https://arxiv.org/abs/2612.29468",
+      "topic": "Engineering",
+      "reported": "The authors report that their proposed scheme significantly restores the received power and reduces the required number of measurements compared to a baseline grid-based exhaustive search, based on simulation results.",
+      "metrics": [],
+      "title": "Measurement-Efficient Three-Step Calibration for Beam Misalignment Induced by Installation Errors in Intelligent Reflecting Surfaces",
+      "authors": "Ryuto Kamikawana, Hiroaki Hashida, Yuichi Kawamoto, Nei Kato, Shuto Fukue, Kenta Ito, Hiromi Matsuno, Yoshiaki Amano",
+      "takeaway": "The paper claims to develop a measurement-efficient three-step calibration scheme that estimates angle of arrival and angle of departure offsets using a small number of received power measurements to compensate for beam misalignment caused by installation errors in intelligent reflecting surfaces.",
+      "brief": "The authors propose a three-step calibration method to correct beam misalignment in intelligent reflecting surfaces (IRS) caused by physical installation errors. The method estimates angular offsets using sparse received power measurements without mechanical readjustment.\n\nThe authors state that simulation results show the scheme significantly restores received power and reduces measurement counts compared to a grid-based exhaustive search baseline. The listing does not specify the magnitude of power restoration, the exact reduction in measurement count, or the specific simulation parameters used to generate these results.\n\nResearchers working on IRS calibration, millimeter-wave beamforming, or hardware impairment mitigation may find this relevant. Those seeking experimental validation in physical testbeds or specific quantitative performance gains should note the listing only cites simulation evidence.",
+      "abstract": "Intelligent reflecting surfaces (IRSs) have emerged as a promising technology to enhance wireless communications in 5G-Advanced and 6G systems by dynamically shaping the propagation environment using controllable passive elements. However, the practical deployment of IRS-assisted systems faces significant challenges, particularly due to physical installation errors. These errors cause severe beam misalignment, which degrades beamforming accuracy and overall communication quality. To address this issue, we develop a phase calibration approach that compensates for the beam misalignment by estimating the installation error and applying appropriate phase offsets to the IRS control elements, without requiring mechanical readjustments. To overcome the high scanning overhead and the inability of existing methods to separate individual error components, we propose a measurement-efficient three-step calibration scheme that estimates the angle of arrival and angle of departure offsets using only a small number of received power measurements. Specifically, by integrating off-grid phase extraction based on Sinc curve fitting with an angular error decoupling process via a system of equations, the proposed method accurately isolates the system-wide angular errors from sparse measurement data. Simulation results demonstrate that the proposed scheme significantly restores the received power. Furthermore, compared to a baseline grid-based exhaustive search, our method reduces the required number of measurements. These results demonstrate the practical applicability of the proposed calibration scheme for IRS-assisted millimeter-wave networks under installation errors.",
+      "takeaways": [
+        "The object is a phase calibration algorithm for IRS systems that decouples angular errors from sparse power measurements.",
+        "A visible limit is that the reported evidence is restricted to simulations, with no quantitative metrics provided in the abstract to define the extent of power restoration or measurement reduction.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are declared."
+      ],
+      "plain": {
+        "reported": "The authors report that their proposed scheme significantly restores the received power and reduces the required number of measurements compared to a baseline grid-based exhaustive search, based on simulation results.",
+        "brief": "The authors propose a three-step calibration method to fix beam misalignment in intelligent reflecting surfaces (IRS) caused by physical installation errors. The method estimates angular offsets using sparse received power measurements without mechanical readjustment.\n\nThe authors state that simulation results show the scheme significantly restores received power and reduces measurement counts compared to a grid-based exhaustive search baseline. The listing does not specify the magnitude of power restoration, the exact reduction in measurement count, or the specific simulation parameters used to generate these results.\n\nResearchers working on IRS calibration, millimeter-wave beamforming, or hardware impairment mitigation may find this relevant. Those seeking experimental validation in physical testbeds or specific quantitative performance gains should note the listing only cites simulation evidence.",
+        "takeaways": [
+          "The object is a phase calibration algorithm for IRS systems that decouples angular errors from sparse power measurements.",
+          "A visible limit is that the reported evidence is restricted to simulations, with no quantitative metrics provided in the abstract to define the extent of power restoration or measurement reduction.",
+          "The artifact status is not established in the listing, as no code repository or implementation details are declared."
+        ]
+      },
+      "actions": [
+        "Verify the specific simulation setup and quantitative performance gains by reviewing the full PDF, as the abstract lacks numerical values for power restoration and measurement reduction.",
+        "Check the paper's methodology section to confirm how the 'system of equations' for angular error decoupling is derived and whether it assumes specific channel models."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.IT",
+        "math.IT"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.29468"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.29498",
+      "arxivId": "2612.29498",
+      "url": "https://arxiv.org/abs/2612.29498",
+      "topic": "Physics",
+      "reported": "The authors report that joint optimization extends the maximum QKD distance relative to fixed settings by an average of 33.8% and 57.7% at 1548 nm and 1310 nm, respectively, over five classical launch powers ranging from 0.1 to 10 mW.",
+      "metrics": [
+        "33.8%",
+        "57.7%",
+        "0.1 to 10 mW"
+      ],
+      "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+      "authors": "Maciej Wi\\'sniewski, Artur Czerwinski",
+      "takeaway": "The paper develops an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of spontaneous Raman scattering, channel crosstalk, and detector dark counts.",
+      "brief": "The authors present an analytical framework to optimize spectral and temporal parameters for quantum key distribution sharing optical fibers with classical traffic. They identify a scaling property that reduces the joint optimization of photon spectral width, optical filter bandwidth, and detection window duration to a one-dimensional maximization.\n\nThe strongest reported result is that joint optimization extends the maximum QKD distance relative to fixed settings by an average of 33.8% and 57.7% at 1548 nm and 1310 nm, respectively, over five classical launch powers ranging from 0.1 to 10 mW. The listing does not establish whether these results are experimentally validated or purely numerical simulations, nor does it specify the exact hardware constraints beyond the stated channel isolation and timing conditions.\n\nResearchers working on coexisting quantum and classical optical networks may find the derived analytical bounds and design criteria useful for system planning. Those focused on experimental implementation without access to the specific numerical models may need to verify the assumptions regarding Gaussian timing jitter and Raman scattering limits.",
+      "abstract": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against background noise. We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of spontaneous Raman scattering, channel crosstalk, and detector dark counts. We identify a scaling property that reduces the joint optimization of the photon spectral width, optical filter bandwidth, and detection window duration to a one-dimensional maximization. We further derive analytical bounds on the maximum QKD transmission distance in the presence of Gaussian timing jitter and establish a criterion for selecting the optical filter bandwidth. We numerically investigate quantum channels at 1548 nm and 1310 nm coexisting with bidirectional classical signals at 1550 nm. Under ideal timing conditions and 90 dB channel isolation, joint optimization extends the maximum QKD distance relative to fixed settings by an average of 33.8% and 57.7% at 1548 nm and 1310 nm, respectively, over five classical launch powers ranging from 0.1 to 10 mW. A suitably selected fixed filter reproduces the fully optimized transmission distances to within 1 km when the remaining two parameters are optimized. By combining the analytical condition for a positive secret-key yield with the classical receiver sensitivity, we determine the regions of feasible coexistence and identify the regime in which Raman scattering limits the benefits of improved channel isolation. These results provide quantitative design criteria for spectral filtering, temporal selection, and channel isolation in shared-fiber quantum and classical communication systems.",
+      "takeaways": [
+        "The object is an analytical framework for optimizing single-photon QKD parameters in shared-fiber environments with classical traffic.",
+        "A visible limit is that the reported distance extensions are based on numerical investigations under ideal timing conditions and specific channel isolation levels, with no experimental validation stated in the listing.",
+        "The artifact status is not established in the listing, as no code or dataset repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that their optimization method increases the maximum distance for secure key exchange by an average of 33.8% and 57.7% at two different light wavelengths, compared to using fixed settings, across five different power levels for the classical signals.",
+        "brief": "The authors created a mathematical model to help tune quantum communication systems that share the same glass fiber as regular internet traffic. They found a way to simplify the complex tuning of light filters and timing windows into a single-variable problem.\n\nTheir strongest result shows that using their optimized settings allows the quantum signal to travel significantly farther than using fixed settings, specifically increasing the range by about 34% to 58% depending on the wavelength used. The listing does not say if these numbers come from real-world tests or just computer simulations, nor does it detail the specific hardware limitations beyond the stated conditions.\n\nPeople designing networks that mix quantum and classical data might find these mathematical rules helpful for planning. Those who need to build physical systems should check if the model's assumptions match their actual equipment, especially regarding timing precision and noise levels.",
+        "takeaways": [
+          "The main subject is a mathematical tool for tuning quantum communication systems that share fiber with regular data traffic.",
+          "A clear limitation is that the reported improvements are based on computer models with ideal timing conditions, and the listing does not confirm if real hardware tests were performed.",
+          "It is not stated in the listing whether the authors have released their code or data for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the numerical simulation code and specific parameter settings for the 1548 nm and 1310 nm channels by reviewing the full PDF.",
+        "Check the full text for details on the Gaussian timing jitter assumptions and the specific criterion for selecting optical filter bandwidth."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "physics.optics"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.29498"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.29563",
+      "arxivId": "2612.29563",
+      "url": "https://arxiv.org/abs/2612.29563",
+      "topic": "Security",
+      "reported": "The authors report that SnarkUnsat and recursively aggregated zk-SnarkUnsat certify all 148 solver-produced witnesses on the SAT Competition 2025 benchmarks, whereas prior work certifies only 19.",
+      "metrics": [
+        "all 148 solver-produced witnesses",
+        "only 19"
+      ],
+      "title": "SNARKUNSAT: Verifiable UNSAT at Scale",
+      "authors": "Ashwin Karthikeyan, Kuldeep S. Meel, Anwar Hithnawi",
+      "takeaway": "The paper presents SnarkUnsat and zk-SnarkUnsat, SNARKs for UNSAT that reduce overhead by eliminating clause padding and intermediate inference materialization, enabling bounded-memory verification of large witnesses.",
+      "brief": "The authors claim that SnarkUnsat and zk-SnarkUnsat address the size and privacy limitations of traditional UNSAT witnesses by using a constraint system that scales with literal occurrences rather than padded representations. They report that their system certifies all 148 solver-produced witnesses on the SAT Competition 2025 benchmarks, compared to 19 certified by prior work, and that shard certificates can be verified by a Lean-implemented verifier with machine-checked soundness. The listing does not specify the computational or memory overheads of the new system relative to prior approaches, nor does it provide details on the specific memory budgets used for sharding.\n\nThe strongest reported result is the certification of all 148 witnesses on the SAT Competition 2025 benchmarks, a significant increase over the 19 certified by prior work. The authors state that the execution trace scales with the number of literal occurrences, which they identify as a major source of overhead in prior approaches. However, the abstract does not quantify the actual time or memory costs of the SnarkUnsat process, leaving the practical performance limits unresolved in this summary.\n\nResearchers working on formal verification, cryptographic proof systems, or Boolean satisfiability solvers may find this relevant for its approach to verifiable UNSAT. Those focused solely on standard SAT solving without cryptographic verification requirements may find the specific SNARK implementation details less directly applicable to their immediate workflows.",
+      "abstract": "As AI-generated code enters production and safety-critical software grows increasingly complex, formal verification is becoming essential for establishing software correctness and security. A broad class of verification tasks reduces to Boolean unsatisfiability (UNSAT), for which solver-generated witnesses enable independent validation of solver verdicts. However, these witnesses can grow to tens of gigabytes within an hour of solving, and disclosing either the formula or the witness may expose sensitive implementation details of proprietary software. zk-SNARKs offer a promising approach to addressing both challenges simultaneously. However, existing approaches incur prohibitive computational and memory overhead due to their witness representations and shift the trust burden from the solver to an unverified implementation of a cryptographic proof system. We present SnarkUnsat, a SNARK for UNSAT, and its zero-knowledge counterpart, zk-SnarkUnsat. Our constraint system efficiently checks solver-produced witnesses by eliminating two major sources of overhead in prior approaches: padding every clause to the maximum clause width and materializing intermediate inference steps in the witness. As a result, the execution trace scales with the number of literal occurrences in the witness, rather than its padded and unfolded representation. To handle large witnesses within bounded memory, we partition the execution trace into shards, each provable within a configurable memory budget. The resulting shard certificates can either be recursively aggregated into a single succinct argument or verified directly by a Lean-implemented verifier with end-to-end machine-checked soundness, from parsing the formula to establishing UNSAT. On the SAT Competition 2025 benchmarks, SnarkUnsat and recursively aggregated zk-SnarkUnsat each certify all 148 solver-produced witnesses, whereas prior work certifies only 19.",
+      "takeaways": [
+        "The object is a SNARK for UNSAT that partitions execution traces into shards to handle large witnesses within bounded memory.",
+        "A visible limit is the lack of reported computational or memory overhead figures for the new system in the abstract, making direct performance comparison difficult.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, SnarkUnsat, successfully verifies all 148 test cases from the SAT Competition 2025, while previous methods could only verify 19 of them.",
+        "brief": "The authors claim that their new system, SnarkUnsat, solves two problems with checking if a set of logical rules is impossible to satisfy. First, the proof files can be huge, and second, sharing them might reveal secret software details. Their method creates smaller proofs by focusing only on the parts of the logic that are actually used, rather than padding everything to the same size. They report that their system verified all 148 test cases from a recent competition, whereas older methods only managed 19. They also mention that the verification process can be checked by a computer program called Lean, which ensures the logic is correct. However, the summary does not say how much time or computer memory the new system uses, so it is hard to know how fast it is in practice.\n\nThe best result they show is that their system verified all 148 test cases, which is much more than the 19 verified by older systems. They explain that their method works by tracking only the specific logical statements that appear in the proof, rather than creating a large, padded version of the proof. This should make the proof smaller. But because they do not give numbers for how long the verification takes or how much memory it needs, we cannot fully judge its speed or efficiency from this summary alone.\n\nPeople who work on checking if software is correct using mathematical proofs, or who work on cryptographic methods for proving things, might find this useful. People who only use standard logic solvers and do not need cryptographic proofs might not find this directly helpful for their current work.",
+        "takeaways": [
+          "The main thing they built is a system that breaks large proofs into smaller pieces so they can be checked without using too much computer memory.",
+          "A clear limitation is that the summary does not say how much time or memory the new system actually uses, so we cannot compare its speed to older systems.",
+          "It is not stated in the summary whether the code for this system is available for others to download and use."
+        ]
+      },
+      "actions": [
+        "Verify the specific memory and time overheads of SnarkUnsat against prior work by examining the full PDF and any associated benchmarks.",
+        "Check for the availability of the Lean-implemented verifier and the shard aggregation code to assess reproducibility and practical deployment constraints."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.29563"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.29595",
+      "arxivId": "2612.29595",
+      "url": "https://arxiv.org/abs/2612.29595",
+      "topic": "Stats",
+      "reported": "The authors report that in simulations of the stochastic Allen--Cahn equation, the variability of the diffusion estimator decreases as more modes are observed.",
+      "metrics": [],
+      "title": "Identification of Diffusion and Reaction Functions from Stochastic Diffusion-Reaction PDEs",
+      "authors": "Ziheng Guo, Igor Cialenco, Ming Zhong",
+      "takeaway": "The paper claims to provide joint and sequential estimators for a spatially varying diffusion coefficient and a nonlinear reaction function in a one-dimensional stochastic reaction-diffusion equation.",
+      "brief": "The authors propose methods to identify a spatially varying diffusion coefficient and a nonlinear reaction function from continuous-time observations of finitely many spectral modes of a single solution path.\n\nThey report that in simulations of the stochastic Allen--Cahn equation, the variability of the diffusion estimator decreases as more modes are observed, and the variability of the reaction estimator decreases as the observation horizon grows. The listing does not establish specific numerical error bounds or convergence rates.\n\nResearchers working on parameter identification for stochastic partial differential equations may find the feature-rank condition and the decomposition of estimation error into closure bias and martingale terms relevant.",
+      "abstract": "We study the identification of a spatially varying diffusion coefficient $\\theta(x)$ and a nonlinear reaction function $f(u)$ in a one-dimensional stochastic reaction-diffusion equation driven by additive space-time white noise, from continuous-time observations of finitely many spectral modes of a single solution path. We close the projected system on the observed modes and represent $\\theta$ and $f$ in finite-dimensional hypothesis spaces. Girsanov's theorem yields a negative log-likelihood for the closed system that is quadratic in the unknown coefficients. We use it as a negative log-quasi-likelihood for the observed modes. Joint estimation reduces to a single linear system whose invertibility is characterized by a feature-rank condition. We propose a joint estimator of $\\theta$ and $f$, and a sequential estimator that first estimates $\\theta$ with the reaction omitted and then learns $f$ with the learned $\\hat\\theta$. We show that the estimation error nevertheless decomposes exactly into a closure bias, which enters only through its projection onto the features, and a martingale term whose quadratic variation is the information matrix. This yields consistency and asymptotic normality under explicit conditions on the information and the projected closure residual. In simulations of the stochastic Allen--Cahn equation, the variability of the diffusion estimator decreases as more modes are observed, both with and without a reaction term. The variability of the reaction estimator decreases as the observation horizon grows.",
+      "takeaways": [
+        "The object is a joint estimator for diffusion and reaction functions in a one-dimensional stochastic reaction-diffusion equation.",
+        "A visible limit is that the method relies on continuous-time observations of finitely many spectral modes from a single solution path.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors report that in computer simulations of a specific type of random physical process, the uncertainty in their estimate of the diffusion parameter gets smaller when they look at more data points.",
+        "brief": "The authors propose ways to figure out two unknown parts of a mathematical equation that describes how a substance spreads and reacts in a random environment. They use data collected over time from a single instance of this process.\n\nThey say that in their computer tests, the uncertainty in their estimate of the spreading part gets smaller when they use more data points, and the uncertainty in the estimate of the reaction part gets smaller when they observe the process for a longer time. The summary does not give specific numbers for how small the uncertainty gets.\n\nPeople who study how to find unknown numbers in complex random equations might find the conditions for when their method works and how the error breaks down into two parts useful.",
+        "takeaways": [
+          "The thing being studied is a way to estimate two unknown functions in a random equation describing spreading and reacting substances.",
+          "A clear limitation is that the method needs continuous data from a limited number of specific patterns in a single run of the process.",
+          "It is not known if the authors have shared their computer code, because the summary does not mention any code or software."
+        ]
+      },
+      "actions": [
+        "Verify the exact form of the feature-rank condition and the explicit conditions on the information matrix in the full PDF.",
+        "Check the simulation setup for the stochastic Allen--Cahn equation to confirm the specific modes and observation horizons used."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "math.PR",
+        "stat.ME",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.29595"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.29597",
+      "arxivId": "2612.29597",
+      "url": "https://arxiv.org/abs/2612.29597",
+      "topic": "Econ",
+      "reported": "The authors report developing a unified framework that decomposes income inequality into labor-income concentration, capital-income concentration, and the capital-labor split.",
+      "metrics": [],
+      "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality",
+      "authors": "Guy Lichtinger, Seyed M. Hosseini, Alex Imas, Benjamin Moll",
+      "takeaway": "The paper claims to provide a unified framework for understanding how AI affects the personal income distribution by decomposing inequality into three components and tracing specific mechanisms.",
+      "brief": "The authors propose a theoretical framework to analyze how AI impacts income distribution. They decompose inequality into labor-income concentration, capital-income concentration, and the capital-labor split.\n\nThe listing describes the framework's mechanisms, including direct production effects, division of productivity gains, and economy-wide demand effects. It states that the authors synthesize existing evidence and identify empirical indicators, but the abstract provides no specific quantitative results or empirical findings from a new dataset.\n\nResearchers studying the economic distributional impacts of AI may find the structural decomposition useful. Those seeking specific empirical estimates of AI's current income effects should note the abstract describes a framework and evidence synthesis rather than new quantitative results.",
+      "abstract": "The dividing line between AI utopia and dystopia is distribution. This paper develops a unified framework for understanding how AI affects the personal income distribution: whether its gains will be broadly shared or captured by a few. We begin by decomposing income inequality into three components: labor-income concentration, capital-income concentration, and the capital-labor split. We then trace the mechanisms through which AI affects these components in three steps: (i) direct effects on production, including automation, augmentation, new-task creation, changes in entry barriers, and capital deepening; (ii) the division of productivity gains between AI suppliers, adopting firms, workers, and consumers, as well as within each group; and (iii) economy-wide demand effects generated by the spending and saving of AI's beneficiaries. For each mechanism, we identify the key factors that determine its direction and magnitude, and synthesize the evidence to date. Finally, we discuss how these mechanisms can combine to produce concentrated gains or shared prosperity, and identify empirical indicators that can signal which direction the economy is heading.",
+      "takeaways": [
+        "The object is a theoretical framework for analyzing AI's impact on income inequality components.",
+        "The visible limit is the absence of specific quantitative results or new empirical estimates in the provided abstract.",
+        "The artifact status is a theoretical framework and evidence synthesis, with no code or dataset declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report creating a structured model to break down how wealth is distributed among workers and owners of capital.",
+        "brief": "The authors suggest a way to look at how artificial intelligence changes who gets paid. They split income inequality into three parts: how concentrated worker pay is, how concentrated owner pay is, and the balance between worker and owner pay.\n\nThe text explains the steps of how AI might change these parts, such as replacing jobs or creating new ones. It says the authors look at past studies to support this, but the summary does not list any new numbers or specific data results from their own analysis.\n\nPeople studying how technology changes wealth sharing might find this structure helpful. People looking for specific numbers on how much AI has changed pay so far should note that this summary describes a model and a review of past work, not new data results.",
+        "takeaways": [
+          "The main thing is a model for looking at how AI changes wealth distribution.",
+          "The clear limit is that the summary does not show any new numbers or specific data results.",
+          "The output is a model and a review of past work, with no computer code or data files mentioned."
+        ]
+      },
+      "actions": [
+        "Verify the specific empirical indicators and evidence synthesis details in the full PDF.",
+        "Check the paper's references to identify the specific prior studies whose evidence is being synthesized."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.29597"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    },
+    {
+      "id": "2612.29662",
+      "arxivId": "2612.29662",
+      "url": "https://arxiv.org/abs/2612.29662",
+      "topic": "Health",
+      "reported": "The authors report that a model averaging over many neighbors passes a macroscale alignment test while a nearest-neighbor model fails, measured on simulated and field data for Australian plague locusts.",
+      "metrics": [],
+      "title": "Data assimilation and model validation for collective behavior",
+      "authors": "Jasper Weinburd, John Maclean, W. Christopher Strickland, Rebecca A. Everett, Maryann E. Hohn, J. Edward F. Green, Andrew J. Bernoff",
+      "takeaway": "The paper claims an algorithm for validating models of collective behavior by tuning parameters with a Bayesian particle filter and comparing macroscale observables between simulations and field data.",
+      "brief": "The authors propose a validation algorithm that uses a Bayesian particle filter to tune candidate models on microscale field data and then compares macroscale observables like polarization between simulations and field data.\n\nThey report that a model averaging over many neighbors passes a macroscale alignment test while a nearest-neighbor model fails, using trajectory data for Australian plague locusts. The listing does not establish quantitative error bounds or statistical significance for these comparisons.\n\nResearchers studying collective animal behavior or model validation in noisy biological systems may find the method relevant. Those not working on agent-based models of collective migration may ignore it.",
+      "abstract": "Numerous biological systems exhibit self-organized collective migration, consisting of aligned groups of individuals with no leader. Many models have been proposed for the interaction of agents in these groups, leading to a multitude of mechanisms that plausibly could produce the observed aligned motion. Even with plentiful and detailed field observations, distinguishing between these models and tuning the parameters within them is challenging at best, particularly when the data includes a large proportion of noise. In this paper we describe an algorithm for validating proposed models. Initially, we apply a Bayesian particle filter to tune the parameters in a candidate model by examining field data on the microscale using the instantaneous positions and orientations of the agents. We also estimate the amplitude of an additive Brownian noise. If a candidate mechanism produces a plausible navigation model, we then simulate the corresponding agent-based model and look at macroscale observables, such as polarization (which measures alignment). Finally, we compare the macroscale observables of the simulated data to those of field data and test for a match. We prototype this method on trajectory data for aligned hopper bands of the Australian plague locust (Chortoicetes terminifera). We consider two models for locust interaction: one that considers only the nearest neighbor and one that considers an average over many neighbors. Both of these mechanisms produce plausible microscale models, but the first model fails the macroscale alignment test while the second passes, yielding a plausible interaction model. This promising result validates the proposed strategy; looking forward, we plan to test a broader array of potential interaction models and macroscale observables to further elucidate which mechanisms may explain the observed behavior.",
+      "takeaways": [
+        "The object is a two-stage validation algorithm combining Bayesian parameter tuning with macroscale observable comparison for collective behavior models.",
+        "A visible limit is that the method is prototyped on only two specific locust interaction models and one species, leaving broader applicability untested in this listing.",
+        "The artifact status is not established in the listing, as no code repository or supplementary material is mentioned."
+      ],
+      "plain": {
+        "reported": "The authors state that a computer simulation where each insect reacts to the average direction of many nearby insects matches real-world group alignment data, while a simulation where each insect only reacts to its single closest neighbor does not match.",
+        "brief": "The authors suggest a way to check if a computer model of animal groups is accurate. They first adjust the model's settings using detailed position data from real animals, then check if the large-scale patterns in the computer simulation match the real-world patterns.\n\nThey tested this on data from Australian plague locusts. They found that a model where locusts look at many neighbors works, but a model where they only look at the closest neighbor does not. The text does not say how precise these matches are or if the results are statistically certain.\n\nPeople who study how animals move in groups or how to test computer models of nature might find this useful. People who do not work on these specific types of simulations might not need to look at it.",
+        "takeaways": [
+          "The main idea is a two-step computer test: first adjust the model using detailed individual data, then check if the overall group behavior matches reality.",
+          "A clear limitation is that they only tested two specific types of interaction rules for one type of insect, so it is not yet known if this works for other animals or rules.",
+          "The listing does not say if the computer code or data are available for others to download or use."
+        ]
+      },
+      "actions": [
+        "Verify the specific definitions of the macroscale observables and the statistical criteria for the alignment test in the full PDF.",
+        "Check the full PDF for details on the Brownian noise estimation and the specific field data sources used for the locust trajectories."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-21",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.29662"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-21T21:44:57.174Z"
+      }
+    }
+  ]
+}
