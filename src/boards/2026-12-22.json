@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-22",
+  "label": "Tue, Dec 22",
+  "minutes": 10,
+  "poolSize": 173,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-22T20:05:12.344Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.34628",
+      "arxivId": "2612.34628",
+      "url": "https://arxiv.org/abs/2612.34628",
+      "topic": "AI",
+      "reported": "The authors report that SMAT outscored all five SMT-COMP 2026 track winners in a three-hour task to build an SMT solver from scratch.",
+      "metrics": [
+        "beating 32-agent teams by 8.9 points",
+        "at 43% lower cost",
+        "with up to 147 active agents"
+      ],
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "authors": "Xinglang Zhang, Hang Li, Donglin Bai, Yiqiu Guo, Xueting Han, Jing Bai",
+      "takeaway": "The paper introduces Self-Managing Agent Teams (SMAT), where every member holds equal authority to shape the team and curate shared context, claiming this collective organizing enables collective intelligence in long-horizon tasks.",
+      "brief": "The authors propose SMAT, a multi-agent system where agents collectively manage team composition and shared context rather than relying on a fixed designer or central orchestrator. They report that SMAT surpasses independent and orchestrator-led teams on ProgramBench, SWE-sweep, and Terminal-Bench 4.1, and that it outscored all five SMT-COMP 2026 track winners when tasked with building an SMT solver in three hours. The listing does not establish specific limitations, failure modes, or the exact cost metrics used for the SMT solver comparison beyond the stated agent count and time frame.\n\nResearchers working on multi-agent coordination, dynamic team management, or long-horizon software engineering tasks may find the self-organizing mechanism relevant. Those focused on static agent architectures or single-agent optimization may find the collective authority model less applicable. The paper’s focus on emergent collective intelligence through decentralized control distinguishes it from standard orchestrator-based frameworks.\n\nThe artifact status is not established in the listing, as no code repository or dataset link is provided. The reported results rely on specific benchmarks and a novel SMT solver construction task, requiring verification of the evaluation protocols and cost calculations. Readers should confirm the reproducibility of the three-hour SMT solver result and the cost comparisons against the cited baselines.",
+      "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+      "takeaways": [
+        "The object is a self-managing multi-agent framework where agents collectively decide on team membership and context curation.",
+        "A visible limit is the lack of detailed cost breakdowns or failure analysis for the SMT solver task in the abstract.",
+        "The artifact status is unknown because the listing does not include a code or data repository URL."
+      ],
+      "plain": {
+        "reported": "The authors state that their system, SMAT, performed better than the top five winning programs from the 2026 SMT-COMP competition when given three hours to build a logic solver from scratch.",
+        "brief": "The authors created a system called SMAT where AI agents work together and manage their own team structure without a single leader. They say this system did better than other AI team setups on several software testing benchmarks and also beat the top human-made logic solvers in a three-hour challenge. The summary does not explain what went wrong when the system failed or exactly how the costs were calculated for the logic solver challenge.\n\nPeople who study how multiple AI agents can work together or how to manage long-term software projects might find this useful. People who prefer simple, fixed AI setups might not find it relevant. The main idea is that letting the AI agents organize themselves can lead to better results than having a single AI boss.\n\nIt is not known if the code or data for this system is available because the summary does not provide a link. The results depend on specific tests and a new type of challenge, so the details of how the tests were run need to be checked. Readers should look at the full paper to see how the costs were measured and how the logic solver challenge was set up.",
+        "takeaways": [
+          "The system is a group of AI agents that manage their own team roles and information sharing.",
+          "A clear limitation is that the summary does not show detailed cost data or failure examples for the logic solver task.",
+          "It is not known if the code is available because no link is provided in the summary."
+        ]
+      },
+      "actions": [
+        "Verify the specific cost metrics and baseline definitions used for the ProgramBench and SMT-COMP comparisons in the full PDF.",
+        "Check the full paper for the detailed evaluation protocol of the three-hour SMT solver construction task to assess the validity of the comparison against human experts."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.34628",
+            "upvotes": 173
+          }
+        ]
+      },
+      "trend": {
+        "votes": 173,
+        "rank": 1,
+        "of": 42,
+        "perDay": 173
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 173,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.18102",
+      "arxivId": "2612.18102",
+      "url": "https://arxiv.org/abs/2612.18102",
+      "topic": "AI",
+      "reported": "The authors report that the strongest evaluated model achieved a verified recall of 61.7% on the benchmark.",
+      "metrics": [
+        "61.7% verified recall"
+      ],
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "authors": "Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo, Jiaming Wang, Long Wang, XiaoFeng Wang, Chao Zhang",
+      "takeaway": "The paper introduces CyberPlayground, a controllable benchmark for systematically evaluating repository-level agentic vulnerability discovery using synthesized vulnerabilities.",
+      "brief": "The authors propose a benchmark designed to evaluate how AI agents discover vulnerabilities in software repositories. It uses synthesized flaws rather than known CVEs to avoid data contamination and allow control over vulnerability characteristics.\n\nThe authors report that the strongest model tested achieved 61.7% verified recall, indicating the benchmark remains unsaturated. They identify structural bottlenecks in exploration scaling, vulnerability identification, and audit exhaustiveness as key limitations in current agentic auditing paradigms.\n\nResearchers working on software security auditing or LLM agent evaluation may find this resource useful. Those not focused on repository-level vulnerability discovery or agent benchmarking may find it less relevant.",
+      "abstract": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+      "takeaways": [
+        "The object is a benchmark comprising 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects.",
+        "A visible limit is that the benchmark relies on synthesized vulnerabilities, which the authors state are systematically verified for realism but may still differ from real-world distribution.",
+        "The artifact status is indicated by a declared code repository URL, though the listing does not confirm the repository's current availability or completeness."
+      ],
+      "plain": {
+        "reported": "The authors report that the best-performing AI model they tested found 61.7% of the security flaws they had placed in the test projects.",
+        "brief": "The authors created a test set to check how well AI programs can find security weaknesses in large pieces of software code. Instead of using known security bugs, they created new ones to make sure the AI hadn't seen them before and to control exactly where and how the bugs appeared.\n\nThe authors say the best AI model they tested only found 61.7% of the bugs they put in the test set. This suggests the test is still difficult and that current AI methods have clear weaknesses in how they search through code, identify specific bugs, and ensure they check every part of the software.\n\nPeople who study how to use AI to check software for security problems might find this test set helpful. People who do not work on software security or AI testing might not need to look at it.",
+        "takeaways": [
+          "The test set contains 178 specific checking tasks and 501 made-up security bugs spread across 90 real software projects.",
+          "A limitation is that the bugs are made-up, even though the authors say they checked them to make sure they look like real bugs.",
+          "The authors provide a link to a code repository, but the listing does not say if the link currently works or if all the code is there."
+        ]
+      },
+      "actions": [
+        "Verify the declared code repository URL to confirm the benchmark's availability and documentation.",
+        "Review the full paper to examine the methodology for synthesizing and verifying vulnerabilities."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/cyberplayground-bench/cyberplayground",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-11",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.18102",
+            "upvotes": 149
+          }
+        ]
+      },
+      "trend": {
+        "votes": 149,
+        "rank": 2,
+        "of": 42,
+        "perDay": 14
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 149,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-11"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.34550",
+      "arxivId": "2612.34550",
+      "url": "https://arxiv.org/abs/2612.34550",
+      "topic": "AI",
+      "reported": "The authors report that Ichnia-base scored 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools.",
+      "metrics": [
+        "88.1% on BrowseComp",
+        "63.5% on the text-only subset of Humanity's Last Exam",
+        "52.4/100 on MedProbeBench"
+      ],
+      "title": "Ichnia: From General to Medical Deep Research",
+      "authors": "The Ichnia Project Team",
+      "takeaway": "The paper introduces Ichnia, a family of 35B-A3B agents for general and medical deep research that maintain structured research states to preserve information across context compression.",
+      "brief": "The authors present Ichnia, a family of 35B-A3B agents designed for general and medical deep research. They state that both agents maintain a structured research state to record candidate answers, evidence, and open questions, with updates checked against tool outputs for consistency.\n\nThe authors report that Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench and 20.8/100 on GuideEvo-Bench. The listing does not establish specific limitations or failure modes beyond the reported benchmark scores.\n\nResearchers working on deep research agents, medical evidence synthesis, or compact model training may find the structured state mechanism and training details relevant. Those not focused on these specific agent architectures or medical benchmark evaluations may find the listing less directly applicable to their current work.",
+      "abstract": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+      "takeaways": [
+        "The object is a family of 35B-A3B agents with a structured research state mechanism for general and medical deep research tasks.",
+        "The visible limit is that the listing only provides benchmark scores and does not detail specific failure cases, latency, or cost metrics for the agents.",
+        "The artifact status is that the authors state they will open-source Ichnia-base and release a subset of training data, with a declared code repository provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their general-purpose agent achieved a score of 88.1% on a benchmark called BrowseComp and 63.5% on a specific subset of a benchmark called Humanity's Last Exam when using external tools.",
+        "brief": "The authors describe a set of AI systems called Ichnia, which are designed to search for information and answer questions or create reports. They explain that these systems keep a structured record of their findings, including potential answers, supporting evidence, and unanswered questions, to prevent losing important information when their memory is compressed.\n\nThe authors state that their general-purpose system outperformed other systems with fewer than 40 billion parameters on six different tests. Specifically, it scored 88.1% on BrowseComp and 63.5% on a text-only part of Humanity's Last Exam when using tools. Their medical-specific system scored 52.4 out of 100 on MedProbeBench and 20.8 out of 100 on GuideEvo-Bench. The provided summary does not list specific weaknesses or errors the system makes.\n\nPeople who build AI systems that search for information, work on medical data analysis, or train smaller AI models might find the details about how the system tracks its research useful. People who do not work in these specific areas might not find the summary directly relevant to their projects.",
+        "takeaways": [
+          "The subject is a group of AI models with 35 billion parameters that use a structured note-taking method to help them research general and medical topics.",
+          "A visible limitation is that the summary only shows test scores and does not explain what kinds of questions the AI gets wrong or how long it takes to answer them.",
+          "The status of the software is that the authors say they will make the general-purpose model and some training data available to the public, and they have provided a link to a code repository."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark configurations and tool usage details in the PDF to confirm the conditions under which the reported scores were achieved.",
+        "Check the declared code repository for the availability of the Ichnia-base model weights and the released subset of training data."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/AQ-MedAI/Ichnia",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.34550",
+            "upvotes": 44
+          }
+        ]
+      },
+      "trend": {
+        "votes": 44,
+        "rank": 3,
+        "of": 42,
+        "perDay": 44
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 44,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.35234",
+      "arxivId": "2612.35234",
+      "url": "https://arxiv.org/abs/2612.35234",
+      "topic": "AI",
+      "reported": "The authors report that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates on LIBERO, LIBERO-Plus, and LIBERO-PRO.",
+      "metrics": [],
+      "title": "Keep Moving, Robot",
+      "authors": "Shihua Zhang, Zhenxiong Tan, Shizun Wang, Qiuhong Shen, Xinchao Wang",
+      "takeaway": "The paper proposes AsyncRUA, an asynchronous framework for native robot-use agents that improves motion continuity and smoothness by decoupling vision-language model inference from robot execution.",
+      "brief": "The authors introduce AsyncRUA to address motion discontinuity in synchronous robot-use agents. The framework uses speculative forecasting, command correction, and motion blending to allow the robot to execute while the model processes new observations.\n\nThe authors state that experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show faster and smoother execution with comparable success rates. The listing does not provide specific numerical values for speed, smoothness, or success rate improvements, nor does it detail the magnitude of the \"comparable\" success rates.\n\nResearchers working on robot control latency or vision-language model integration may find the asynchronous architecture relevant. Those requiring specific quantitative benchmarks for deployment decisions should verify the full experimental results in the PDF.",
+      "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
+      "takeaways": [
+        "The core object is an asynchronous control loop for robot-use agents that overlaps model inference with physical motion.",
+        "The visible limit is the lack of specific quantitative metrics in the abstract, leaving the exact degree of speed and smoothness improvement unspecified.",
+        "The artifact status is indicated by a provided project page and GitHub repository, though the listing does not confirm the completeness or reproducibility of the code."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, AsyncRUA, makes robots move faster and more smoothly while keeping the same level of task success on three specific test suites: LIBERO, LIBERO-Plus, and LIBERO-PRO.",
+        "brief": "The authors created a new system called AsyncRUA to fix a problem where robots stop and wait for their AI brain to think. This system lets the robot keep moving while the AI plans the next step, using a method that guesses the next move and corrects it later.\n\nThe authors say their tests on three robot task benchmarks show the robot moves faster and smoother without failing more often. However, the summary does not give exact numbers for how much faster or smoother it is, nor does it say exactly how close the success rates are to the original system.\n\nPeople who build robots or AI systems that control robots might find this useful. If you need exact numbers to decide if this works for your specific robot, you should check the full paper for the detailed data.",
+        "takeaways": [
+          "The main thing they built is a way to make robots move without stopping to wait for the AI to calculate the next move.",
+          "A clear limitation is that the summary doesn't give specific numbers, so you don't know exactly how much better it is than the old way.",
+          "They say there is code and a website available, but the summary doesn't say if the code is complete or easy to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific numerical improvements in speed and smoothness against the baseline in the full PDF.",
+        "Check the GitHub repository to confirm the availability of the AsyncRUA implementation and evaluation scripts."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/SuhZhang/AsyncRUA",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.35234",
+            "upvotes": 39
+          }
+        ]
+      },
+      "trend": {
+        "votes": 39,
+        "rank": 4,
+        "of": 42,
+        "perDay": 39
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 39,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.31377",
+      "arxivId": "2612.31377",
+      "url": "https://arxiv.org/abs/2612.31377",
+      "topic": "Security",
+      "reported": "The authors report constructing card-based protocols for a class of single-qubit circuits with classical inputs, where the qubit starts in $|0\\rangle$ and the gate set is $\\{X,Z,H\\}$.",
+      "metrics": [],
+      "title": "Foundations of Quantum Card-Based Protocols",
+      "authors": "Yuji Hashimoto",
+      "takeaway": "The paper claims to construct card-based protocols for a class of single-qubit circuits with classical inputs, encoding qubit states with cards and simulating computational basis measurements.",
+      "brief": "The authors propose a method to compute single-qubit quantum circuits using physical cards, where each gate is either unconditional or controlled by a classical input bit. They state that the protocol outputs two face-down cards forming a commitment to a bit with the same distribution as the measurement outcome. The listing does not specify security proofs, efficiency bounds, or experimental validation of the card permutations.\n\nThe strongest reported result is the construction of the protocol itself for the specified gate set and initial state. The abstract does not provide quantitative metrics, such as card counts, error rates, or communication complexity, nor does it establish limits on the circuit depth or number of parties. The artifact status is unclear as no code or repository is declared.\n\nResearchers in quantum cryptography or physical secure computation may find the specific encoding and permutation details relevant. Those requiring proven security guarantees or performance benchmarks for large-scale circuits may find the listing insufficient for immediate application.",
+      "abstract": "In card-based cryptography, parties jointly compute a function using physical cards while keeping their inputs secret. We construct card-based protocols for a class of single-qubit circuits with classical inputs. The qubit starts in $|0\\rangle$. The gate set is $\\{X,Z,H\\}$. Each gate is either unconditional or controlled by a classical input bit. We encode each of the four possible states with two pairs of cards. We implement the gates by permuting the cards. We also simulate a measurement in the computational basis. The protocol outputs two face-down cards that form a commitment to a bit. This bit has the same distribution as the measurement outcome.",
+      "takeaways": [
+        "The object is a card-based protocol for single-qubit circuits with classical inputs, using a gate set of X, Z, and H.",
+        "The visible limit is the lack of reported quantitative metrics, security proofs, or efficiency bounds in the abstract.",
+        "The artifact status is unknown because no code or repository is declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report creating a system where people use physical cards to perform simple quantum computer operations, starting with a specific initial state and using a defined set of three basic operations.",
+        "brief": "The authors suggest a way to perform basic quantum calculations using physical cards, where each step is either always performed or depends on a simple yes/no input. They claim the final result is two hidden cards that represent a bit with the same probability pattern as a standard quantum measurement. The summary does not say how secure the system is, how many cards are needed, or if it has been tested in practice.\n\nThe main result described is the design of this card system for the specific set of operations mentioned. The summary does not give numbers for performance, such as the number of cards used or the chance of error, and it does not say how many people can use the system at once. It is not clear if any computer code or files are available because none are listed.\n\nPeople studying how to keep quantum information safe using physical objects might find the specific card arrangements useful. People who need proof that the system is secure or data on how fast it runs for large tasks might find the summary not enough to decide if it is useful for their work.",
+        "takeaways": [
+          "The thing being described is a card-based method for running simple quantum circuits with yes/no inputs, using three specific quantum operations.",
+          "The clear limitation is that the summary does not include numbers for performance, proof of security, or limits on how complex the circuit can be.",
+          "The status of any available software or files is unknown because the listing does not mention any code or download links."
+        ]
+      },
+      "actions": [
+        "Verify the specific card encoding and permutation rules in the PDF to assess implementation feasibility.",
+        "Check the full paper for security proofs and complexity analysis not included in the abstract."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.31377"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.31381",
+      "arxivId": "2612.31381",
+      "url": "https://arxiv.org/abs/2612.31381",
+      "topic": "Physics",
+      "reported": "The authors report that for the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, respectively, on IBM superconducting processors.",
+      "metrics": [
+        "0.8435",
+        "0.6125",
+        "76.03\\%"
+      ],
+      "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
+      "authors": "Pradip Bhattarai, Sangchul Oh",
+      "takeaway": "The paper claims to experimentally benchmark measurement-based and measurement-free quantum error correction approaches to evaluate logical correctness, hardware performance, and fault sensitivity.",
+      "brief": "The authors state they experimentally benchmark measurement-based and measurement-free quantum error correction using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors. They report that for the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, respectively, while noting that hardware and compilation differences preclude an architecture-only causal interpretation. The listing does not establish a specific unresolved limit beyond the stated preclusion of architecture-only causal interpretation due to hardware and compilation differences.\n\nThe strongest reported result is that for the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, respectively, compared with 0.7881 and 0.5459 for MB in separate hardware campaigns. The authors also report that in an independent six-state, single-error-location benchmark, decode-first MF increases mean full-state fidelity from 0.6359 to 0.8529 relative to conventional Exact MF. The listing states that hardware and compilation differences preclude an architecture-only causal interpretation, which is the primary unresolved limit mentioned.\n\nResearchers working on quantum error correction architectures, specifically comparing measurement-based and measurement-free recovery strategies on superconducting hardware, should open this paper. Those not focused on the specific comparison of these two recovery paradigms on IBM processors may ignore it.",
+      "abstract": "Measurement-based (MB) quantum error correction employs syndrome measurements and classical feed-forward, whereas measurement-free (MF) recovery uses syndrome-conditioned coherent operations. We experimentally benchmark both approaches using three-qubit repetition and nine-qubit Shor codes on IBM superconducting processors. For the three-qubit codes, MB achieves higher aggregate population fidelity, while the angular bit-flip fidelity difference is not statistically resolved. For the nine-qubit Shor code, conventional Exact MF achieves mean population and full-state fidelities of 0.8435 and 0.6125, compared with 0.7881 and 0.5459 for MB, respectively, in separate hardware campaigns. In an independent six-state, single-error-location benchmark, decode-first MF increases mean full-state fidelity from 0.6359 to 0.8529 relative to conventional Exact MF, while reducing CZ count by 76.03\\% and transpiled circuit depth by 69.22\\%. Within this benchmark, fidelity gains associated with recovery ordering exceed the corresponding MB-MF differences. Ideal recovery controls and circuit-level fault analysis distinguish logical correctness, population agreement, full-state preservation, and fault tolerance. Although hardware and compilation differences preclude an architecture-only causal interpretation, these results highlight recovery ordering as a key design consideration for hardware-efficient terminal logical recovery.",
+      "takeaways": [
+        "The object is a comparative experimental benchmark of measurement-based and measurement-free quantum error correction codes on IBM superconducting processors.",
+        "The visible limit is that hardware and compilation differences preclude an architecture-only causal interpretation of the results.",
+        "The artifact status is not established in the listing, as no code repository or specific dataset link is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that for a nine-qubit error correction code, a method that uses coherent operations based on syndrome measurements achieves average fidelity scores of 0.8435 for population and 0.6125 for the full quantum state, on IBM superconducting quantum computers.",
+        "brief": "The authors state they tested two types of quantum error correction methods: one that uses measurements and classical feedback, and one that uses coherent operations conditioned on syndrome measurements. They tested these on IBM superconducting quantum computers using three-qubit and nine-qubit codes. They report that for the nine-qubit code, the coherent operation method achieved higher fidelity scores than the measurement-based method, but they note that differences in hardware and software compilation prevent them from claiming the method itself is solely responsible for the difference.\n\nThe best result they report is that for the nine-qubit code, the coherent operation method achieved average fidelity scores of 0.8435 for population and 0.6125 for the full state, compared to 0.7881 and 0.5459 for the measurement-based method. They also report that in a specific test case, a modified version of the coherent method improved full-state fidelity from 0.6359 to 0.8529. The main limitation they mention is that hardware and software differences make it hard to isolate the effect of the error correction method alone.\n\nPeople who study how to fix errors in quantum computers, especially those comparing different correction strategies on IBM hardware, should look at this paper. People who do not work on these specific quantum error correction methods or hardware platforms may not need to read it.",
+        "takeaways": [
+          "The paper compares two ways of fixing errors in quantum computers: one using measurements and one using direct quantum operations, tested on IBM hardware.",
+          "The main limitation is that differences in the specific hardware and software used make it hard to say for sure that one method is better than the other in all cases.",
+          "The listing does not say whether the code or data used in the experiments is available for download or reuse."
+        ]
+      },
+      "actions": [
+        "Verify the specific IBM processor models and compilation settings used for the separate hardware campaigns in the PDF to assess the comparability of the MB and MF results.",
+        "Check the PDF for the definition of 'decode-first MF' and the specific circuit-level fault analysis methodology to understand the basis for the reported fidelity gains."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.31381"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.31423",
+      "arxivId": "2612.31423",
+      "url": "https://arxiv.org/abs/2612.31423",
+      "topic": "Engineering",
+      "reported": "The authors report root mean square errors of 17 mm in single-sensor setups, 19 mm across sensors, and 28 mm under challenging cross-scene and cross-sensor conditions.",
+      "metrics": [
+        "17 mm in single-sensor setups",
+        "19 mm across sensors",
+        "28 mm under challenging cross-scene and cross-sensor conditions"
+      ],
+      "title": "ErrorLens: Learning-based Error Modeling for MLS Point Cloud Quality Control",
+      "authors": "Ziyang Xu, Yihui Yang, Zhaiyu Chen, Peng Luo, Olaf Wysocki, Xiao Xiang Zhu, Christoph Holst",
+      "takeaway": "The paper introduces ErrorLens, a lightweight, learning-based framework for MLS error modeling that combines point-level geometric uncertainty prediction with rigorous predictive uncertainty quantification.",
+      "brief": "The authors propose ErrorLens to address gaps in mobile laser scanning quality control by predicting geometric uncertainty without complex theoretical modeling or full-coverage ground-truth data. They report root mean square errors of 17 mm in single-sensor setups, 19 mm across sensors, and 28 mm under challenging cross-scene and cross-sensor conditions. The listing does not specify the exact datasets, sensor models, or scene types used to generate these measurements, leaving the specific experimental scope unresolved.\n\nThe authors state that ErrorLens achieves high prediction accuracy and strong transferability, consistently securing a 90 % target coverage probability while maintaining high computational efficiency. They claim the framework converts implicit theoretical metrics into a clear, actionable point cloud quality control protocol. The abstract does not detail the specific baselines compared for predictive uncertainty quantification or the computational resources required for the reported efficiency.\n\nResearchers working on mobile laser scanning data processing, point cloud quality assurance, or uncertainty quantification in geospatial engineering may find the reported error modeling approach relevant. Those requiring specific hardware compatibility details or open-source implementation access should note that the listing does not declare a code repository.",
+      "abstract": "Mobile laser scanning (MLS) systems have seen considerable advancements in recent decades. Ensuring proper and timely control of MLS point cloud quality can prevent adverse impacts on downstream applications. Nevertheless, research on MLS uncertainty evaluation and quality control remains limited. Currently, two principal strategies are in use: forward modeling and backward modeling. Regrettably, their practical implementation is hindered by complex mathematical derivations and a heavy reliance on expensive ground-truth (GT) data, respectively. Thus, a clear gap remains in providing an accurate, efficient, and generalizable solution for MLS error modeling to support practical quality control. To address this, this study introduces ErrorLens, a lightweight, learning-based framework for MLS error modeling that combines point-level geometric uncertainty prediction with rigorous predictive uncertainty quantification (UQ). It neither demands complex theoretical modeling nor relies on full-coverage GT data. Moreover, ErrorLens converts implicit theoretical metrics into a clear, actionable point cloud quality control (PCQC) protocol. Extensive real-world experiments demonstrate ErrorLens's high prediction accuracy and strong transferability, achieving root mean square errors (RMSE) of 17 mm in single-sensor setups, 19 mm across sensors, and 28 mm under challenging cross-scene and cross-sensor conditions. It also delivers superior predictive UQ compared to other baselines, consistently securing a 90 % target coverage probability while maintaining high computational efficiency. ErrorLens demonstrates that geometric uncertainty in MLS point clouds can be learned and predicted, opening a new frontier for MLS uncertainty research in both theory and practice.",
+      "takeaways": [
+        "The object is a learning-based framework for mobile laser scanning point cloud error modeling and quality control.",
+        "The visible limit is the lack of specified datasets, sensor models, or scene types in the abstract for the reported error metrics.",
+        "The artifact status is undetermined because the listing does not declare a code repository or provide implementation details."
+      ],
+      "plain": {
+        "reported": "The authors report average error measurements of 17 millimeters for single sensors, 19 millimeters for multiple sensors, and 28 millimeters for difficult cross-scene conditions.",
+        "brief": "The authors propose a computer-based tool called ErrorLens to check the quality of 3D maps created by mobile laser scanners. They claim it works without needing complex math or complete reference data. They report error measurements of 17 millimeters for single sensors, 19 millimeters for multiple sensors, and 28 millimeters for difficult cross-scene conditions. The text does not say which specific maps or scanners were tested, so the exact scope is unclear.\n\nThe authors say the tool is accurate and works well in new situations, hitting a 90 percent target for uncertainty coverage while staying fast. They claim it turns hidden math metrics into a clear quality check process. The text does not list which other tools it was compared against or how much computer power it uses.\n\nPeople who process 3D map data or check its quality might find this useful. People who need to know if the code is available or which specific hardware it works with should note that the text does not provide a code link or hardware list.",
+        "takeaways": [
+          "The tool is a computer program for checking the quality of 3D maps from mobile laser scanners.",
+          "The text does not say which specific maps or scanners were used to get the error numbers.",
+          "It is not known if the code is available because the text does not list a code repository."
+        ]
+      },
+      "actions": [
+        "Verify the specific datasets, sensor configurations, and scene types used in the experiments by reading the full PDF.",
+        "Check the full paper for details on the baselines used for predictive uncertainty quantification and the specific computational efficiency metrics."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.31423"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.31512",
+      "arxivId": "2612.31512",
+      "url": "https://arxiv.org/abs/2612.31512",
+      "topic": "Econ",
+      "reported": "The authors report that their test controls size in simulations, while likelihood-based tests can severely over-reject under misspecification.",
+      "metrics": [],
+      "title": "Testing for Omitted Heterogeneity",
+      "authors": "Eric Qian",
+      "takeaway": "The paper develops a diagnostic test for moment condition models that directs power toward detecting unit-level heterogeneity without specifying the distribution of underlying shocks.",
+      "brief": "The authors propose a test for omitted heterogeneity in structural estimation that requires only the expected Hessian of moment conditions beyond standard GMM output.\n\nThey report that the test controls size in simulations and finds evidence of heterogeneity in income shock persistence within education groups. The listing does not establish specific quantitative performance metrics or computational limits.\n\nResearchers working on structural estimation with moment conditions may find this diagnostic relevant. Those not using GMM-based structural models may ignore it.",
+      "abstract": "Structural estimation often requires treating some parameters as homogeneous across units. Incorrectly imposing homogeneity, however, can lead to parameter estimates that lack a clear interpretation. As a diagnostic, we develop a test for moment condition models that directs power toward detecting unit-level heterogeneity. The test does not specify the distribution of the underlying shocks, requiring only the expected Hessian of the moment conditions beyond standard GMM output. The test is asymptotically admissible among tests that control size under the moment conditions alone. For the special case of scalar heterogeneity, the test is asymptotically uniformly most powerful. Through simulations, we show that the test controls size, while likelihood-based tests can severely over-reject under misspecification. Applied to income dynamics, we find evidence of heterogeneity in the persistence of income shocks that remains within education groups.",
+      "takeaways": [
+        "The object is a diagnostic test for unit-level heterogeneity in moment condition models.",
+        "The visible limit is that the test requires the expected Hessian of moment conditions, which may not always be available.",
+        "The artifact status is not established in the listing; no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors state that their new statistical check works correctly in computer simulations, whereas older methods based on likelihoods often flag differences that are not actually there when the model is wrong.",
+        "brief": "The authors created a new way to check if a statistical model incorrectly assumes that different groups behave the same way. This check works with a common type of economic model and does not need to know the exact shape of random errors.\n\nThey say their check works well in simulations and found that income changes behave differently for people with different education levels. The summary does not give specific numbers for how well it works or how long it takes to run.\n\nPeople who build complex economic models using standard estimation tools might find this useful. People who do not use these specific models can likely skip it.",
+        "takeaways": [
+          "The main thing is a new statistical test to see if a model is missing important differences between groups.",
+          "A limitation is that you need a specific mathematical calculation (the expected Hessian) from your model to use it.",
+          "It is not clear if the authors have shared the computer code for this test, as no link is provided."
+        ]
+      },
+      "actions": [
+        "Verify the derivation of the test statistic and its asymptotic properties in the PDF.",
+        "Check the simulation setup to confirm the conditions under which size control holds."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.EM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.31512"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.31524",
+      "arxivId": "2612.31524",
+      "url": "https://arxiv.org/abs/2612.31524",
+      "topic": "Stats",
+      "reported": "The authors report that BATON achieved the lowest observed mean objective among certified designs at comparable simulation budgets in comparisons with alternative optimizers for single-arm and randomized survival designs.",
+      "metrics": [
+        "calibrating 8-13 interacting design parameters"
+      ],
+      "title": "BATON: Constrained Bayesian Optimization for Calibrating Adaptive Trials",
+      "authors": "Amber M. Young, Didong Li, Susan G. Hilsenbeck, Nabihah Tayob, Ruizhe Chen, Ying Yuan, Stephen Bates, Erin Kelly, Robyn Burns, Komal Jhaveri, Sara M. Tolaney, Patricia A. Spears, Matthew P. Goetz, Nancy E. Davidson, Larry Norton, Charles M. Perou, Ian E. Krop, Antonio C. Wolff, Eric P. Winer, Lisa A. Carey, Naim U. Rashid",
+      "takeaway": "BATON is a framework that formulates adaptive-trial calibration as constrained Bayesian optimization using simulation-estimated objective and constraint values.",
+      "brief": "The authors propose BATON to calibrate complex Bayesian adaptive trials by treating the process as constrained Bayesian optimization. They report that BATON achieved the lowest observed mean objective among certified designs at comparable simulation budgets in comparisons with alternative optimizers for single-arm and randomized survival designs. The listing does not establish specific numerical performance gaps, dataset sizes, or computational runtimes beyond the stated parameter counts and simulation budget comparisons.\n\nThe strongest reported evidence is the comparative performance on single-arm and randomized survival designs. The authors state that independent statistical verification certifies designs only when simultaneous confidence limits satisfy the constraints. The listing does not specify the exact simulation budget values, the number of trials evaluated, or the variance of the Monte Carlo estimates used in the comparisons.\n\nResearchers working on Bayesian adaptive trial design, specifically those needing to calibrate multiple interacting parameters under computational constraints, should open this paper. Those not involved in clinical trial design calibration or Bayesian optimization for simulation-based objectives may ignore it.",
+      "abstract": "Calibrating complex Bayesian adaptive trials often requires searching over design parameters, with each candidate design evaluated through computationally expensive Monte Carlo simulations that yield noisy estimates of its operating characteristics. This challenge arose in EVOLVE, a large metastatic breast cancer platform trial requiring prelaunch calibration of multiple subtrials. Each subtrial required calibrating 8-13 interacting design parameters to control type I error, maintain power, and manage sample size, making manual tuning and grid search burdensome. We propose BATON, a framework that formulates adaptive-trial calibration as constrained Bayesian optimization using simulation-estimated objective and constraint values. Prespecified objective weights reflect classical Optimal, Minimax, and Admissible criteria, enabling comparisons of sample-size trade-offs. Gaussian process surrogates model the objective and constraints, accounting for Monte Carlo variance in constraint estimates. A constraint-aware acquisition function uses these surrogates to direct costly simulations toward promising designs. Independent statistical verification certifies designs only when simultaneous confidence limits satisfy the constraints. In comparisons with alternative optimizers for single-arm and randomized survival designs, BATON achieved the lowest observed mean objective among certified designs at comparable simulation budgets. By quantifying sample-size trade-offs, BATON supported timely steering committee selection of the first EVOLVE subtrial design. BATON is available as an R package.",
+      "takeaways": [
+        "The object is a software framework, BATON, that uses Gaussian process surrogates and a constraint-aware acquisition function to direct costly Monte Carlo simulations for trial calibration.",
+        "A visible limit is that the calibration relies on computationally expensive Monte Carlo simulations that yield noisy estimates, and the listing does not quantify the computational cost per simulation or the total time required for the optimization process.",
+        "The artifact status is that BATON is available as an R package, but the listing does not provide a repository URL or version number."
+      ],
+      "plain": {
+        "reported": "The authors report that their method, BATON, produced the best average score among designs that met all safety and effectiveness rules, using a similar amount of computer simulation time compared to other methods, for both single-group and randomized survival study designs.",
+        "brief": "The authors created a tool called BATON to help set up complex medical trials that adjust as they go. They say their tool got the best average score among designs that passed all checks, using a similar amount of computer simulation time compared to other tools, for both single-group and randomized survival study designs. The summary does not give specific numbers for how much better the score was, how many trials were tested, or how long the computer simulations took.\n\nThe main evidence is how the tool performed compared to other tools on single-group and randomized survival study designs. The authors say a separate statistical check only approves a design if it meets all the rules with a certain level of confidence. The summary does not say how much computer time was used, how many trials were tested, or how much the simulation results varied.\n\nPeople who design medical trials that change as they go, especially those who need to set many connected settings with limited computer time, should look at this paper. People who do not work on medical trial design or using computer models to test trial settings can skip it.",
+        "takeaways": [
+          "The tool is a software package called BATON that uses statistical models to guide computer simulations for setting up medical trials.",
+          "A clear limitation is that the setup relies on computer simulations that take a lot of time and give results with some uncertainty, and the summary does not say how long each simulation takes or the total time for the whole process.",
+          "The tool is available as a software package for the R programming language, but the summary does not give a website link or a version number."
+        ]
+      },
+      "actions": [
+        "Verify the specific simulation budget values and the exact mean objective differences between BATON and alternative optimizers by reading the full PDF.",
+        "Check the R package documentation or repository to confirm the availability of the code and the specific versions of dependencies required for the Gaussian process surrogates."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME",
+        "stat.AP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.31524"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    },
+    {
+      "id": "2612.33491",
+      "arxivId": "2612.33491",
+      "url": "https://arxiv.org/abs/2612.33491",
+      "topic": "Health",
+      "reported": "The authors report that Looped X-Cell improves endpoint prediction over a fine-tuned X-Cell model, scGPT, scDFM, and a linear baseline under matched held-out perturbation splits across four Replogle-Nadig cellular contexts.",
+      "metrics": [],
+      "title": "Looped Virtual Cell",
+      "authors": "Chloe Wang, Xingyu Chen, Adam J. Litterman, Neal G. Ravindra, Benjamin Herken, Ann C. Huang, Xinyue Rui, Haotian Cui, Ci Chu, Bo Wang",
+      "takeaway": "The paper introduces Looped Virtual Cell, a recurrent rollout model that turns endpoint prediction into a learned process over genes to improve virtual-cell perturbation modeling.",
+      "brief": "The authors propose Looped X-Cell, which replaces static endpoint prediction with a recurrent rollout that ranks and commits gene expression values sequentially. This design uses lookahead supervision and a scorer-latent outer loop to manage the staged prediction process.\n\nThe authors report improved endpoint prediction across four Replogle-Nadig cellular contexts compared to several baselines. They also note that learned ranks recover Reactome pathways and that compute sweeps show inner-loop resolution improves prediction more consistently than outer-loop recurrence. The listing does not specify the magnitude of improvement or the exact benchmark scores used for comparison.\n\nResearchers working on virtual cell models or gene perturbation prediction may find the recurrent rollout structure relevant. Those requiring specific quantitative performance metrics or code access should note that the listing provides no repository URL or detailed numerical results.",
+      "abstract": "Virtual cell perturbation models often collapse a dynamic cellular response into a static endpoint expression profile. We introduce Looped Virtual Cell, instantiated as Looped X-Cell, which turns endpoint prediction into a learned recurrent rollout over genes. Rather than predict all genes in one pass, Looped X-Cell repeatedly ranks unresolved genes, commits selected expression values, carries the partial endpoint state forward, and uses lookahead supervision so stages preview genes that will be committed shortly afterward. A scorer-latent outer loop can then revisit the staged rollout through recurrent latent state without directly feeding predicted expression values back into the input. Across four Replogle-Nadig cellular contexts, Looped X-Cell improves endpoint prediction over a fine-tuned X-Cell model, scGPT, scDFM, and a linear baseline under matched held-out perturbation splits. The learned ranks recover Reactome pathways across Th17, Replogle-Nadig, and Marson. Perturbations with similar rollout ranks also tend to target members of the same CORUM protein complex. Component ablations identify staged global ranking and lookahead supervision as the main drivers of HepG2 endpoint gains, while compute sweeps show that inner-loop resolution improves prediction more consistently than outer-loop recurrence. Together, these results show that learned gene rollout is a structured compute axis for virtual-cell endpoint models and an auditable internal trace for perturbation biology.",
+      "takeaways": [
+        "The core object is a recurrent rollout mechanism for gene expression prediction that replaces single-pass endpoint estimation.",
+        "A visible limit is the lack of specific quantitative performance numbers in the abstract, making it difficult to assess the magnitude of improvement over baselines.",
+        "The artifact status is unclear as no code repository or dataset link is provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors state that their model, Looped X-Cell, predicts final cell states more accurately than existing models like X-Cell, scGPT, and scDFM when tested on four specific cell types.",
+        "brief": "The authors created a new computer model called Looped X-Cell. Instead of guessing the final state of a cell all at once, it guesses one gene at a time in a loop, checking its work as it goes.\n\nThey say this method works better than other popular tools when tested on four types of cells. They also found that the order in which the model guesses genes matches known biological pathways. However, the summary does not say exactly how much better it is or provide the raw data.\n\nPeople who build computer models of cells might find this useful. If you need exact numbers or the computer code to run the model, you will need to look at the full paper because this summary does not include them.",
+        "takeaways": [
+          "The main idea is a step-by-step guessing process for cell states instead of a single guess.",
+          "A limitation is that the summary does not give specific numbers showing how much better the new model is.",
+          "It is not clear if the computer code is available because no link is provided in the summary."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark scores and statistical significance of the reported improvements by reading the full PDF.",
+        "Check the paper's supplementary materials or associated repository for the code implementation and detailed ablation results."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-22",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.33491"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-22T20:05:12.344Z"
+      }
+    }
+  ]
+}
