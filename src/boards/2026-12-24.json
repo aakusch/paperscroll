@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-24",
+  "label": "Thu, Dec 24",
+  "minutes": 10,
+  "poolSize": 146,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-24T19:36:18.134Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.39766",
+      "arxivId": "2612.39766",
+      "url": "https://arxiv.org/abs/2612.39766",
+      "topic": "AI",
+      "reported": "The authors report that across eight frontier models, overall test pass rates range from 7.3% to 26.1% on their 46,916 hidden tests.",
+      "metrics": [
+        "70 full-stack websites",
+        "46,916 hidden tests",
+        "7.3% to 26.1%"
+      ],
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, Yipeng Zhu, Xinrui Qin, Xiangchao Chen, Zelin Zhao, Zining Huang, Yueyang Wang, Zehao Jin, Wenlong Deng, Jingyuan Zhang, Mingyang Gao, Jingzhe Ding, Xingwei Qu, Jiajun Shi, Keming Wu, Ziyan Jiang, Weicheng Gu, Xian Wu, Xueguang Ma, Wentao Ma, Yi Lu, Yuyu Zhang, Jimmy Lin, Haodong Duan, Rui Meng, Ge Zhang, Dongfu Jiang, Wenhu Chen, Ping Nie, Shen Yan, Kelsey R. Allen",
+      "takeaway": "The paper introduces WebsiteBench, a benchmark of 70 full-stack websites designed to evaluate whether AI agents can rebuild websites through browser exploration without source code access.",
+      "brief": "The authors propose WebsiteBench to test if AI agents can reconstruct websites by interacting with them via a browser, using 70 expert-reviewed full-stack sites and 46,916 hidden tests to measure appearance and behavior fidelity.\n\nThey report overall test pass rates between 7.3% and 26.1% across eight frontier models, with the best model passing 71.2% of individual page response tests but only 21.8% of interactive workflow tests. The listing identifies failure modes like underexploration and early stopping, but does not establish whether these results generalize beyond the specific 70 websites or the 16-hour time limit.\n\nResearchers evaluating autonomous web agents or building benchmarks for full-stack reconstruction should open this paper. Those focused solely on static content generation or non-browser-based code synthesis may ignore it.",
+      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+      "takeaways": [
+        "The object is a benchmark of 70 full-stack websites with 46,916 hidden tests for evaluating agent-driven website reconstruction.",
+        "A visible limit is the 16-hour time constraint per task and the restriction to browser-based exploration without source code access.",
+        "The artifact status is established as code and data are available on the project page and a GitHub repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors state that eight top-tier AI models achieved between 7.3% and 26.1% success on 46,916 secret checks designed to test website rebuilding.",
+        "brief": "The creators made a test set called WebsiteBench to see if AI programs can copy a website just by clicking around in a web browser. They used 70 complete websites made by experts and 46,916 secret checks to see if the AI's copy looked and acted like the original.\n\nThey found that the best AI model got 71.2% of the simple page checks right but only 21.8% of the complex interaction checks right. The text lists reasons for failure like not exploring enough or stopping too early, but it does not say if these results would hold for different websites or longer time limits.\n\nPeople studying AI that can use web browsers or creating tests for building websites should look at this. People only interested in making simple web pages or using other methods to build code might not need it.",
+        "takeaways": [
+          "The main thing is a set of 70 complete websites and 46,911 secret checks used to test if AI can rebuild websites by browsing them.",
+          "A clear limit is that each AI had only 16 hours to work and could not see the website's underlying code.",
+          "The tools and data are confirmed to be available on a project website and a public code repository."
+        ]
+      },
+      "actions": [
+        "Verify the specific test categories and scoring methodology by reading the full PDF, as the abstract only summarizes aggregate pass rates.",
+        "Check the GitHub repository to confirm the availability of the 70 websites and the 46,916 hidden tests for independent reproduction."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-23",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.39766",
+            "upvotes": 189
+          }
+        ]
+      },
+      "trend": {
+        "votes": 189,
+        "rank": 1,
+        "of": 35,
+        "perDay": 189
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 189,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-23"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.37536",
+      "arxivId": "2612.37536",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "topic": "AI",
+      "reported": "The authors report that their Efficient Writer reduces serialized memory tokens by 52.1% relative to the Quality Writer on three internal monitoring sets.",
+      "metrics": [
+        "52.1% relative to Quality Writer",
+        "3.13 points"
+      ],
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "authors": "Heng You, Jinyi Liu, Haoran Li, Yuanliang Zhu, Hao Wei, Xiaoyong Chen, Qiyu Wu, Dong Li, Yan Zheng, Jianye Hao",
+      "takeaway": "The paper presents MemoraX-Text-Writer-1.0, a family of dedicated memory-writing models and an evaluation framework for long-term AI agents.",
+      "brief": "The authors introduce dedicated memory-writing models built on Qwen3.5-9B to address limitations of general-purpose LLMs in controlling memory completeness, consistency, and cost. They report that the Efficient Writer reduces serialized memory tokens by 52.1% relative to the Quality Writer on internal monitoring sets, while mean offline QA decreases by 3.13 points. The listing does not establish whether the private benchmark or public benchmarks are publicly available or if the code is released.\n\nThe strongest reported result is the 52.1% token reduction measured on three internal monitoring sets, attributed to the authors. The authors state that their models achieve the highest scores across private and public evaluations, but the specific benchmark names and scores are not detailed in the abstract. The listing does not specify the exact composition of the eight public benchmarks or the criteria for the private benchmark.\n\nResearchers working on long-term memory systems for AI agents may find the structured memory protocol and training pipeline relevant. Those seeking immediate access to the private benchmark or code should verify availability, as the listing does not confirm public release. The paper may be less relevant to readers not focused on memory management in LLM-based agents.",
+      "abstract": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+      "takeaways": [
+        "The object is a family of dedicated memory-writing models and an evaluation framework for long-term AI agents.",
+        "A visible limit is the reliance on a private benchmark and internal monitoring sets, with no public code or benchmark release confirmed in the listing.",
+        "The artifact status is unclear; the listing does not provide a repository URL or confirm public availability of the models or benchmarks."
+      ],
+      "plain": {
+        "reported": "The authors report that their Efficient Writer reduces the total number of memory tokens by 52.1% compared to the Quality Writer on three internal test sets.",
+        "brief": "The authors introduce specialized models for creating memory records for AI agents, built on the Qwen3.5-9B model. They report that their Efficient Writer model uses 52.1% fewer memory tokens than the Quality Writer model on internal tests, but the average quality score drops by 3.13 points. The listing does not say if the private test set or the code is available to the public.\n\nThe main result is the 52.1% reduction in memory tokens, measured on three internal test sets. The authors say their models get the highest scores on private and public tests, but they do not list the specific test names or scores in the abstract. The listing does not explain what the eight public tests are or how the private test was created.\n\nPeople who work on how AI agents remember information over time might find the structured memory method and training process useful. People who want to use the private test set or code should check if it is available, because the listing does not say it is public. This paper may not be useful for people who do not work on memory systems for AI agents.",
+        "takeaways": [
+          "The object is a set of specialized models for writing memory records and a test framework for AI agents that remember things over time.",
+          "A visible limit is that the main tests are private or internal, and the listing does not say if the code or tests are public.",
+          "The artifact status is unknown; the listing does not give a link to the code or say if the models or tests are public."
+        ]
+      },
+      "actions": [
+        "Verify the availability of the MemoraX-MemBench private benchmark and the eight public benchmarks by checking the paper's supplementary materials or associated repository.",
+        "Confirm whether the MemoraX-Text-Writer-1.0 models and the EvalFramework are publicly released by examining the paper's code section or contacting the authors."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.37536",
+            "upvotes": 139
+          }
+        ]
+      },
+      "trend": {
+        "votes": 139,
+        "rank": 2,
+        "of": 35,
+        "perDay": 70
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 139,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.37079",
+      "arxivId": "2612.37079",
+      "url": "https://arxiv.org/abs/2612.37079",
+      "topic": "AI",
+      "reported": "The authors report that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models on RoboTwin, SimplerEnv, and RoboMimic.",
+      "metrics": [
+        "up to 30times end-to-end action-generation speedups",
+        "9.77 ms for GR00T N1.7",
+        "16.62 ms for Fast-WAM"
+      ],
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "authors": "Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang, Jingyan Jiang, Chenglei Wu, Yuan Meng, Zhi Wang",
+      "takeaway": "The paper presents OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy that scales test-time computation within a single forward pass.",
+      "brief": "The authors propose OneFlow to parallelize denoising steps within a single forward pass, aiming to resolve the latency bottleneck in flow-based robot policies without sacrificing generality or quality. They report that the method matches or exceeds multi-step task performance on RoboTwin, SimplerEnv, and RoboMimic, and that the execution engine delivers up to 30 times end-to-end speedups, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM. The listing does not specify the exact task metrics used to define \"matches or exceeds\" performance, nor does it detail the specific hardware configuration for the reported latencies.\n\nThe strongest reported evidence is the combination of task performance parity or improvement with significant latency reduction across three simulation benchmarks. The authors attribute the speedup to a system-level execution engine optimized for the parallel denoising pipeline. The listing does not establish whether the performance gains hold in physical robot deployments or under varying network conditions, as the reported experiments are limited to the named simulation environments.\n\nResearchers working on real-time robot control, flow-based policy inference, or low-latency action generation may find the parallel denoising approach and execution engine relevant. Those focused on non-flow-based policies or high-precision manipulation tasks where latency is not a primary constraint may find the specific optimization less applicable.",
+      "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
+      "takeaways": [
+        "The object is a universal framework for one-pass action generation that applies to any pretrained flow-based robot policy.",
+        "A visible limit is that the reported performance comparisons are restricted to simulation benchmarks (RoboTwin, SimplerEnv, RoboMimic) without explicit physical robot validation in the abstract.",
+        "The artifact status is established by the declared code repository URL, though the listing does not confirm the completeness or maintenance status of the code."
+      ],
+      "plain": {
+        "reported": "The authors state that their method performs as well as or better than standard multi-step methods on three robot simulation tests, and that their software engine makes the action generation up to 30 times faster, with specific latency times of 9.77 milliseconds and 16.62 milliseconds for two different models.",
+        "brief": "The authors created a system called OneFlow that speeds up how robots decide on actions by processing multiple steps of a calculation at once instead of one after another. They claim this method works as well as or better than the standard method on three computer simulations of robot tasks. They also report that their specialized software engine makes the process up to 30 times faster, with specific reaction times of 9.77 milliseconds and 16.62 milliseconds for two specific robot models.\n\nThe main evidence is that the method works well in computer simulations and is much faster. The authors say the speed comes from a special software engine built for this parallel processing. The abstract does not say if this works on real physical robots or if the speed is consistent across different computer hardware.\n\nPeople who build robots that need to react very quickly or who use flow-based AI models for robot control might find this useful. People who work on other types of AI models or where speed is not a major issue might not need this specific solution.",
+        "takeaways": [
+          "The tool is a general framework that can be used with any existing flow-based robot AI model.",
+          "A clear limitation is that the tests were only done in computer simulations, not on real physical robots, according to the abstract.",
+          "The code is available at a provided website link, but the abstract does not say if the code is complete or well-documented."
+        ]
+      },
+      "actions": [
+        "Verify the specific task success rates and latency measurements in the PDF to confirm the \"matches or exceeds\" claim and the 9.77 ms / 16.62 ms figures.",
+        "Check the GitHub repository for the execution engine implementation and documentation to assess the reproducibility of the system-level optimizations."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/ky-ji/OneFlow",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.37079",
+            "upvotes": 92
+          }
+        ]
+      },
+      "trend": {
+        "votes": 92,
+        "rank": 3,
+        "of": 35,
+        "perDay": 46
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 92,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.32044",
+      "arxivId": "2612.32044",
+      "url": "https://arxiv.org/abs/2612.32044",
+      "topic": "AI",
+      "reported": "The authors report that DiGPro consistently reduces forgetting and attains competitive final results on cross-modal and vision-centric continual learning benchmarks.",
+      "metrics": [],
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "authors": "Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz",
+      "takeaway": "The paper proposes Dominant-direction Gradient Projection (DiGPro) to mitigate catastrophic forgetting in LoRA-based multimodal continual instruction tuning by attenuating the parallel component of updates in dominant gradient directions.",
+      "brief": "The authors propose DiGPro, a method that projects recent gradient directions to identify and attenuate dominant subspace components, aiming to reduce interference on shared parameters during sequential multimodal task training.\n\nThe listing states that experiments on cross-modal and vision-centric benchmarks show consistent reductions in forgetting and competitive final results, but it provides no specific quantitative metrics, dataset names, or baseline comparisons. The method relies on a short buffer of recent gradient directions and adaptive rank selection, operating without prior-task data.\n\nResearchers working on continual learning for multimodal large language models or parameter-efficient fine-tuning may find the mechanism relevant. Those not focused on gradient interference in sequential adaptation may ignore it.",
+      "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
+      "takeaways": [
+        "The core object is a gradient projection algorithm designed to isolate and dampen dominant update directions in LoRA parameters.",
+        "A visible limit is the absence of specific numerical results or benchmark details in the abstract, leaving the magnitude of improvement unverified.",
+        "The artifact status is indicated by a provided GitHub repository URL, though the listing does not confirm code completeness or reproducibility."
+      ],
+      "plain": {
+        "reported": "The authors report that their method, DiGPro, consistently reduces the loss of previously learned skills and achieves competitive final performance on benchmarks for learning across different types of media and vision-focused tasks.",
+        "brief": "The authors propose a method called DiGPro that looks at the direction of recent learning updates to find the most influential paths. It then weakens the parts of the update that align with these dominant paths to prevent new tasks from overwriting old ones.\n\nThe listing says that tests on various benchmarks show the method reduces forgetting and performs competitively, but it does not list specific numbers, exact test datasets, or how it compares to other methods. The method works by keeping a small record of recent learning directions and adjusting the current update based on that history, without needing to store data from previous tasks.\n\nPeople who study how AI models learn new skills without forgetting old ones, especially in models that handle both text and images, might find this useful. People not interested in the specific mechanics of how learning updates interfere with each other might skip it.",
+        "takeaways": [
+          "The main contribution is a technique that filters learning updates to stop the most powerful changes from disrupting previously learned information.",
+          "A clear limitation is that the summary does not include specific performance scores or details about which exact tests were used, so the scale of the benefit is unknown.",
+          "The authors provide a link to a code repository, but the summary does not confirm whether the code is complete or ready to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark names and quantitative forgetting metrics by reviewing the full PDF.",
+        "Check the provided GitHub repository to confirm the availability of implementation details and evaluation scripts."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/AMAP-ML/DiGPro",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-19",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.32044",
+            "upvotes": 60
+          }
+        ]
+      },
+      "trend": {
+        "votes": 60,
+        "rank": 4,
+        "of": 35,
+        "perDay": 12
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 60,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-19"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.37756",
+      "arxivId": "2612.37756",
+      "url": "https://arxiv.org/abs/2612.37756",
+      "topic": "Security",
+      "reported": "The authors report that PULSE keeps false alarms at or below 5% on five object detectors in the CARLA simulator.",
+      "metrics": [
+        "93% of clean runs",
+        "23 microseconds per frame",
+        "42% to 25%"
+      ],
+      "title": "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles",
+      "authors": "Tahmid Hasan Sakib, Abhijeet Solanki, Syed Rafay Hasan, Terry Guo, Syed Ali Asad Rizvi",
+      "takeaway": "The paper claims to propose PULSE, a trigger calibrated using clean runs from the detector in use to flag abnormal missed detections of stop signs without requiring attack data or additional neural networks.",
+      "brief": "The authors propose PULSE, a trigger calibrated using clean runs from the detector in use to flag abnormal missed detections of stop signs. It accumulates missed detections and frame-to-frame changes in confidence to flag abnormal missed detections of the sign.\n\nThe authors report that PULSE keeps false alarms at or below 5% on five object detectors in the CARLA simulator. They state that thresholds must be fitted again for each detector, site and session, and that their patches cover part of the sign or were optimized for another detector.\n\nResearchers working on adversarial robustness in autonomous vehicle perception may find the calibration approach relevant. Those needing a generalizable trigger without per-detector refitting may ignore it.",
+      "abstract": "Autonomous vehicles rely on camera-based object detectors to find stop signs, and a printed adversarial patch can hide a sign from the detector for long enough that the vehicle does not stop. Defenses that remove the patch are too slow to run on every frame of an embedded computer, so recent work runs them only when a low-cost trigger suspects an attack. We show that a fixed trigger does not transfer reliably across object detectors. It raises false alarms in 93% of clean runs with one detector and flags at most 5% of patched runs with four others. We therefore propose PULSE, a trigger calibrated using clean runs from the detector in use. PULSE uses these runs to model normal detector behavior. At runtime, it accumulates missed detections and frame-to-frame changes in confidence to flag abnormal missed detections of the sign. It needs no attack data and no additional neural network, and it costs 23 microseconds per frame. On five object detectors in the CARLA simulator, PULSE keeps the false alarms at or below 5%. After calibration at three new signs, the PULSE fallback reduces stop-line violations from 42% to 25%, while a simpler rule calibrated on the same clean runs leaves 40%. On a small-scale vehicle (QCar2), the vehicle stopped at all 20 black- and white-patched signs in 10 runs with the fallback on, while all three black-patch runs with the fallback off failed. Our patches cover part of the sign or were optimized for another detector, and the thresholds must be fitted again for each detector, site and session.",
+      "takeaways": [
+        "The object is a runtime trigger for flagging stop-sign misses in autonomous vehicles.",
+        "A visible limit is that thresholds must be fitted again for each detector, site and session.",
+        "The artifact status is not established in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, PULSE, keeps false alarms at or below 5% on five object detectors in the CARLA simulator.",
+        "brief": "The authors propose PULSE, a system that watches for unusual patterns in how a camera-based detector misses stop signs. It learns what normal behavior looks like from clean, unpatched driving runs and flags when the detector starts missing signs in a way that suggests an adversarial patch is present.\n\nThe authors report that PULSE keeps false alarms at or below 5% on five object detectors in the CARLA simulator. They note that the system's sensitivity settings must be adjusted for each specific detector, location, and driving session, and that their test patches only covered part of the sign or were designed for a different detector.\n\nPeople studying how to make self-driving cars resistant to visual tricks may find this useful. People looking for a one-size-fits-all solution that works across all detectors without re-tuning may find it less useful.",
+        "takeaways": [
+          "The system is a real-time alert mechanism for when a self-driving car's camera fails to see a stop sign due to a visual trick.",
+          "A clear limitation is that the alert system's settings need to be re-adjusted for every new camera model, location, and driving session.",
+          "It is not stated in the provided text whether the code or system is available for download or use."
+        ]
+      },
+      "actions": [
+        "Verify the 23 microseconds per frame latency claim by inspecting the PDF for hardware specifications and profiling methodology.",
+        "Check the PDF for details on how the 'clean runs' calibration set is constructed and whether it requires site-specific data collection."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.37756"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.37764",
+      "arxivId": "2612.37764",
+      "url": "https://arxiv.org/abs/2612.37764",
+      "topic": "Physics",
+      "reported": "The authors report a statistical method for detecting intrusions in quantum key distribution links by comparing new records against a trusted calibration reference.",
+      "metrics": [],
+      "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+      "authors": "Jose Luis Rosales",
+      "takeaway": "The paper presents a statistical method for detecting intrusions in quantum key distribution links by comparing new measurement records against a trusted calibration reference.",
+      "brief": "The authors propose a statistical framework to detect intrusions in quantum key distribution (QKD) links. The method relies on an initial calibration under trusted conditions to establish expected measurement statistics. New records are then compared to this reference to control false alarm probabilities and calculate detection probabilities for specified interventions.\n\nThe authors state that for partial intercept-resend attacks in BBM92 and BB84 protocols, excess error rates in two complementary bases determine the fraction of intercepted signals and the intruder's basis preference. They derive conditions for this reconstruction with general projective measurements and identify corresponding observables and limits for E91, B92, measurement-device-independent, and continuous-variable QKD. The abstract does not provide specific numerical performance metrics or experimental validation results.\n\nResearchers working on quantum cryptography security analysis or statistical detection methods for quantum networks may find this relevant. Those seeking experimental benchmarks or specific numerical detection thresholds should note that the abstract does not list quantitative performance data.",
+      "abstract": "An intruder can disturb the quantum correlations used for key generation while the receivers continue to register detections at the expected rate. We present a statistical method for detecting such intrusions in quantum key distribution (QKD) links. An initial calibration under trusted conditions establishes the expected measurement statistics of each link. We compare new records with this reference, control the probability of false alarms across the network and calculate the probability of detecting a specified intervention for a given sample size. For partial intercept--resend in BBM92 and BB84, the excess error rates in two complementary bases determine the fraction of signals intercepted and the intruder's basis preference under the calibrated response model. We derive the conditions for this reconstruction with general projective measurements and identify the corresponding observables and limits for E91, B92, measurement-device-independent and continuous-variable QKD.",
+      "takeaways": [
+        "The object is a statistical detection method for QKD intrusions based on calibrated channel integrity tests.",
+        "A visible limit is the absence of reported numerical performance metrics or experimental validation in the abstract.",
+        "The artifact status is theoretical, as the abstract describes derived conditions and observables without mentioning code or datasets."
+      ],
+      "plain": {
+        "reported": "The authors report a statistical method for detecting intrusions in quantum key distribution links by comparing new records against a trusted calibration reference.",
+        "brief": "The authors propose a statistical framework to detect intrusions in quantum key distribution (QKD) links. The method relies on an initial calibration under trusted conditions to establish expected measurement statistics. New records are then compared to this reference to control false alarm probabilities and calculate detection probabilities for specified interventions.\n\nThe authors state that for partial intercept-resend attacks in BBM92 and BB84 protocols, excess error rates in two complementary bases determine the fraction of intercepted signals and the intruder's basis preference. They derive conditions for this reconstruction with general projective measurements and identify corresponding observables and limits for E91, B92, measurement-device-independent, and continuous-variable QKD. The abstract does not provide specific numerical performance metrics or experimental validation results.\n\nResearchers working on quantum cryptography security analysis or statistical detection methods for quantum networks may find this relevant. Those seeking experimental benchmarks or specific numerical detection thresholds should note that the abstract does not list quantitative performance data.",
+        "takeaways": [
+          "The object is a statistical detection method for QKD intrusions based on calibrated channel integrity tests.",
+          "A visible limit is the absence of reported numerical performance metrics or experimental validation in the abstract.",
+          "The artifact status is theoretical, as the abstract describes derived conditions and observables without mentioning code or datasets."
+        ]
+      },
+      "actions": [
+        "Verify the specific numerical detection probabilities and false alarm rates by reading the full PDF.",
+        "Check the full text for the exact mathematical conditions and observables derived for E91, B92, MDI, and CV QKD."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "stat.AP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.37764"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.37937",
+      "arxivId": "2612.37937",
+      "url": "https://arxiv.org/abs/2612.37937",
+      "topic": "Stats",
+      "reported": "The authors report that their adaptive test has asymptotically valid type I error control under fixed nulls and power approaching one under fixed alternatives.",
+      "metrics": [
+        "at least one of $K \\geq 2$ candidate models is correct",
+        "local power under $n^{-1/2}$ alternatives"
+      ],
+      "title": "Robust and Adaptive Causal Inference Under Model Uncertainty",
+      "authors": "Junhui Yang, He Bai, Rohit Bhattacharya, Ted Westling",
+      "takeaway": "The paper develops inference procedures that combine evidence across multiple candidate causal models to achieve causal robustness when at least one model is correct.",
+      "brief": "The authors propose sum-product statistics and an adaptive test for causal inference under model uncertainty. They claim these methods are pointwise asymptotically valid if at least one of multiple candidate models is correctly specified.\n\nThe strongest reported result is that the adaptive test maintains asymptotically valid type I error control under fixed nulls and achieves power approaching one under fixed alternatives. The listing does not establish specific numerical performance metrics or computational limits for the proposed procedures.\n\nResearchers working on causal inference with multiple plausible models may find the theoretical guarantees relevant. Those requiring specific numerical benchmarks or code availability should verify the full paper before relying on the methods.",
+      "abstract": "In observational studies, analysts can often pose multiple plausible causal models for a single dataset. However, each model may rely on untestable assumptions, and it is often unknown which, if any, are correctly specified. Since inference based on a single model can be fragile, we develop inference procedures that combine evidence across multiple candidate causal models to achieve causal robustness: the procedures are pointwise asymptotically valid provided that at least one of $K \\geq 2$ candidate models is correct. For each of the models, our method relies on access to an identifying functional that equals the true causal effect of interest if the model is valid and an asymptotically linear estimator of the identifying functional. We first propose a family of sum-product statistics that yield pointwise asymptotically exact tests when exactly $J$ functionals are zero under the null, where $J$ is fixed and known. We then propose an adaptive test that estimates $J$ from the data and uses the corresponding statistic for testing. We provide conditions under which the adaptive test has asymptotically valid type I error control under fixed nulls, has power approaching one under fixed alternatives, and attains local power under $n^{-1/2}$ alternatives. We further show that inverting the adaptive test yields confidence sets that incorporate both statistical uncertainty and uncertainty about which candidate model(s) are correct. We illustrate our methods using simulation studies and an analysis of the National Job Training Partnership Act Study.",
+      "takeaways": [
+        "The object is a family of sum-product statistics and an adaptive test for combining evidence across candidate causal models.",
+        "A visible limit is that the methods rely on access to identifying functionals and asymptotically linear estimators for each candidate model.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors state that their statistical test correctly controls the rate of false positives when the null hypothesis is true and correctly identifies true effects when they are present.",
+        "brief": "The authors created a new way to analyze data when researchers are unsure which statistical model is correct. They combine information from several possible models to make their conclusions more reliable.\n\nThey report that their method works well in theory, controlling false alarms and detecting true effects. The summary does not provide specific numbers showing how well it works in practice or how much computer power it needs.\n\nPeople studying cause-and-effect relationships in observational data might find this useful. People who need specific performance numbers or computer code should check the full document first.",
+        "takeaways": [
+          "The main contribution is a statistical method that combines information from multiple possible models to find causal effects.",
+          "A limitation is that the method requires specific mathematical components, called identifying functionals, for each model to work.",
+          "It is not stated in the summary whether computer code for the method is available to the public."
+        ]
+      },
+      "actions": [
+        "Verify the specific conditions for asymptotic validity and the definition of the identifying functionals in the full PDF.",
+        "Check the simulation study details and the National Job Training Partnership Act analysis for empirical performance evidence."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.37937"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.38066",
+      "arxivId": "2612.38066",
+      "url": "https://arxiv.org/abs/2612.38066",
+      "topic": "Econ",
+      "reported": "The authors report that the zero-sum message reduced the share believing firms are doing something on climate change by 16--19 percentage points, robust to multiple-testing correction.",
+      "metrics": [
+        "16--19 percentage points"
+      ],
+      "title": "Zero-sum or free lunch? Framing the green transition in Brazil",
+      "authors": "Adam Aboobaker, Lilian N. Rolim, Gilberto T. Lima, Marwil J. Davila-Fernandez",
+      "takeaway": "The paper tests whether framing the green transition as a free lunch or zero-sum affects public support in a pre-registered experiment.",
+      "brief": "The authors test which framing works better in a pre-registered experiment using face-to-face street interviews during COP30 in Brazil. They randomly and evenly assigned 840 adults in São Paulo City to either a framing video or a no-video control.\n\nContrary to their hypothesis, the frames did not differ on indices of concern, burden sharing, willingness to adjust, or climate voting. However, versus the free-lunch frame, the zero-sum message reduced the share believing firms are doing something on climate change by 16--19 percentage points, robust to multiple-testing correction. Among well-informed respondents, it also reduced willingness to adjust behaviour relative to the control.\n\nResearchers studying climate communication and public opinion should open this to examine the specific framing effects on corporate perception. Those not interested in experimental political economy or climate policy communication may ignore it.",
+      "abstract": "How climate policies are communicated matters for public support. Communicators can frame the transition as a `free lunch' of shared benefits or as `zero-sum', with winners and losers. We test which works better in a pre-registered experiment using face-to-face street interviews during COP30 in Brazil. We randomly and evenly assigned 840 adults in S\\~ao Paulo City, where climate acceptance is known to be high, to either a framing video or a no-video control. Contrary to our hypothesis, the frames did not differ on indices of concern, burden sharing, willingness to adjust, or climate voting. However, versus the free-lunch frame, the zero-sum message reduced the share believing firms are doing something on climate change by 16--19 percentage points, robust to multiple-testing correction. Among well-informed respondents, it also reduced willingness to adjust behaviour relative to the control. Free-lunch messages may breed complacency about corporate action; zero-sum framing may demobilise the informed.",
+      "takeaways": [
+        "The object is a pre-registered field experiment measuring public support for climate policies using different narrative frames.",
+        "A visible limit is that the study was conducted in São Paulo City, where climate acceptance is known to be high, which may restrict generalizability to other contexts.",
+        "The artifact status is not established in the listing; no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that the zero-sum message reduced the share believing firms are doing something on climate change by 16--19 percentage points, robust to multiple-testing correction.",
+        "brief": "The authors test which framing works better in a pre-registered experiment using face-to-face street interviews during COP30 in Brazil. They randomly and evenly assigned 840 adults in São Paulo City to either a framing video or a no-video control.\n\nContrary to their hypothesis, the frames did not differ on indices of concern, burden sharing, willingness to adjust, or climate voting. However, versus the free-lunch frame, the zero-sum message reduced the share believing firms are doing something on climate change by 16--19 percentage points, robust to multiple-testing correction. Among well-informed respondents, it also reduced willingness to adjust behaviour relative to the control.\n\nResearchers studying climate communication and public opinion should open this to examine the specific framing effects on corporate perception. Those not interested in experimental political economy or climate policy communication may ignore it.",
+        "takeaways": [
+          "The object is a pre-registered field experiment measuring public support for climate policies using different narrative frames.",
+          "A visible limit is that the study was conducted in São Paulo City, where climate acceptance is known to be high, which may restrict generalizability to other contexts.",
+          "The artifact status is not established in the listing; no code or data repository is declared."
+        ]
+      },
+      "actions": [
+        "Verify the pre-registration details and full statistical results in the PDF to confirm the robustness of the 16--19 percentage point finding.",
+        "Check the PDF for the specific definitions of 'well-informed respondents' and the exact indices used for concern and burden sharing."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.38066"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.38195",
+      "arxivId": "2612.38195",
+      "url": "https://arxiv.org/abs/2612.38195",
+      "topic": "Health",
+      "reported": "The authors report that CREST substantially outperforms all evaluated baselines on candidate retrieval under cell line holdout on LINCS L1000 profiles.",
+      "metrics": [
+        "92 cell line-modality pairs",
+        "12 of 13 baselines"
+      ],
+      "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+      "authors": "An Wang, David Richmond, Meena Subramanian, Alexander P. Wu",
+      "takeaway": "CREST is a contrastive metric learning framework that co-embeds context-conditioned perturbation queries and measured transcriptional responses to enable similarity-based candidate ranking and response prediction.",
+      "brief": "The authors propose CREST, a metric learning framework designed to address mode collapse in perturbation modeling by using contrastive alignment to create a shared geometric space for ranking candidates.\n\nThey report that CREST outperforms baselines on LINCS L1000 profiles and a single-cell Perturb-seq benchmark, noting near-linear retrieval gains as context diversity scales to 92 cell line-modality pairs. The listing does not specify the exact magnitude of performance improvements or the specific metrics used for the single-cell benchmark.\n\nResearchers working on perturbation response prediction or candidate retrieval in drug discovery may find the geometric framework relevant. Those focused on pointwise reconstruction losses without geometric constraints may find the contrastive approach a distinct alternative.",
+      "abstract": "In target and drug discovery, the vast combinatorial space of genetic and compound perturbations makes exhaustive screening intractable, positioning candidate retrieval -- the in silico prioritization of promising conditions for physical validation -- as a central practical application. Yet current models frequently fail to rank candidates reliably across unseen cellular contexts, suffering from mode collapse, a behavior encouraged by pointwise reconstruction losses that lack geometric constraints to separate distinct perturbation signatures. We present CREST (Contrastive Retrieval of Expression State Transitions), a metric learning framework that co-embeds context-conditioned perturbation queries and measured transcriptional responses via contrastive alignment, learning a shared geometry that separates distinct conditions for similarity-based candidate ranking. On LINCS L1000 profiles, CREST substantially outperforms all evaluated baselines on candidate retrieval under cell line holdout, and as context diversity scales to 92 cell line-modality pairs, CREST exhibits near-linear gains in retrieval, while capacity-matched pointwise models remain nearly flat. Beyond candidate ranking, CREST's discriminative space flexibly extends to transcriptional response prediction: retrieving nearest-neighbor reference profiles for unseen queries yields response estimates that match or outperform dedicated models. Moreover, CREST extends natively to multi-context single-cell Perturb-seq: on a recently released benchmark for inverse perturbation retrieval across unseen contexts, it significantly outperforms 12 of 13 baselines and achieves near-parity with the top method despite training on fewer cellular contexts. Overall, CREST highlights contrastive metric learning as an effective, scalable foundation for candidate prioritization and perturbation response prediction within a single geometric framework.",
+      "takeaways": [
+        "The object is a contrastive metric learning framework for embedding perturbation queries and transcriptional responses.",
+        "A visible limit is that the listing does not quantify the specific performance margins or provide detailed error rates for the reported benchmarks.",
+        "The artifact status is not established in the listing, as no code repository or data availability statement is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their model, CREST, performs better than other tested models when predicting which genetic or chemical changes will have specific effects, using a dataset called LINCS L1000.",
+        "brief": "The authors created a new computer model called CREST that helps predict how cells will react to different genetic or chemical changes. It works by learning to group similar reactions together in a mathematical space, which helps it rank potential candidates for testing.\n\nThey say their model works better than other models on two types of data: one from a large database of cell reactions (LINCS L1000) and one from single-cell experiments. They note that as they added more types of cell contexts (up to 92 pairs), their model's performance improved steadily, while other models did not improve as much. The abstract does not say exactly how much better the model is in numerical terms.\n\nScientists looking for ways to predict cell reactions to drugs or genetic changes might find this useful. People who prefer models that predict exact values rather than ranking similarities might want to look at other approaches.",
+        "takeaways": [
+          "The main thing being described is a new way to group and rank cell reactions using a contrastive learning method.",
+          "A limitation is that the summary does not give specific numbers for how much better the model is, only that it is better.",
+          "It is not stated in the summary whether the code or data are available for download."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative improvements and benchmark details by reading the full PDF, as the abstract only provides relative performance comparisons.",
+        "Check the paper's supplementary materials or repository links for the exact definition of the 'cell line-modality pairs' and the specific single-cell Perturb-seq benchmark used."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "cs.AI"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.38195"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    },
+    {
+      "id": "2612.38253",
+      "arxivId": "2612.38253",
+      "url": "https://arxiv.org/abs/2612.38253",
+      "topic": "Engineering",
+      "reported": "The authors report a comprehensive review of models, sensors, and principles for electromagnetic soil sensing, but the listing states no quantitative experimental result.",
+      "metrics": [],
+      "title": "Electromagnetic Sensing of Soil Moisture and Salinity for Precision Agriculture: A Review of Principles, Models, Sensors, and Future Directions",
+      "authors": "Javad Jafaryahya, Rasool Keshavarz, Taro Kikuchi, David W. Lamb, Negin Shariati",
+      "takeaway": "The paper reviews principles, models, sensors, and future directions for electromagnetic sensing of soil moisture and salinity.",
+      "brief": "The authors present a review of electromagnetic sensing methods for measuring soil moisture and salinity. They examine dielectric permittivity and electrical conductivity models, sensor architectures, and temperature effects. The listing does not report new experimental data or specific performance metrics.\n\nThe strongest reported evidence is the critical evaluation of existing models and sensor technologies. The authors highlight challenges in calibration and field deployment. No specific accuracy numbers or benchmark comparisons are provided in the abstract.\n\nResearchers working on soil characterization or agricultural sensing may find the model overview useful. Those seeking specific sensor performance data or new experimental results should look elsewhere.",
+      "abstract": "Accurate measurement of soil moisture and salinity is essential for agricultural management, hydrology, and environmental monitoring. In-situ electromagnetic measurement approaches based on soil dielectric permittivity and electrical conductivity have emerged as promising non-destructive techniques for soil characterization owing to their capability to provide rapid and reliable measurements. This review first introduces the fundamental electrical properties of soil and examines the effects of moisture and salinity on these properties. It then presents an overview of frequency-domain measurement and spectroscopic analysis of soil electrical responses, followed by a comprehensive review of models developed for estimating soil moisture and salinity using dielectric permittivity and electrical conductivity measurements. The accuracy, applicability, calibration requirements, and limitations of these models under different soil conditions are critically evaluated. Furthermore, the influence of temperature on dielectric permittivity and electrical conductivity is reviewed, with particular emphasis on its implications for calibration, measurement accuracy, and model performance. Finally, in-situ electromagnetic soil sensor architectures and measurement technologies are reviewed, highlighting current challenges and future research directions toward accurate, multi-parameter, and field-deployable soil sensing systems.",
+      "takeaways": [
+        "The object is a review of electromagnetic soil sensing principles and technologies.",
+        "A visible limit is the lack of new experimental data or quantitative performance metrics in the listing.",
+        "The artifact status is a literature review without declared code or datasets."
+      ],
+      "plain": {
+        "reported": "The authors report a comprehensive review of models, sensors, and principles for electromagnetic soil sensing, but the listing states no quantitative experimental result.",
+        "brief": "The authors present a review of electromagnetic sensing methods for measuring soil moisture and salinity. They examine dielectric permittivity and electrical conductivity models, sensor architectures, and temperature effects. The listing does not report new experimental data or specific performance metrics.\n\nThe strongest reported evidence is the critical evaluation of existing models and sensor technologies. The authors highlight challenges in calibration and field deployment. No specific accuracy numbers or benchmark comparisons are provided in the abstract.\n\nResearchers working on soil characterization or agricultural sensing may find the model overview useful. Those seeking specific sensor performance data or new experimental results should look elsewhere.",
+        "takeaways": [
+          "The object is a review of electromagnetic soil sensing principles and technologies.",
+          "A visible limit is the lack of new experimental data or quantitative performance metrics in the listing.",
+          "The artifact status is a literature review without declared code or datasets."
+        ]
+      },
+      "actions": [
+        "Verify the specific models and sensor architectures discussed by reading the full PDF.",
+        "Check the references section for primary sources on dielectric permittivity models if specific technical details are needed."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "physics.ins-det"
+      ],
+      "listing": {
+        "listedOn": "2026-12-24",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.38253"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-24T19:36:18.134Z"
+      }
+    }
+  ]
+}
