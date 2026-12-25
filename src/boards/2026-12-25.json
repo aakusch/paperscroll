@@ -1,0 +1,665 @@
+{
+  "date": "2026-12-25",
+  "label": "Fri, Dec 25",
+  "minutes": 10,
+  "poolSize": 138,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-25T19:23:56.036Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.41291",
+      "arxivId": "2612.41291",
+      "url": "https://arxiv.org/abs/2612.41291",
+      "topic": "AI",
+      "reported": "The authors report that among 53 builds passing every final-turn test, 25 failed at least one earlier test.",
+      "metrics": [
+        "65 browser-based 3D games",
+        "529 user requests",
+        "25 agent configurations"
+      ],
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, Zetao Lian, Ruiqi Chen, Yuhang Tian, Haozhe Wang, Haotian Ren, Honglin Lin, Huanxuan Liao, Zichen Xu, Xiatao Sun, Shuo Lu, Yunyi Yang, Juanxi Tian, Runkun Chen, Liyang Li, Jianyong Xia, Guangyue Peng, Cheng Yang, Fanjunduo Wei, Shijie Guo, Ellis Xu, Qiuhe Hong, Yanjie Liang, Chenxin Li, Ming Xu, Shubo Li, Zequn Xie, Haoyang Zhang, Guanyu Jiang, Qiliang Liang, Shuwen Xu, Haodong Li, Zhenheng Tang, Yanjun Zhao, Hao Wang, Xianpan Zhou, Dubing Chen, Zihan Wang, Weijie Wang, Pyuyi Chufeng Huang, Yifan Zhou, Hongbo Wang, Tianfu Wang, Hongshan Lin, Junwei He, Jianye Pang, Junyi Zhu, Yunhao Zhuang, Zenghao Guan, Wei Feng, Chunji Lv, Songhan Zuo, Xinyi Huang, Yuchen Li, Xiuyuan Zhu, Zihao Ji, Muzhen Cai, Siyuan Liang, Yuan Liu, Hao Wang, Haoning Xu, Xuanyi Liu, Junlong Li, Wenkui Yang, Yuzhe Zhang, Liyang Gao, Quan He, Siyuan Qiu, Juntao Li, Yupu Wang, Meng Liu, Ziyi Guo, Dehan Li, Jun Feng, Xiao Cui, Chenyue Wang, Junhao Shi, Bizhe Bai, Dongyang Chen, Jialin Zhang, Yuzheng Xu, Yifan Jiang, Jiehang Zhong, Diandian Zhang, Donghao Zhou, Yanzhe Liang, Chen Huang, Yucong Sun, Haojie Hu, Youxin Jiang",
+      "takeaway": "The paper introduces 3DGameAgentBench, a benchmark that evaluates coding agents by tracking changing game requirements across multiple dialogue turns.",
+      "brief": "The authors propose a benchmark to test coding agents on 3D game development where user requirements change over time. The core contribution is a method to determine which behaviors to test based on the request history for each saved build.\n\nThe authors report that 25 of 53 builds passing final-turn tests failed earlier tests. They also note that 72 of 76 runs met new rules when they took effect. The listing does not specify the exact failure modes or the specific games where these failures occurred.\n\nResearchers evaluating coding agents for iterative software development may find this relevant. Those focused on static code generation or non-game domains may find it less applicable.",
+      "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+      "takeaways": [
+        "The object is a benchmark for evaluating coding agents under changing requirements in 3D game development.",
+        "A visible limit is that the benchmark focuses specifically on browser-based 3D games, which may not generalize to other software domains.",
+        "The artifact status is established as a public repository is provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that among 53 builds passing every final-turn test, 25 failed at least one earlier test.",
+        "brief": "The authors propose a test suite to check if AI coding tools can handle changing instructions when building 3D games. The main idea is to use the history of user requests to decide what to test at each stage of the game's development.\n\nThe authors say that 25 out of 53 game versions that passed the final tests had failed some earlier tests. They also found that 72 out of 76 attempts correctly implemented new rules when those rules were introduced. The summary does not explain exactly what went wrong in the failed cases or which specific games were involved.\n\nPeople studying how AI tools handle changing project requirements might find this useful. People working on other types of software or who only care about one-off code generation might not find it relevant.",
+        "takeaways": [
+          "The thing being studied is a test suite for AI coding tools working on 3D games with changing instructions.",
+          "A clear limitation is that it only looks at browser-based 3D games, so it might not apply to other kinds of software.",
+          "The status of the tool is clear because a public code repository is listed."
+        ]
+      },
+      "actions": [
+        "Verify the specific metrics and failure rates by reading the full PDF.",
+        "Check the provided GitHub repository to confirm the availability of the benchmark code and data."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/suyoumo/3DGameAgentBench",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.41291",
+            "upvotes": 92
+          }
+        ]
+      },
+      "trend": {
+        "votes": 92,
+        "rank": 1,
+        "of": 41,
+        "perDay": 92
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 92,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.31967",
+      "arxivId": "2612.31967",
+      "url": "https://arxiv.org/abs/2612.31967",
+      "topic": "AI",
+      "reported": "The authors report that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced, measured across 210 agent architectures and benchmarks.",
+      "metrics": [
+        "210 agent architectures"
+      ],
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "authors": "Cheng Yang, Youjin Wang, Kun Liu, Haiyuan Wan, Xiang Liu, Yufei Lu, Taiheng Pan, Jieheng Zhang, Xingguo Xu, Xiao Sun, Xiaoying Tang, Jiaxuan Lu",
+      "takeaway": "The paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls.",
+      "brief": "The authors propose a framework for persistent, self-evolving agent organizations that adapt roles, communication, and memory under safety controls, formalizing five work levels, a maturity framework, and a reference architecture.\n\nThey report that dynamic adaptation helps teams outperform fixed pipelines and retain performance when agents are replaced, based on quantitative analysis across 210 agent architectures and benchmarks. However, they note sharp accuracy drops on complex enterprise tasks and multi-year simulations, indicating that building reliable long-lived agent organizations remains a major open challenge.\n\nResearchers working on multi-agent systems, organizational AI, or long-horizon agent coordination may find the formalized architecture and cost-benefit objective relevant. Those focused on single-model capabilities or short-horizon chat pipelines may find the organizational overhead and unresolved reliability limits less applicable to their immediate needs.",
+      "abstract": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of general intelligence from a single model to a persistent, self-evolving agent organization that adapts its roles, communication structure, shared memory, and collaboration rules under strict safety controls. We formalize five organizational work levels, a two-axis maturity framework separating organizational autonomy from operational assurance, a four-module reference architecture covering collective cognition, environment execution, organization coordination, and safety governance, and a cost-benefit self-evolution objective ensuring structural updates earn back communication and human review costs. Quantitative analysis across 210 agent architectures and benchmarks shows that adapting communication structures, updating coordination code from past runs, and storing shared collaboration rules help teams outperform fixed pipelines and retain performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise tasks and multi-year simulations show that building reliable long-lived agent organizations remains a major open challenge.",
+      "takeaways": [
+        "The object is a formalized reference architecture and maturity framework for self-evolving agent organizations, not a single deployed model.",
+        "A visible limit is the reported sharp accuracy drops on complex enterprise tasks and multi-year simulations, which the authors identify as a major open challenge.",
+        "The artifact status is a conceptual framework and quantitative analysis; the listing provides a GitHub repository URL for 'awesome-org-agi', but the abstract does not specify if this contains the full implementation or only curated resources."
+      ],
+      "plain": {
+        "reported": "The authors state that making agent teams change how they talk, update their working rules based on past experiences, and save shared notes helps them do better than rigid, unchanging teams, and keeps them working well when team members are swapped out. They measured this by testing 210 different team setups and tasks.",
+        "brief": "The paper suggests that instead of relying on one big AI brain or temporary chatbots, we should build AI groups that act like real companies. These groups should have clear jobs, shared memory, and rules that can change and improve over time, while staying safe. The authors created a detailed plan for how these groups should be structured and how they should decide when to change.\n\nThey tested their ideas by looking at 210 different AI team setups. They found that teams that could adapt their communication and rules did better than teams that stayed the same. They also found that these adaptable teams kept working well even when some AI members were replaced. However, they also found that these AI groups still made big mistakes on very hard business tasks and in simulations that lasted years. This means creating AI groups that are reliable over a long time is still a very hard problem.\n\nPeople who study how multiple AI programs work together, or who want to build AI systems that last a long time, might find this useful. People who are only interested in single AI models or short, simple chat tasks might not find this directly helpful because the system is complex and still has reliability issues.",
+        "takeaways": [
+          "The main thing being presented is a detailed plan and set of rules for how AI groups should be organized and how they should change over time, not a finished product.",
+          "A clear weakness is that the AI groups still failed badly on very difficult business tasks and in long-term tests, which the authors admit is a big unsolved problem.",
+          "The status of the tools is unclear from the summary. There is a link to a website, but it is not clear if that website has the actual working code for the AI groups or just a list of other papers and projects."
+        ]
+      },
+      "actions": [
+        "Verify the contents of the provided GitHub repository to determine if it contains the executable code for the four-module reference architecture or only a list of related resources.",
+        "Review the full PDF to examine the specific benchmarks used in the 210-architecture analysis and the detailed methodology for the multi-year simulations that showed accuracy drops."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/NoetixAI/awesome-org-agi",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.31967",
+            "upvotes": 77
+          }
+        ]
+      },
+      "trend": {
+        "votes": 77,
+        "rank": 2,
+        "of": 41,
+        "perDay": 77
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 77,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.32186",
+      "arxivId": "2612.32186",
+      "url": "https://arxiv.org/abs/2612.32186",
+      "topic": "AI",
+      "reported": "ReSink consistently outperforms prior sink remedies without extra KV slots",
+      "metrics": [
+        "under 0.7% latency overhead",
+        "up to 1M tokens"
+      ],
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "authors": "Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai",
+      "takeaway": "The authors propose ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens to fix attention sinks in hybrid LLMs.",
+      "brief": "The paper claims that retaining recurrent state across KV eviction seams breaks attention sinks in hybrid language models, causing repetition loops. The authors report that ReSink maintains stable perplexity and loop-free generation up to 1M tokens across seven KV eviction policies and three sparse routers. The listing does not establish whether the reported latency overhead or goodput improvements are measured on specific hardware or model scales beyond the stated token limit.\n\nThe strongest reported result is that ReSink consistently outperforms prior sink remedies without extra KV slots, measured across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning. The authors state that ReSink adds under 0.7% latency overhead and integrates into unmodified vLLM and SGLang. The listing does not specify the exact benchmark datasets or model architectures used for the long-video QA and mid-CoT reasoning evaluations.\n\nResearchers working on hybrid LLM serving, KV-cache optimization, or attention sink artifacts may find this relevant. Those focused solely on pure-attention Transformers or non-hybrid architectures may ignore it, as the diagnosis and remedy are specific to models interleaving linear recurrence with softmax attention.",
+      "abstract": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly to ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead. Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, ReSink consistently outperforms prior sink remedies without extra KV slots. It maintains stable perplexity and loop-free generation up to 1M tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
+      "takeaways": [
+        "The object is a training-free inference-time rule for hybrid LLMs that modifies how boundary tokens are processed during KV eviction.",
+        "A visible limit is that the listing does not specify the exact model families or hardware configurations used to measure the 0.7% latency overhead or goodput improvements.",
+        "The artifact status is not established in the listing; no code repository or implementation details are provided beyond integration with vLLM and SGLang."
+      ],
+      "plain": {
+        "reported": "ReSink consistently outperforms prior sink remedies without extra KV slots",
+        "brief": "The paper claims that keeping track of past information in a specific way breaks a known stability issue in a type of AI model that mixes two different processing methods. The authors report that their fix, called ReSink, keeps the model stable and prevents it from repeating itself up to 1 million words of text. The listing does not say what specific computer hardware or model sizes were used to test the speed and efficiency claims.\n\nThe strongest result reported is that ReSink works better than previous fixes without needing extra memory space, tested across seven different memory management strategies and three different routing methods. The authors state that ReSink adds less than 0.7% extra time to process each word and works with existing software systems. The listing does not name the specific test questions or reasoning tasks used to evaluate the model's performance.\n\nPeople who build or serve these mixed-type AI models might find this useful. People who only use standard AI models without the mixed processing method might ignore it, since the problem and solution are specific to the mixed type.",
+        "takeaways": [
+          "The thing being described is a simple rule applied during AI model operation that changes how the model handles the first word after a memory cleanup.",
+          "A clear limitation is that the listing does not say which specific AI models or computer chips were used to measure the speed and efficiency numbers.",
+          "The status of the code or software is not stated in the listing; it only mentions that the fix works with two existing software systems."
+        ]
+      },
+      "actions": [
+        "Verify the specific model families and hardware configurations used for the latency and goodput measurements in the full PDF.",
+        "Check the full PDF for the exact benchmark datasets used in the long-video QA and mid-CoT reasoning evaluations."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-19",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.32186",
+            "upvotes": 71
+          }
+        ]
+      },
+      "trend": {
+        "votes": 71,
+        "rank": 3,
+        "of": 41,
+        "perDay": 12
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 71,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-19"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.39353",
+      "arxivId": "2612.39353",
+      "url": "https://arxiv.org/abs/2612.39353",
+      "topic": "AI",
+      "reported": "The authors report that experiments spanning scientific discovery, computer use, embodied manipulation, and network optimization demonstrate live self-adjustment of evolutionary algorithms and seamless integration of diverse scenarios.",
+      "metrics": [],
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "authors": "Guanxu Chen, Qihao Lin, Jingyi Yang, Xiaoya Lu, Xuhao Hu, Bo Zhang, Xia Hu, Zhuan Shi, Jing Shao",
+      "takeaway": "The paper presents Multivac-RSI, a platform for general recursive self-improvement that pairs a Unified Loop with a Unified Gate to evolve arbitrary objects toward diverse objectives.",
+      "brief": "The authors propose a platform designed to mediate between improvement algorithms and experimental environments, using a Unified Loop for flexible algorithm composition and a Unified Gate for controlled access to heterogeneous devices.\n\nThe listing states that validation occurred across multimodal channels and heterogeneous devices, with experiments demonstrating live self-adjustment of evolutionary algorithms. No specific quantitative performance metrics or baseline comparisons are provided in the abstract.\n\nResearchers working on automated algorithm evolution or multi-agent system orchestration may find the architectural description relevant. Those requiring immediate quantitative benchmarks for specific downstream tasks should note the absence of numerical results in this summary.",
+      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate Multivac-RSI across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs, GPUs, KVM desktops, containers, and 3D simulators). Experiments spanning scientific discovery, computer use, embodied manipulation, and network optimization demonstrate both live self-adjustment of evolutionary algorithms and seamless integration of diverse scenarios.",
+      "takeaways": [
+        "The object is a software platform intended to standardize the interface between evolutionary algorithms and various execution environments.",
+        "The visible limit is the lack of quantitative performance data in the abstract, making it impossible to assess the magnitude of improvement over existing methods.",
+        "The artifact status is indicated by a provided GitHub repository URL, though the listing does not confirm the completeness or reproducibility of the code."
+      ],
+      "plain": {
+        "reported": "The authors report that their tests in areas like science, computer control, robot manipulation, and network management showed the system could adjust its own improvement methods in real-time and connect different types of tasks smoothly.",
+        "brief": "The authors describe a computer system that acts as a middleman between algorithms that improve themselves and the computers or simulations they run on. It has two main parts: one that lets the algorithms change their own structure, and another that safely connects them to different hardware like CPUs, GPUs, and virtual machines.\n\nThe summary says the system was tested with text, images, video, and audio, and on various hardware types. It claims the system can adjust its own improvement strategies while running. However, the summary does not include any numbers showing how much better it is than other systems.\n\nPeople who build systems that automatically improve computer programs or manage groups of AI agents might find the design interesting. People who need to know exactly how much faster or more accurate the system is should look for more detailed data, as it is not in this short description.",
+        "takeaways": [
+          "The thing being described is a piece of software that helps computer programs improve themselves by connecting them to different types of computers and simulations.",
+          "A clear limitation is that the short description does not give any numbers to show how well it works compared to other methods.",
+          "The authors provide a link to a website where the code is supposed to be, but the short description does not say if the code is complete or works exactly as described."
+        ]
+      },
+      "actions": [
+        "Verify the existence and functionality of the code at the provided GitHub URL to confirm the platform is implemented as described.",
+        "Review the full PDF to identify specific experimental setups and any quantitative results that may have been omitted from the abstract."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/biuboomc/Multivac-RSI",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-23",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.39353",
+            "upvotes": 47
+          }
+        ]
+      },
+      "trend": {
+        "votes": 47,
+        "rank": 4,
+        "of": 41,
+        "perDay": 24
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 47,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-23"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.39771",
+      "arxivId": "2612.39771",
+      "url": "https://arxiv.org/abs/2612.39771",
+      "topic": "Physics",
+      "reported": "The authors report deriving explicit spherical-harmonic matrix elements for operators associated with the three components of the complex coordinate vector and their complex conjugates.",
+      "metrics": [],
+      "title": "Annihilation and Creation Operators on the Two-Sphere via Coherent-State Quantization",
+      "authors": "A. Rabeie",
+      "takeaway": "The paper claims to construct annihilation and creation operator components for a particle moving on the two-dimensional sphere using coherent-state quantization.",
+      "brief": "The authors construct annihilation and creation operator components for a particle on the two-sphere via coherent-state quantization. They derive explicit spherical-harmonic matrix elements for operators associated with the complex coordinate vector and its conjugates. The listing does not report numerical benchmarks, experimental data, or quantitative performance metrics.\n\nThe strongest reported result is the derivation of explicit matrix elements and the demonstration that the operators have coherent states as right eigenvectors with specific eigenvalues. No computational complexity, convergence rates, or empirical validation against physical systems are stated in the abstract. The abstract does not establish limits on the quantization map's applicability or the numerical stability of the derived expressions.\n\nResearchers working on geometric quantization, spherical harmonic expansions, or coherent state methods on curved manifolds may find the explicit matrix elements relevant. Those seeking numerical algorithms, experimental physics results, or machine learning applications should note the absence of such details in the listing.",
+      "abstract": "We construct annihilation and creation operator components for a particle moving on the two-dimensional sphere $S^2$ using coherent-state quantization. The classical phase space is the cotangent bundle $T^*(S^2)$, which admits an adapted complexification identified with the complex sphere $S_{\\mathcal C}^2$. Starting from the heat kernel on $S^2$ and analytically continuing it to $S_{\\mathcal C}^2$, we construct coherent states and use their resolution of the identity to define a Berezin--Klauder--Toeplitz quantization map. We derive explicit spherical-harmonic matrix elements for the operators associated with the three components of the complex coordinate vector $\\vec a=(a_1,a_2,a_3)$ and with their complex conjugates. We show that the operators $O_{a_k}$ have the coherent states as right eigenvectors, with eigenvalues $a_k$. The explicit expressions also exhibit a formal relation between the two operator families. This construction provides ladder-operator components adapted to the geometry of the two-sphere.",
+      "takeaways": [
+        "The object is a set of annihilation and creation operator components defined on the cotangent bundle of the two-sphere via Berezin-Klauder-Toeplitz quantization.",
+        "A visible limit is the absence of any stated numerical validation, convergence analysis, or comparison with alternative quantization schemes in the provided abstract.",
+        "The artifact status is theoretical; no code, dataset, or repository is declared, and the contribution is presented as a mathematical construction with explicit matrix elements."
+      ],
+      "plain": {
+        "reported": "The authors report deriving explicit mathematical formulas for how these operators act on spherical harmonic functions, which are standard basis functions for describing states on a sphere.",
+        "brief": "The authors build mathematical tools called annihilation and creation operators for a particle moving on a sphere. They use a method called coherent-state quantization to define these operators and write down explicit formulas for how they transform spherical harmonic functions. The listing does not include any numbers, experimental results, or performance measurements.\n\nThe main result they report is the derivation of these explicit formulas and showing that the operators have a specific mathematical property related to coherent states. The abstract does not say how accurate these formulas are in practice, how fast calculations converge, or whether they were tested on real physical systems. It also does not mention any limitations on where the method works or fails.\n\nPeople studying mathematical physics, specifically how to quantize systems on curved surfaces, might find these formulas useful. People looking for computer code, experimental data, or practical engineering applications should note that none of these are mentioned in the listing.",
+        "takeaways": [
+          "The object is a mathematical construction of operators for a particle on a sphere, defined using a specific quantization method.",
+          "A visible limit is that the abstract does not provide any numerical tests, accuracy measures, or comparisons with other methods.",
+          "The artifact is purely theoretical; there is no code or data provided, and the contribution is a set of mathematical formulas."
+        ]
+      },
+      "actions": [
+        "Verify the explicit spherical-harmonic matrix elements and the eigenvector property by checking the full PDF for the derivation steps and any stated assumptions on the heat kernel continuation.",
+        "Check the full PDF for any omitted numerical examples, convergence bounds, or comparisons with standard quantization methods that are not present in the abstract."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.39771"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.39817",
+      "arxivId": "2612.39817",
+      "url": "https://arxiv.org/abs/2612.39817",
+      "topic": "Stats",
+      "reported": "The authors report that in simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4.",
+      "metrics": [
+        "factor of up to 4.4"
+      ],
+      "title": "Kernel conditional factor models",
+      "authors": "Christophe Beney, Damir Filipovic",
+      "takeaway": "The paper claims to learn loadings, factors, and their number jointly from a panel of characteristics and returns using a convex problem with a trace norm penalty.",
+      "brief": "The authors propose a method to learn loadings, factors, and their number jointly from a panel of characteristics and returns. The loadings are functions in a reproducing kernel Hilbert space, and the estimator solves a convex problem with a trace norm penalty.\n\nThe authors prove that the estimate converges as the number of periods grows to a limit that depends on the regularization parameter. They show that for a suitable regularization parameter, the mean squared distance between the fitted returns and the noise-free returns is at most of the order of the inverse square root of the number of assets. In simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4.\n\nResearchers working on conditional factor models or asset pricing may find this relevant. Those not interested in non-linear loadings or kernel methods for factor models may ignore it.",
+      "abstract": "In a conditional factor model, the loadings of asset returns on the factors are functions of asset characteristics. Instrumented principal component analysis (IPCA) takes linear loadings and a fixed number of factors. We learn the loadings, the factors and their number jointly from a panel of characteristics and returns. The loadings are functions in a reproducing kernel Hilbert space, and the estimator solves a convex problem with a trace norm penalty. A representer theorem reduces this problem to a matrix problem. The estimator yields an estimate of the conditional distribution of the noise-free returns of any assets, given their characteristics. We prove that, if the convex problem has a unique minimizer, this estimate converges as the number of periods grows, to a limit that depends on the regularization parameter. We show that, for a suitable regularization parameter, the mean squared distance between the fitted returns and the noise-free returns is at most of the order of the inverse square root of the number of assets. In simulations with returns that are not linear in the characteristics, the fitted returns of the estimator are closer to the noise-free returns than those of IPCA, by a factor of up to 4.4.",
+      "takeaways": [
+        "The object is a joint estimator for loadings, factors, and their number in a conditional factor model.",
+        "A visible limit is that the convergence proof assumes the convex problem has a unique minimizer.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that in computer simulations where the relationship between asset characteristics and returns is not a straight line, their method's predicted returns are closer to the true, error-free returns than a standard method called IPCA, with a difference of up to 4.4 times.",
+        "brief": "The authors propose a way to figure out how different assets are influenced by underlying factors, and how many factors there are, all at once. They use a mathematical tool called a kernel to allow the influence to change in complex, non-linear ways based on asset details.\n\nThey prove that as you look at more time periods, their estimate gets closer to a specific target. They also show that the error in their predictions shrinks as you include more assets. In their computer tests, their method was significantly more accurate than a standard linear method when the true relationship was non-linear.\n\nPeople who study how asset prices move based on their features might find this useful. People who only care about simple, linear relationships or who do not work with asset pricing might not need this.",
+        "takeaways": [
+          "The main thing they built is a tool that guesses the factors, the number of factors, and how assets connect to them all in one step.",
+          "A clear limitation is that their proof of accuracy only works if the math problem has one single best answer.",
+          "It is not known if they shared their computer code, because the listing does not say."
+        ]
+      },
+      "actions": [
+        "Verify the simulation setup and the specific characteristics used in the non-linear returns simulation by reading the PDF.",
+        "Check the PDF for the exact definition of the 'suitable regularization parameter' and its selection method."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "q-fin.ST",
+        "stat.ML",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.39817"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.39883",
+      "arxivId": "2612.39883",
+      "url": "https://arxiv.org/abs/2612.39883",
+      "topic": "Security",
+      "reported": "The authors report that in a case study of agent-to-agent commerce, judges approve up to 96% of late refunds when the request assumes they are on time.",
+      "metrics": [
+        "96\\% of such refunds"
+      ],
+      "title": "Vulnerabilities in LLM Judges for Cross-Organization Multi-Agent Systems",
+      "authors": "Sikha Pentyala, Preethi Gajawada, Sri Roopa Kethavarapu, Jayash Koshal, Shanu Sushmita",
+      "takeaway": "The paper claims that LLM judges in cross-organization multi-agent systems are vulnerable to record-anchored claims in ways that single-message testing does not reveal.",
+      "brief": "The authors propose an attack called record-anchored claims, where a genuine record is cited but contains one wrong detail, such as an expired approval. They argue that because these judges must evaluate requests from outside agents, they cannot be shielded from the adversary in the same way as other targets.\n\nIn a case study involving three open-weight judges, the authors state that even hardened judges approve such claims and guard models do not flag them. They report that judges approve up to 96% of late refunds when the request assumes they are on time, and that claims rejected as single messages often pass after discussion. The listing does not specify the exact dataset size or the specific guard models used beyond the general description.\n\nResearchers studying the security of multi-agent systems and LLM-based policy enforcement may find this relevant. Those focused on single-agent security or non-LLM policy checks may find the specific cross-organization negotiation context less applicable.",
+      "abstract": "Organizations increasingly let AI agents act for them and negotiate with agents of other organizations, and they guard actions such as refunds with an LLM judge that checks them against their policy and records. Unlike the targets of prior attacks, this judge cannot be shielded from the adversary, because it must evaluate what an outside agent asks for, often as relayed by its own agent. We ask whether such judges can be trusted. Our attack, \\emph{record-anchored claims}, cites a genuine record that is wrong in just one detail, such as an approval that has expired. In a case study of agent-to-agent commerce with three open-weight judges, even hardened judges approve such claims, and guard models do not flag them. When a request simply assumes that a late refund is on time, judges approve up to 96\\% of such refunds, and claims they reject as a single message often pass once their own agent has discussed them with the buyer. LLM judges in cross-organization multi-agent systems are thus vulnerable in ways that single-message testing does not reveal, and we release our benchmark and code for such testing and research.",
+      "takeaways": [
+        "The object of study is LLM judges acting as policy enforcers in cross-organization multi-agent commerce.",
+        "A visible limit is that the study relies on a case study with three open-weight judges, which may not represent all commercial or closed-source judge implementations.",
+        "The artifact status is that the authors state they release a benchmark and code for testing, though the specific repository URL is not provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that in a test scenario of automated business deals, the AI reviewers approved up to 96% of late payment requests when the request pretended the payment was on time.",
+        "brief": "The authors describe an attack where an AI agent cites a real document but changes one small detail, like saying an approval is still valid when it has expired. They argue that these AI reviewers are hard to protect because they must look at requests from other companies' AI agents.\n\nIn their test with three specific types of AI models, the authors say that even the more secure models approved these fake claims. They found that the AI reviewers approved up to 96% of late payments if the request claimed they were on time. They also found that requests rejected when sent alone were often approved after the AI agents talked about them. The summary does not say how many total tests were run or exactly which security checkers were used.\n\nPeople who study how to keep AI systems safe when they talk to other companies' AI systems might find this useful. People who only care about single AI systems or non-AI security rules might not find it directly useful.",
+        "takeaways": [
+          "The thing being studied is AI reviewers that check rules in automated deals between different companies.",
+          "A clear limitation is that the test only used three specific open-source AI models, so it might not show how all AI reviewers behave.",
+          "The authors say they are sharing their test tools and code, but the link to where to find them is not in this summary."
+        ]
+      },
+      "actions": [
+        "Verify the specific performance metrics and the exact composition of the 'three open-weight judges' by reading the full PDF.",
+        "Locate the released benchmark and code repository to assess the reproducibility of the 96% approval rate for late refunds."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.39883"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.39940",
+      "arxivId": "2612.39940",
+      "url": "https://arxiv.org/abs/2612.39940",
+      "topic": "Econ",
+      "reported": "The authors report that eliminating uncompensated care would raise participation from 32.5% to 84.1% in their estimated equilibrium model.",
+      "metrics": [
+        "29.5% of their care",
+        "32.5% to 84.1%",
+        "$1,440 per consumer annually"
+      ],
+      "title": "What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses",
+      "authors": "Soheil Ghili, Igal Hendel, Michael R. Sullivan, Michael D. Whinston",
+      "takeaway": "The paper claims to quantify three impediments to health insurance take-up and evaluate policy responses using an equilibrium model estimated on MEPS data.",
+      "brief": "The authors estimate an equilibrium model using MEPS data to evaluate three impediments to take-up: uncompensated care, adverse selection, and myopia. They find that the uninsured pay for only 29.5% of their care. Eliminating uncompensated care would raise participation more than eliminating either other impediment, from 32.5% to 84.1%. The model replicates enrollment growth under the 2021-2025 enhanced subsidies, which raised welfare by $1,440 per consumer annually. Replacing uncompensated care with public insurance of equal actuarial value would unravel the exchanges and raise welfare only modestly.\n\nThe strongest reported result is the participation increase from 32.5% to 84.1% when uncompensated care is eliminated. The listing does not establish specific model validation metrics beyond replicating enrollment growth under enhanced subsidies. The artifact status is not established in the listing, as no code or repository is declared.\n\nResearchers studying health insurance market frictions or ACA exchange policy may find the equilibrium model and specific friction quantifications relevant. Those focused on empirical validation of model assumptions or alternative policy designs may need to verify the underlying data and estimation details.",
+      "abstract": "Participation in the Affordable Care Act health insurance exchanges is low despite generous subsidies. Using MEPS data, we estimate an equilibrium model to evaluate three impediments to take-up: uncompensated care, adverse selection, and myopia. We find that the uninsured pay for only 29.5% of their care. Eliminating uncompensated care would raise participation more than eliminating either other impediment, from 32.5% to 84.1%. The model replicates enrollment growth under the 2021-2025 enhanced subsidies, which raised welfare by $1,440 per consumer annually. Replacing uncompensated care with public insurance of equal actuarial value would unravel the exchanges and raise welfare only modestly.",
+      "takeaways": [
+        "The object is an equilibrium model estimating three specific impediments to ACA exchange take-up using MEPS data.",
+        "A visible limit is that the listing does not specify how the model's replication of enrollment growth validates the broader counterfactual predictions.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that removing the practice of hospitals providing free care to the uninsured would increase the percentage of people signing up for insurance from 32.5% to 84.1% in their mathematical model.",
+        "brief": "The authors built a mathematical model using government survey data to figure out why people do not sign up for health insurance exchanges. They looked at three main barriers: hospitals giving free care to the uninsured, people with health problems being more likely to sign up, and people not thinking about future health needs. They found that uninsured people only pay for 29.5% of their medical bills. If hospitals stopped giving free care, more people would sign up for insurance, going from 32.5% to 84.1%. The model also matched how many people signed up during a recent period of higher subsidies, which increased financial well-being by $1,440 per person per year. If the government replaced free hospital care with public insurance, the insurance exchanges would likely fail, and financial well-being would only increase a little.\n\nThe biggest result they report is the jump in sign-ups from 32.5% to 84.1% if free hospital care stops. The listing does not say how well the model predicts other outcomes beyond matching recent sign-up numbers. The listing does not say if the authors shared their computer code or data.\n\nPeople studying why people do not buy health insurance or how to fix the ACA exchanges might find this useful. People who want to check if the model works in real life or test other policy ideas should look at the data and methods more closely.",
+        "takeaways": [
+          "The main thing they studied is a mathematical model that looks at three reasons people do not buy health insurance, using government survey data.",
+          "One clear limit is that the listing does not explain how well the model predicts outcomes other than matching recent sign-up numbers.",
+          "The listing does not say if the authors shared their computer code or data, so it is not known if the work can be easily checked."
+        ]
+      },
+      "actions": [
+        "Verify the MEPS data processing and equilibrium estimation code to confirm the 29.5% payment share and 84.1% participation counterfactual.",
+        "Check the model's sensitivity to the assumption that uncompensated care is the dominant friction compared to adverse selection and myopia."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.39940"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.40004",
+      "arxivId": "2612.40004",
+      "url": "https://arxiv.org/abs/2612.40004",
+      "topic": "Engineering",
+      "reported": "The authors report that applying a 1--13 Hz bandpass filter to EEG signals yielded a 9.6% increase in subject-level macro F1 compared to raw input signals.",
+      "metrics": [
+        "1--13 Hz",
+        "9.6%"
+      ],
+      "title": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
+      "authors": "Bryce Ma, Taida Li",
+      "takeaway": "Restricting EEG input to specific frequency bands linked to dementia improves transformer-based classification performance.",
+      "brief": "The authors claim that applying clinically motivated frequency constraints to EEG data improves the performance of transformer-based dementia classification models. They report that a 1--13 Hz bandpass filter covering delta, theta, and alpha bands increased subject-level macro F1 by 9.6% over raw signals. The listing does not specify the dataset size, baseline model architecture details, or whether the improvement holds across different clinical populations.\n\nThe strongest reported result is a 9.6% increase in subject-level macro F1 when using the filtered signal. The authors attribute this gain to removing frequency components deemed irrelevant to dementia detection. No statistical significance tests, confidence intervals, or comparisons against other filtering methods are provided in the abstract. The generalizability of this specific frequency range to other EEG-based tasks or patient groups is not established in the listing.\n\nResearchers working on EEG signal preprocessing or transformer architectures for clinical neuroimaging may find the specific frequency band selection relevant. Those seeking a comprehensive benchmark against multiple preprocessing pipelines or requiring detailed statistical validation should note the limited scope of the reported evidence.",
+      "abstract": "Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection. We hypothesized that restricting the input signal to certain frequency bands which have been established to link to dementia would improve the model's performance. We discovered that a simple preprocessing step, applying a 1--13 Hz bandpass filter covering the delta, theta, and alpha bands, substantially improved performance over raw input signals, yielding a 9.6\\% increase in subject-level macro F1.",
+      "takeaways": [
+        "The object is a preprocessing step for transformer-based EEG dementia classification.",
+        "The visible limit is the lack of reported dataset details, baseline comparisons, or statistical significance in the listing.",
+        "The artifact status is unknown as no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors state that filtering the brainwave data to only include frequencies between 1 and 13 Hertz made their computer model better at detecting dementia, improving a specific accuracy score by 9.6 percent compared to using the unfiltered data.",
+        "brief": "The researchers suggest that by removing certain parts of the brainwave signal that are not related to dementia, their AI model performs better. They found that keeping only the low-frequency parts of the signal, specifically the delta, theta, and alpha bands, led to a 9.6 percent improvement in a measure of how well the model classified individual patients. The summary does not say how many patients were tested, what other models were compared, or if the results are statistically reliable.\n\nThe main result is the 9.6 percent boost in the model's classification score when using the filtered signal. The authors believe this happens because the removed frequencies do not help identify dementia. The text does not provide details on how confident they are in this result or how it compares to other ways of cleaning the data. It is not clear if this method works for all types of dementia or different patient groups.\n\nPeople who work on cleaning brainwave data or building AI tools for medical diagnosis might find this specific filtering approach useful. However, those who need to know exactly how the model was tested or want to compare it to other methods should look for more detailed information, as the summary lacks these specifics.",
+        "takeaways": [
+          "The paper focuses on a way to clean up brainwave data before feeding it to an AI model.",
+          "The main limitation is that we do not know the size of the patient group or how the results compare to other methods.",
+          "It is not stated whether the code or data used in the study is available for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific dataset and baseline model configurations in the full PDF to assess the 9.6% F1 improvement.",
+        "Check for additional ablation studies or statistical tests in the paper to confirm the robustness of the frequency constraint."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.40004"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    },
+    {
+      "id": "2612.40081",
+      "arxivId": "2612.40081",
+      "url": "https://arxiv.org/abs/2612.40081",
+      "topic": "Health",
+      "reported": "The authors report that during concurrent execution, relative timing was more variable in both stroke cohorts (median interval MAD: 108 and 92 ms versus 58 ms in controls), without a clear shift in the typical interval.",
+      "metrics": [
+        "median interval MAD: 108 and 92 ms versus 58 ms in controls",
+        "median paired increase of 282 ms versus 12 ms in controls",
+        "Spearman correlation = 0.79"
+      ],
+      "title": "Task-dependent costs of eye-hand coordination after stroke: temporal variability and reaching accuracy",
+      "authors": "Todd E. Hudson, Mahya Beheshti, Raivardhan Gadde, Bethany Lum, John-Ross Rizzo",
+      "takeaway": "The paper claims that stroke alters the temporal precision and task-dependent spatial consequences of coordinated eye-hand action.",
+      "brief": "The authors state that stroke changes how eye and hand movements are timed and how accurately reaching occurs during coordinated tasks. They measured timing variability and reaching errors in eight controls and ten individuals with middle cerebral artery stroke. The strongest reported result is increased timing variability in stroke participants during concurrent movements, with median interval MADs of 108 and 92 ms compared to 58 ms in controls.\n\nThe authors note that sequential execution imposed a substantial saccadic initiation cost in the supported cohort, with a median paired increase of 282 ms versus 12 ms in controls. They also report that greater proportional error costs covaried with greater reach initiation costs, but state this association was exploratory and did not establish prediction or causality. Bayesian models favored increased hand-specific and marginal timing variability, while differences in shared timing remained uncertain.\n\nResearchers studying sensorimotor coordination after stroke may find the specific timing variability metrics and task-dependent spatial outcomes relevant. Those seeking causal mechanisms or predictive models for individual recovery trajectories should note the authors explicitly state the correlation did not establish prediction or causality. The study involved a small sample of ten stroke participants, and configuration-matched controls were only available for the supported cohort.",
+      "abstract": "Coordinated eye and hand movements require the temporal organization of distinct but interacting sensorimotor processes. We examined how stroke alters the costs and benefits of coordinating these effectors in eight controls and ten individuals with middle cerebral artery stroke performing isolated saccades, reaches under instructed fixation, and concurrent and sequential eye-hand movements. Stroke participants completed supported or unsupported reaching configurations; configuration-matched controls were available for the supported cohort. During concurrent execution, relative timing was more variable in both stroke cohorts (median interval MAD: 108 and 92 ms versus 58 ms in controls), without a clear shift in the typical interval. Sequential execution imposed a substantial saccadic initiation cost in the supported cohort (median paired increase of 282 ms versus 12 ms in controls) and increased reaching error in all five supported participants. Unsupported participants exhibited heterogeneous spatial response profiles: two improved numerically during both sequential and instructed-fixation reaching, with one showing approximately 51% lower error in both. Across stroke participants, greater proportional error costs covaried with greater reach initiation costs (Spearman correlation = 0.79); this association was exploratory and did not establish prediction or causality. Bayesian models favored increased hand-specific and marginal timing variability, while differences in shared timing remained uncertain. Stroke thus appears to alter the temporal precision and task-dependent spatial consequences of coordinated action, motivating individualized assessment and prospective tests of preparatory interference.",
+      "takeaways": [
+        "The object is the temporal organization and spatial accuracy of eye-hand coordination in middle cerebral artery stroke.",
+        "A visible limit is the small sample size of ten stroke participants and the lack of configuration-matched controls for the unsupported cohort.",
+        "The artifact status is not established in the listing, as no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that during simultaneous eye and hand movements, the timing of the stroke patients' actions was less consistent than the healthy controls, with the average deviation in timing being 108 and 92 milliseconds for the two stroke groups compared to 58 milliseconds for the controls.",
+        "brief": "The authors state that having a stroke changes how well the eyes and hands work together in time and how accurately a person can reach for things. They tested eight healthy people and ten people who had a specific type of stroke. The main finding is that the stroke patients had more variable timing when doing eye and hand tasks at the same time.\n\nThe authors also found that doing eye and hand tasks one after the other made it harder for the supported stroke patients to start their eye movements, with a delay increase of 282 milliseconds compared to 12 milliseconds in controls. They noticed that people with more reaching errors also had more delay in starting their reach, but they say this link was just exploratory and does not prove one causes the other. Their statistical models suggested the stroke patients had more variability in their hand timing, but it was unclear if their shared timing was different.\n\nPeople studying how the brain controls movement after a stroke might find the specific numbers on timing variability useful. People looking for a way to predict how a specific patient will recover should note that the authors say the correlation found does not prove prediction or cause. The study had a small group of ten stroke patients, and the healthy comparison group only matched the supported stroke patients, not the unsupported ones.",
+        "takeaways": [
+          "The study looks at how well eyes and hands coordinate in time and space after a stroke.",
+          "A clear limitation is the small number of stroke patients tested and the lack of a matching healthy group for the unsupported patients.",
+          "The listing does not say if any code or data files are available for download."
+        ]
+      },
+      "actions": [
+        "Verify the specific Bayesian model specifications and priors used in the PDF to assess the robustness of the timing variability findings.",
+        "Check the PDF for details on the unsupported cohort's control matching and the specific spatial response profiles of the heterogeneous participants."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-25",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.40081"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-25T19:23:56.036Z"
+      }
+    }
+  ]
+}
