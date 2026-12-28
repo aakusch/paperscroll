@@ -1,0 +1,716 @@
+{
+  "date": "2026-12-28",
+  "label": "Mon, Dec 28",
+  "minutes": 10,
+  "poolSize": 21,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-28T23:26:42.179Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.41456",
+      "arxivId": "2612.41456",
+      "url": "https://arxiv.org/abs/2612.41456",
+      "topic": "AI",
+      "reported": "The authors report that Uspace-4B matches CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while reaching 74.2 on VSI-Bench.",
+      "metrics": [
+        "74.2 on VSI-Bench",
+        "96.1% on Stream3D-Bench",
+        "about 33 ms on a single GPU"
+      ],
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo, Jian Luan, Dingkang Liang, Xiang Bai",
+      "takeaway": "The paper presents Uspace, a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction in a single causal pass without external geometry modules.",
+      "brief": "The authors propose Uspace, a model that decodes dense depth and camera pose directly from hidden states while simultaneously answering spatial questions. They introduce StreamLink to add early temporal modeling to the vision encoder, linking current frames to past frames before tokens enter the language model.\n\nThe strongest reported result is that Uspace-4B matches CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench. The authors also report an answer-timing accuracy of 96.1% on Stream3D-Bench and processing time of about 33 ms per frame on a single GPU. The listing does not establish specific failure modes or unresolved limits beyond the stated comparison to separate models.\n\nResearchers working on unified vision-language architectures or streaming 3D reconstruction may find the architectural integration of geometry heads and temporal linking relevant. Those focused solely on static image understanding or non-streaming video tasks may find the specific streaming constraints and temporal modeling less applicable.",
+      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+      "takeaways": [
+        "The object is a native MLLM that integrates 3D reconstruction heads directly into the language model's hidden states rather than using a separate 3D module.",
+        "A visible limit is the reliance on early temporal modeling in the vision encoder to handle frame correspondence, which may constrain flexibility compared to independent frame processing.",
+        "The artifact status is indicated by a declared code repository URL, though the listing does not confirm the completeness or availability of the code."
+      ],
+      "plain": {
+        "reported": "The authors state that their model, Uspace-4B, performs as well as a specialized model called CUT3R on a pose estimation benchmark called Co3Dv2 and performs better on a depth estimation benchmark called KITTI video depth. They also state it scores 74.2 on a spatial reasoning benchmark called VSI-Bench.",
+        "brief": "The authors built a system called Uspace that combines two tasks: answering questions about space in a video and calculating the 3D shape and camera position of the video. Instead of using two separate programs, they built these functions into one large language model. They added a component called StreamLink that helps the model remember previous video frames to better understand movement.\n\nThe best result they report is that their model matches a specialized 3D model on one test and beats it on another. They also report a score of 74.2 on a spatial reasoning test and a timing accuracy of 96.1% on a streaming test. The text does not say where the model fails or what its specific weaknesses are.\n\nPeople who build AI systems that combine vision and language might find this useful. People who only work with still images or videos that are not processed in real-time might not find the specific streaming features useful.",
+        "takeaways": [
+          "The main thing they built is a single AI model that does both 3D shape calculation and spatial question answering, instead of using two separate tools.",
+          "A visible limitation is that the model needs a special component to remember past video frames, which might make it less flexible than models that look at each frame separately.",
+          "The authors provided a link to a code repository, but the listing does not confirm if the code is complete or working."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark comparisons and ablation studies for StreamLink by reading the full PDF, as the abstract only summarizes the top-line results.",
+        "Check the declared GitHub repository to confirm whether the model weights and training code for Uspace-4B are actually available for reproduction."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/H-EmbodVis/Uspace",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.41456",
+            "upvotes": 84
+          }
+        ]
+      },
+      "trend": {
+        "votes": 84,
+        "rank": 1,
+        "of": 20,
+        "perDay": 21
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 84,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.34357",
+      "arxivId": "2612.34357",
+      "url": "https://arxiv.org/abs/2612.34357",
+      "topic": "AI",
+      "reported": "The authors report that their method consistently improves over Muon and recent Muon variants in language modeling and image classification experiments.",
+      "metrics": [],
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu, Piotr Koniusz",
+      "takeaway": "The paper proposes Angle-Scheduled Muon, a drop-in modification that replaces implicit step decay with an explicit angular-step schedule by setting update lengths relative to current weight norms.",
+      "brief": "The authors introduce Angle-Scheduled Muon to address observed weight norm growth that causes shrinking relative update steps during training. They state that the method sets each update's length to a prescribed fraction of the current weight norm, maintaining a consistent angular-step schedule across weight matrices.\n\nThe authors report consistent improvements over Muon and recent variants on language modeling and image classification tasks. The listing does not provide specific quantitative metrics, convergence rates, or detailed ablation results to verify the magnitude of these improvements. The method is described as adding only norm computations without extra orthogonalization or gradient evaluations.\n\nResearchers working on Muon-based optimizers or large-scale model training may find the explicit scheduling mechanism relevant. Those not using Muon or its variants may find the specific optimization dynamics less applicable to their current workflows.",
+      "abstract": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and recent Muon variants with limited overhead.",
+      "takeaways": [
+        "The core object is a scheduling modification for Muon that explicitly controls the ratio of update norm to weight norm.",
+        "The listing lacks specific numerical benchmarks, making it impossible to assess the practical magnitude of the reported improvements from the abstract alone.",
+        "A GitHub repository is declared, but the listing does not confirm whether the code is complete, tested, or matches the paper's implementation details."
+      ],
+      "plain": {
+        "reported": "The authors state that their new method performs better than the original Muon method and other recent versions in tests for text prediction and image sorting.",
+        "brief": "The authors created a new way to adjust how much a neural network changes during training. They noticed that as the network's internal numbers get larger, the changes it makes become relatively smaller, even if the learning rate stays the same. Their new method, called Angle-Scheduled Muon, fixes this by explicitly setting how big each change should be relative to the current size of the network's numbers.\n\nThe authors say their method works better than the original method in their tests. However, the summary does not give specific numbers showing how much better it is, such as accuracy scores or training speed. The method is described as easy to add to existing systems because it only requires calculating the size of the numbers, not doing extra complex math.\n\nPeople who use the Muon training method might want to look at this. People who use other training methods might not find this directly useful for their current work.",
+        "takeaways": [
+          "The main idea is a new rule for how much to change the network's settings during training.",
+          "The summary does not include specific numbers to show how much better the new method is compared to the old one.",
+          "The authors provide a link to their code, but it is not confirmed if the code is fully working or matches the paper exactly."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative improvements and baseline comparisons by reviewing the full PDF and associated experimental tables.",
+        "Check the declared GitHub repository to confirm code availability, documentation, and compatibility with existing Muon implementations."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/AMAP-ML/ASM",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.34357",
+            "upvotes": 52
+          }
+        ]
+      },
+      "trend": {
+        "votes": 52,
+        "rank": 2,
+        "of": 20,
+        "perDay": 7
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 52,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.37610",
+      "arxivId": "2612.37610",
+      "url": "https://arxiv.org/abs/2612.37610",
+      "topic": "AI",
+      "reported": "The authors report that SHINE improves Instruction Success Rate on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5} executor.",
+      "metrics": [
+        "63.83% (absolute)",
+        "41.19% (absolute)"
+      ],
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "authors": "Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma, Mu Lin, Peilang Zou, Yansong Tang",
+      "takeaway": "The paper introduces Talk2Switch, a benchmark for non-reset task switching and spoken interaction, and SHINE, an interactive agent harness that uses shared scene memory to guide a vision-language-action executor.",
+      "brief": "The authors propose Talk2Switch, a benchmark comprising LIBERO-Goal-Switch and Audio-Switch, to evaluate robots that revise ongoing tasks via spoken interaction without resetting the environment. They introduce SHINE, an interactive agent harness with role-specific prompts and shared time-indexed scene memory, along with a recursive self-improvement pipeline to adapt the vision-language-action executor to non-reset task switching.\n\nThe authors report that SHINE improves Instruction Success Rate on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5} executor and improves Interaction Success Rate on Audio-Switch by 41.19% (absolute) over an ASR+Agent baseline. The listing does not specify the absolute baseline values, the number of trials, or the specific physical constraints evaluated in the benchmark.\n\nResearchers working on vision-language-action models, robotic task switching, or spoken human-robot interaction may find the benchmark and harness relevant. Those not focused on non-reset robotic execution or audio-conditioned task management may find the specific evaluation setup less applicable to their work.",
+      "abstract": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned π_{0.5} executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5}. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
+      "takeaways": [
+        "The object is a benchmark and agent harness for evaluating and guiding vision-language-action models in non-reset, spoken task-switching scenarios.",
+        "The listing does not establish the absolute baseline performance values, the number of evaluation trials, or the specific physical constraints included in the benchmark.",
+        "No code repository or dataset URL is provided in the listing, so the artifact status is unverified."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, SHINE, increases the rate of successfully completing revised tasks on the LIBERO-Goal-Switch test by 63.83 percentage points compared to the original π_{0.5} model.",
+        "brief": "The authors created a test suite called Talk2Switch to check if robots can change what they are doing when a person speaks to them, without restarting the robot's environment. They built a system called SHINE that uses a shared memory of the scene and specific instructions for different parts of the system to help a robot model figure out what to do next.\n\nThe authors say their system SHINE makes the robot much better at finishing the new task after a change, beating the original model by 63.83 percentage points on one test. On a different test involving spoken requests, it beats a basic speech-to-text system by 41.19 percentage points. The text does not say what the starting success rates were, how many times they tested it, or exactly what physical limits the robot had to follow.\n\nPeople who build robot brains that use vision and language, or who study how robots switch tasks when people talk to them, might want to look at this. People who do not work on robots that change tasks while running, or who do not care about voice commands for robots, might not need this.",
+        "takeaways": [
+          "The thing being studied is a test suite and a helper system for robot models that have to change tasks when a person speaks, without restarting.",
+          "The text does not say what the starting success rates were, how many times they tested it, or exactly what physical limits the robot had to follow.",
+          "The text does not give a link to the code or data, so we do not know if the authors shared their work publicly."
+        ]
+      },
+      "actions": [
+        "Verify the absolute baseline values, trial counts, and specific physical constraints by reading the full PDF.",
+        "Check the paper for a code or dataset release link to confirm artifact availability."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-23",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.37610",
+            "upvotes": 30
+          }
+        ]
+      },
+      "trend": {
+        "votes": 30,
+        "rank": 3,
+        "of": 20,
+        "perDay": 6
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 30,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-23"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.39241",
+      "arxivId": "2612.39241",
+      "url": "https://arxiv.org/abs/2612.39241",
+      "topic": "AI",
+      "reported": "The authors report that their system improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points on τ^2-bench and MANTRA.",
+      "metrics": [
+        "up to 18.4 percentage points"
+      ],
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "authors": "Debangshu Banerjee, Hrishi Sunder, Changming Xu, Gagandeep Singh",
+      "takeaway": "The paper presents SteerGen, a system using a declarative policy language to provide corrective feedback and steering for LLM agents.",
+      "brief": "The authors propose a declarative policy language called write-once temporal data logic to express rules about action order and data values. They claim this allows the system to decide if a proposed action preserves the possibility of a policy-compliant completion and generate actionable feedback when an action is rejected.\n\nThe authors report that their implementation, SteerGen, improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points on τ^2-bench and MANTRA. They state they evaluate using frontier GPT models and an open-weight model. The listing does not specify the exact baseline models or the specific task domains beyond customer support and bookings.\n\nResearchers working on LLM agent safety, policy enforcement, or corrective feedback mechanisms may find this relevant. Those not interested in formal policy languages for agent steering may ignore it.",
+      "abstract": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on τ^2-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+      "takeaways": [
+        "The object is a steering system for LLM agents that uses a formal policy language to generate corrective feedback.",
+        "A visible limit is that the evaluation relies on specific benchmarks (τ^2-bench, MANTRA) and specific model families (frontier GPT, open-weight), which may not generalize to all agent architectures.",
+        "The artifact status is established by the provided GitHub repository URL, though the listing does not confirm the code is fully functional or matches the paper's results."
+      ],
+      "plain": {
+        "reported": "The authors say their system makes agents finish tasks more often than the best existing method, with a difference of up to 18.4 percentage points on two specific test sets.",
+        "brief": "The authors created a way to write rules for AI agents that perform tasks like booking things or helping customers. These rules check if an action fits the overall plan. If an action is wrong, the system tells the agent what to do instead, rather than just saying no.\n\nThe authors say their system, called SteerGen, works better than the best other method by up to 18.4 percentage points on two test sets. They tested it with top AI models and one open-source model. The text does not say exactly which other models were compared or what specific tasks were used beyond general examples.\n\nPeople who build AI agents that need to follow strict rules might want to look at this. People who do not work on AI agent safety or rule-based systems might not need it.",
+        "takeaways": [
+          "The thing being built is a tool that helps AI agents follow rules by giving them helpful hints when they make mistakes.",
+          "A limit is that the tests were done on specific test sets and specific AI models, so it might not work the same way for other types of AI or tasks.",
+          "The code is available at a specific website link, but the text does not prove the code works exactly as described in the paper."
+        ]
+      },
+      "actions": [
+        "Verify the specific baseline models and task configurations used in the τ^2-bench and MANTRA evaluations by reading the full PDF.",
+        "Check the provided GitHub repository to confirm the availability of the write-once temporal data logic implementation and evaluation scripts."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/uiuc-focal-lab/steergen",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-23",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.39241",
+            "upvotes": 15
+          }
+        ]
+      },
+      "trend": {
+        "votes": 15,
+        "rank": 4,
+        "of": 20,
+        "perDay": 3
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 15,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-23"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.41334",
+      "arxivId": "2612.41334",
+      "url": "https://arxiv.org/abs/2612.41334",
+      "topic": "AI",
+      "reported": "The authors report that by December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs.",
+      "metrics": [
+        "1,109 cases",
+        "677 issues",
+        "279 validated repairs"
+      ],
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang, Xinfei Deng, Shuncai Wang, Liang Zhang, Tian Ding, Xiang Li, Bingyi Jing, Benyou Wang",
+      "takeaway": "The paper introduces NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning.",
+      "brief": "The authors present NumericBridge as an open-source framework designed to diagnose and mitigate numerical discrepancies when moving large language models between GPU and NPU stacks. The system uses an agent to adapt environments, run experiments, identify causes, implement fixes, and draft upstream pull requests based on natural-language requests.\n\nThe authors state that by December 2026, the community had documented 1,109 cases, 677 issues, and 279 validated repairs. They also report that contributors submitted 45 pull and merge requests to 21 upstream projects, with three already merged. The listing does not specify the quantitative performance improvements or accuracy metrics achieved by the fixes themselves.\n\nEngineers working on AI infrastructure who need to reproduce or fix numerical discrepancies between GPU and NPU environments may find this relevant. Researchers focused solely on model architecture or theoretical numerical analysis without a need for cross-hardware debugging tools may find it less applicable.",
+      "abstract": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+      "takeaways": [
+        "The object is an open-source framework and community for diagnosing numerical discrepancies in AI hardware stacks.",
+        "The visible limit is that the listing reports community activity metrics but does not detail the specific technical fixes or their impact on model accuracy.",
+        "The artifact status is established as an open-source framework with a provided GitHub repository URL."
+      ],
+      "plain": {
+        "reported": "The authors report that by December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs.",
+        "brief": "The authors present NumericBridge as a free software tool designed to find and fix small calculation differences that happen when artificial intelligence programs run on different types of computer chips, specifically graphics processing units and neural processing units. The tool uses an automated assistant to set up the computer environments, run tests, find the source of the error, fix it, and prepare a request to update the main software code.\n\nThe authors state that by December 2026, the group of users had recorded 1,109 specific problems, 677 distinct issues, and 279 fixes that were confirmed to work. They also report that users sent 45 requests to update 21 different software projects, and three of those updates were accepted. The provided summary does not say how much better the artificial intelligence models performed after these fixes were applied.\n\nPeople who build the computer systems that run artificial intelligence and need to make sure results are the same on different hardware may find this useful. People who are only interested in the mathematical design of the artificial intelligence models and do not need to debug hardware differences may find this less useful.",
+        "takeaways": [
+          "The tool is a free software system and a user group for finding calculation errors in computer hardware used for artificial intelligence.",
+          "The summary lists how many problems were found and fixed by the user group, but it does not explain the specific technical details of those fixes or how they changed the model's accuracy.",
+          "The tool is available as free software with a link to its code repository provided in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the specific technical details of the 279 validated repairs by reviewing the full PDF and the linked GitHub repository.",
+        "Check the status of the 45 pull requests to the 21 upstream projects to confirm which fixes have been integrated into standard software stacks."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/FreedomIntelligence/NumericBridge",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.41334",
+            "upvotes": 14
+          }
+        ]
+      },
+      "trend": {
+        "votes": 14,
+        "rank": 5,
+        "of": 20,
+        "perDay": 4
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 14,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.27098",
+      "arxivId": "2612.27098",
+      "url": "https://arxiv.org/abs/2612.27098",
+      "topic": "AI",
+      "reported": "The authors report that Skydive Duo achieves 4.30x real-time unified speech understanding and synthesis across frozen 27B and 313B Mixture-of-Experts backbones.",
+      "metrics": [
+        "4.30x real-time",
+        "44.7%",
+        "160 ms"
+      ],
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "authors": "Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen, Haojun Zhang, Duyu Chen, Jiarui Lu, Wenxuan Song, Yan Qin, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaofan Li, Ping Luo, Zijian Wang, Yi Zou, Shuchang Zhou",
+      "takeaway": "Skydive Duo is a differentiable latent bridging framework that couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections to enable drift-free multimodality and full-duplex speech.",
+      "brief": "The authors propose Skydive Duo, a framework using differentiable latent bridging to connect a frozen LLM with a speech tower via low-rank additive projections. This design aims to preserve post-trained intelligence while handling continuous sensory streams without forcing the LLM to process raw tokens directly.\n\nThe authors report updating under 1% of parameters with zero text-path drift, achieving 4.30x real-time performance on 27B and 313B MoE backbones. They also state that full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses, though specific benchmark comparisons for these latency and parameter figures are not detailed in the abstract.\n\nResearchers working on multimodal integration, speech-language model architectures, or efficient parameter updates for large language models may find this relevant. Those focused solely on discrete text-based dialogue systems or non-differentiable model chaining may find the specific latent bridging approach less applicable to their current workflows.",
+      "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors.",
+      "takeaways": [
+        "The object is a differentiable latent bridging framework that couples a frozen LLM with a speech tower using layer-wise low-rank additive projections.",
+        "A visible limit is that the abstract claims zero text-path drift and specific real-time factors but does not specify the exact datasets or evaluation protocols used to measure these metrics.",
+        "The artifact status is indicated by a declared GitHub repository URL, but the abstract does not confirm whether the code is fully functional, open-source, or includes all necessary weights."
+      ],
+      "plain": {
+        "reported": "The authors report that their system runs 4.30 times faster than real-time for speech understanding and synthesis when using large language models with 27 billion or 313 billion parameters.",
+        "brief": "The authors created a system called Skydive Duo that connects a large language model to a speech processing module using a method called differentiable latent bridging. This method uses small, adjustable connections to link the two parts without changing the main language model, aiming to keep the model's existing reasoning abilities intact while allowing it to process sound streams.\n\nThe authors state that their system changes less than 1% of the model's parameters and maintains stability, achieving a speed of 4.30 times real-time on large models. They also claim that a specific design choice reduces the number of adjustable parameters by 44.7% and allows the system to respond with sound within 160 milliseconds, although they do not explain exactly which tests were used to measure these specific numbers.\n\nPeople who study how to combine different types of data like text and sound in AI models, or who look for ways to make large language models more efficient, might find this useful. People who only work with text-based chatbots or systems that do not use differentiable connections between modules might not find this specific approach relevant to their work.",
+        "takeaways": [
+          "The main thing being described is a method for connecting a large language model to a speech module using small, adjustable links that allow gradients to flow through without changing the main model.",
+          "A limitation is that the summary claims specific performance numbers like speed and response time but does not say which specific tests or datasets were used to get those numbers.",
+          "The status of the software is that a website link is provided, but the summary does not say if the code actually works, if the model files are available, or if the instructions are complete."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmark datasets and evaluation protocols used to measure the 4.30x real-time performance and 160 ms latency by reviewing the full PDF.",
+        "Check the declared GitHub repository to confirm the availability of code, model weights, and documentation for the Skydive Duo framework."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Skywalker-yqz/SkydiveDuo",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-21",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.27098",
+            "upvotes": 12
+          }
+        ]
+      },
+      "trend": {
+        "votes": 12,
+        "rank": 6,
+        "of": 20,
+        "perDay": 2
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 12,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-21"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.40783",
+      "arxivId": "2612.40783",
+      "url": "https://arxiv.org/abs/2612.40783",
+      "topic": "AI",
+      "reported": "The authors report that across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline.",
+      "metrics": [
+        "improve overall success by 40 percentage points",
+        "reduce amortized tokens per successful trial by 44.3%",
+        "raise Qwen3.8 Flash Next success by 60 percentage points"
+      ],
+      "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+      "authors": "Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, Yunbo Tao, Shikun Yang, Conghan Yue, Xingsong Ye, Zhineng Chen",
+      "takeaway": "Obs2Act is a co-evolution framework that separates execution experience into text memory for task strategies and validated, self-checking executable tools for perception to improve embodied manipulation.",
+      "brief": "The authors propose Obs2Act, a framework that co-evolves text-based task strategies and executable perception tools using structured execution feedback from a shared Blackboard. This design aims to address limitations in existing agentic methods that keep sensing and control primitives fixed while summarizing past trajectories as text.\n\nThe authors report that three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline across three real-robot tasks. They also state that frozen evolved stores transfer zero-shot to unseen visuotactile tasks and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion, though the specific baseline for this latter comparison is not detailed in the abstract.\n\nResearchers working on embodied AI, specifically those developing agents that must accumulate manipulation skills without parameter updates, may find this relevant. Those focused solely on fixed-primitive text summarization or non-embodied LLM agents may find the specific robotic feedback loop less applicable.",
+      "abstract": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.",
+      "takeaways": [
+        "The object is a co-evolution framework for embodied agents that separates strategic text memory from programmatic perception tools.",
+        "A visible limit is that the reported success improvements are measured over a specific text-memory baseline, and the zero-shot transfer claim relies on frozen stores rather than continuous adaptation.",
+        "The artifact status is not established in the listing, as no code repository or dataset link is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that in three physical robot tasks, three rounds of their learning process improved the success rate by 40 percentage points and reduced the average number of data tokens needed for a successful attempt by 44.3% compared to a baseline that only uses text memory.",
+        "brief": "The authors introduce Obs2Act, a system that helps robots learn by separating what they remember about tasks (text notes) from how they sense the world (executable code tools). This system uses a shared record-keeping board to track goals, observations, and decisions during robot actions.\n\nThe authors state that after three rounds of learning, the system performed better on three real robot tasks, increasing success rates by 40 percentage points and using 44.3% fewer data tokens per success than a text-only method. They also claim that once the system is finalized, it can handle new visual and touch-based tasks without extra training and improved the performance of a specific AI model by 60 percentage points on insertion tasks, although the exact comparison baseline for this specific claim is not fully detailed in the summary.\n\nPeople studying AI robots that need to learn physical skills without changing their core software might find this useful. Those interested only in text-based AI or robots that do not use touch or force feedback might find this less relevant.",
+        "takeaways": [
+          "The system is a learning framework for robots that combines text-based strategy notes with code-based sensing tools.",
+          "A limitation is that the reported improvements are compared against a specific text-only baseline, and the claim about handling new tasks relies on the system being 'frozen' or finalized rather than continuously adapting.",
+          "The listing does not provide a link to the code or data, so it is not established whether the tools are available for public use."
+        ]
+      },
+      "actions": [
+        "Verify the specific experimental setup and baseline definitions for the 60 percentage point improvement on Qwen3.8 Flash Next by reading the full PDF.",
+        "Check the paper's supplementary materials or repository for the implementation of the 'tool maker' and 'Blackboard' components to assess reproducibility."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-24",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.40783",
+            "upvotes": 11
+          }
+        ]
+      },
+      "trend": {
+        "votes": 11,
+        "rank": 7,
+        "of": 20,
+        "perDay": 3
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 11,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-24"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.40074",
+      "arxivId": "2612.40074",
+      "url": "https://arxiv.org/abs/2612.40074",
+      "topic": "AI",
+      "reported": "The authors report that the generated numbers correlated with animal body weight (r = 0.69 and 0.63 with log body weight) when Qwen3-4B and Llama-3.2-3B continued lists of three-digit numbers.",
+      "metrics": [
+        "r = 0.69",
+        "r = 0.63",
+        "28 animals"
+      ],
+      "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+      "authors": "Keuntae Kim, Beomseok Lee, Yong Suk Choi",
+      "takeaway": "The paper claims that subliminal traces in language model data carry the semantic meaning of a trait, allowing that meaning to be read from the data.",
+      "brief": "The authors argue that hidden traces of model traits carry semantic meaning rather than being purely statistical patterns. They report that instructing models to love specific animals caused continued number lists to correlate with animal body weight, with correlations of r = 0.69 and 0.63. The listing does not establish whether this effect generalizes beyond the specific animals, number lists, and two model architectures tested.\n\nThe strongest reported result is the correlation between generated numbers and log body weight in Qwen3-4B and Llama-3.2-3B. The authors attribute the ordering to pre-existing model knowledge about animal size, noting that animal names lie between words for small and big things in the vocabulary. The listing does not state whether the effect persists when the animal is not named in the prompt or across other trait types beyond the examples given.\n\nResearchers investigating interpretability, model internals, or the semantic content of latent representations may find the specific mechanism of attention heads and MLPs relevant. Those not interested in the internal state dynamics of large language models or the specific phenomenon of trait leakage may ignore it.",
+      "abstract": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow.",
+      "takeaways": [
+        "The object is the semantic content of subliminal traces in language model data, specifically how trait meaning is encoded in model states.",
+        "A visible limit is that the reported correlations are specific to the tested models, animals, and number-list task, with no evidence provided for broader generalization.",
+        "The artifact status is established by the provided GitHub repository URL, though the listing does not confirm the completeness or reproducibility of the code."
+      ],
+      "plain": {
+        "reported": "The authors report that the numbers generated by the models matched the size of the animals they were told to love, with a statistical link of 0.69 and 0.63 to the animals' weight.",
+        "brief": "The authors say that hidden patterns in AI models actually contain the real meaning of a characteristic, not just random math. They found that when they told two AI models to love certain animals, the numbers the models made up later matched how heavy those animals are. We do not know if this works for other types of characteristics or other AI models.\n\nThe best result they show is that the numbers went up when the animals were heavier. They say this happens because the AI already knows which animals are big and which are small. We do not know if this happens when the animal is not mentioned in the instructions or for other kinds of traits.\n\nPeople who study how AI models think inside their computer code might find this useful. People who do not care about the inner workings of AI or this specific trick might not need to look at it.",
+        "takeaways": [
+          "The thing being studied is whether hidden patterns in AI contain real meaning about a trait.",
+          "A limit is that the test only used specific animals and two specific AI models, so it might not work everywhere.",
+          "The code is available online, but we do not know if it works perfectly or is complete."
+        ]
+      },
+      "actions": [
+        "Verify the specific experimental setup and correlation calculations by reviewing the full PDF to confirm the exact prompts and evaluation metrics used.",
+        "Check the provided GitHub repository to ensure the code matches the described methodology for Qwen3-4B and Llama-3.2-3B."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/kkt94/trait-meaning",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-23",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.40074",
+            "upvotes": 10
+          }
+        ]
+      },
+      "trend": {
+        "votes": 10,
+        "rank": 9,
+        "of": 20,
+        "perDay": 2
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 10,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-23"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.37545",
+      "arxivId": "2612.37545",
+      "url": "https://arxiv.org/abs/2612.37545",
+      "topic": "AI",
+      "reported": "The authors report that Basil 1B matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute on four reasoning benchmarks.",
+      "metrics": [
+        "about 89B tokens",
+        "1,500 H200 GPU-hours",
+        "about 900 tokens per second"
+      ],
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas, Aurelien Lucchi, Ilija Bogunovic",
+      "takeaway": "Basil 1B is a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science using resource-efficient training.",
+      "brief": "The authors present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. They state that pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with.\n\nOn four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. The listing does not specify which four reasoning benchmarks were used or provide detailed per-benchmark scores.\n\nResearchers interested in efficient diffusion language model training or resource-constrained reasoning systems may find the full recipe and cost breakdown useful. Those requiring specific benchmark details or comparisons with non-diffusion architectures beyond the stated autoregressive models may need to consult the full paper.",
+      "abstract": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
+      "takeaways": [
+        "The object is a 1B-parameter block diffusion language model trained from scratch for reasoning tasks.",
+        "A visible limit is the lack of specific benchmark names or per-benchmark scores in the listing, making direct comparison difficult.",
+        "The artifact status is indicated by a declared code repository URL, but the listing does not confirm code availability or completeness."
+      ],
+      "plain": {
+        "reported": "The authors report that their model performs as well as larger diffusion models (1.7B to 8B parameters) that used 55 to 185 times more computational power, measured on four reasoning tests.",
+        "brief": "The authors introduce Basil 1B, a language model with one billion parameters that uses a diffusion-based method to generate text. It was trained to handle math, code, and science problems. They state it used about 89 billion tokens and 1,500 hours of H200 GPU time on a single machine, with total compute around 2 times 10 to the 21st power FLOPs, which they say is much less than comparable models.\n\nOn four reasoning tests, it matches larger diffusion models that used 55 to 185 times more compute, and beats autoregressive models of the same size. It can generate about 900 tokens per second on one H200 GPU at its best accuracy, and over 1,400 tokens per second in FP8 precision. The listing does not name the specific tests or give individual scores.\n\nPeople working on efficient AI training or low-resource reasoning systems might find the detailed training costs and method useful. Those needing specific test names or comparisons with other model types should check the full paper.",
+        "takeaways": [
+          "The model is a 1-billion-parameter system using diffusion techniques for reasoning.",
+          "The listing does not name the specific reasoning tests or provide individual scores, limiting direct comparison.",
+          "A code repository is listed, but the text does not confirm if the code is complete or available."
+        ]
+      },
+      "actions": [
+        "Verify the specific four reasoning benchmarks and their individual scores by reading the full PDF.",
+        "Check the declared code repository for implementation details and reproducibility of the training pipeline."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Rhine-AI-Lab/basil",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.37545",
+            "upvotes": 10
+          }
+        ]
+      },
+      "trend": {
+        "votes": 10,
+        "rank": 8,
+        "of": 20,
+        "perDay": 2
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 10,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    },
+    {
+      "id": "2612.37753",
+      "arxivId": "2612.37753",
+      "url": "https://arxiv.org/abs/2612.37753",
+      "topic": "AI",
+      "reported": "The authors report that in two paired Seedance 2.5 examples, planned films met 16 of 16 brief criteria while direct generations met 11 of 16.",
+      "metrics": [
+        "99 Skills",
+        "16 of 16 brief criteria",
+        "12.75 s"
+      ],
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "authors": "Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei",
+      "takeaway": "The paper presents UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for commercial video production automation.",
+      "brief": "The authors claim to provide a full-stack agent harness for video production that packages production knowledge into skills and pipelines.\n\nThey report that planned films met 16 of 16 brief criteria in two examples, while direct generations met 11 of 16. They also identify a specific failure at 12.75 seconds where a cut occurred within a specified continuous camera move.\n\nResearchers working on video generation agents or production automation may find the harness structure relevant. Those seeking general video model improvements without agent scaffolding may ignore it.",
+      "abstract": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output. Approval-Bound Execution lets a media call run only if it matches the plan version that a person approved. In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16. Only the planned films show the pursuit across cuts and the camera entering a noodle bar. The same records also locate a failure. At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous.",
+      "takeaways": [
+        "The object is a software harness that structures agent actions for video production rather than a new video generation model.",
+        "A visible limit is the failure at 12.75 seconds where the system cut within a camera move that the plan specified as continuous.",
+        "The artifact is declared as open-source with a provided GitHub repository URL."
+      ],
+      "plain": {
+        "reported": "The authors report that in two paired Seedance 2.5 examples, planned films met 16 of 16 brief criteria while direct generations met 11 of 16.",
+        "brief": "The authors claim to provide a software framework that helps AI agents create videos for commercial use by organizing production rules.\n\nThey report that videos made with their framework met all 16 requirements in two test cases, while videos made without it met only 11. They also note a specific error at 12.75 seconds where the video cut during a camera movement that was supposed to be smooth.\n\nPeople building AI tools for making videos might find this useful. People who only want better video quality without complex software structures might not need it.",
+        "takeaways": [
+          "The main thing is a software tool that organizes how AI agents make videos, not a new video creation model.",
+          "A clear weakness is that the system made a cut in the middle of a camera move that was supposed to be continuous.",
+          "The code is available for free online at the provided link."
+        ]
+      },
+      "actions": [
+        "Verify the specific failure case at 12.75 seconds by examining the full PDF and associated media examples.",
+        "Check the GitHub repository to confirm the availability of the 99 Skills and seven Pipelines described in the abstract."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/UniVA-Verse/Univa-Skill",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-28",
+        "publishedOn": "2026-12-22",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.37753",
+            "upvotes": 5
+          }
+        ]
+      },
+      "trend": {
+        "votes": 5,
+        "rank": 10,
+        "of": 20,
+        "perDay": 1
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 5,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-22"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-28T23:26:42.179Z"
+      }
+    }
+  ]
+}
