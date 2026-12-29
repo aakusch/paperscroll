@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-29",
+  "label": "Tue, Dec 29",
+  "minutes": 10,
+  "poolSize": 168,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-29T20:52:37.989Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.44721",
+      "arxivId": "2612.44721",
+      "url": "https://arxiv.org/abs/2612.44721",
+      "topic": "AI",
+      "reported": "The authors report that LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark and 53 on Full-Duplex-Bench v3.",
+      "metrics": [
+        "94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark",
+        "53 on Full-Duplex-Bench v3",
+        "~10~ms first-frame latency"
+      ],
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "authors": "Haoxing Chen, Kun Chen, Xueyi Chen, Zhiyu Cui, Jinjie Gu, Zhangxuan Gu, Yuge Huang, Yilei Jiang, Zhenzhong Lan, Hao Li, Jianguo Li, Yuke Li, Huabin Liu, Haoxuan Liu, Kaiyang Liu, Jian Liu, Lin Liu, Zihang Liu, Yuxuan Lou, Yuxin Ma, Guobin Ma, Xiusong Sun, Renhe Sun, Ye Tao, Qi Wang, Huanyu Wang, Weiqiang Wang, Lingxiao Wei, Jincenzi Wu, Rumeng Wu, Yipeng Xing, Chenyi Yan, Kai Yang, Yingtao Zhang, Zhihui Zhang, Yuan Zhou, Liwang Zhu, Pengcheng Zhu",
+      "takeaway": "The paper introduces LLaDA3.0-Live, an open-source full-duplex speech-to-speech model that integrates a streaming audio encoder, a 7.9B mixture-of-experts language backbone, and an expressive streaming audio decoder for real-time interaction.",
+      "brief": "The authors present LLaDA3.0-Live as an open-source full-duplex speech-to-speech model designed for real-time interaction, featuring a 7.9B mixture-of-experts language backbone and a streaming audio decoder. They report benchmark scores of 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark and 53 on Full-Duplex-Bench v3, alongside a first-frame latency of approximately 10 milliseconds. The listing does not specify the exact hardware or software environment used for these measurements, nor does it detail the specific conditions under which the model surpassed GPT-Realtime-2 in streaming speech synthesis quality.\n\nThe strongest reported evidence is the 94.3 score on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark, which the authors associate with 600 ms interruption and 990 ms resumption latencies. The authors also claim the model surpasses GPT-Realtime-2 in streaming speech synthesis quality, but the listing does not provide the specific metric or test set for this comparison. The abstract mentions the model handles pauses, backchannels, and interruptions, but does not quantify the error rates or success rates for these specific interaction types.\n\nResearchers working on real-time speech interfaces, full-duplex communication, or low-latency audio generation may find the architectural details and benchmark results relevant. Those focused on non-speech multimodal tasks or models without real-time constraints may find the specific focus on streaming audio and causal timeline alignment less directly applicable. The open-source nature of the model may be of interest to developers seeking to implement similar full-duplex capabilities.",
+      "abstract": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+      "takeaways": [
+        "The model is described as an open-source full-duplex speech-to-speech system with a 7.9B mixture-of-experts backbone and a streaming audio decoder.",
+        "The listing does not establish the specific hardware or software environment used for the reported latency and benchmark measurements.",
+        "The code repository is declared as https://github.com/inclusionAI/LLaDA3.0-Live, but the listing does not verify the availability or completeness of the code."
+      ],
+      "plain": {
+        "reported": "The authors report that LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark and 53 on Full-Duplex-Bench v3.",
+        "brief": "The authors present LLaDA3.0-Live as an open-source model that can listen and speak at the same time, designed for real-time conversation. It uses a large language model with 7.9 billion parameters and a system that turns text into speech quickly. They report scores of 94.3 on a benchmark for conversational dynamics and 53 on another benchmark for full-duplex speech, and say the first part of the speech is generated in about 10 milliseconds. The listing does not say what computer or software was used to get these numbers, or exactly how they compared the model to GPT-Realtime-2 in speech quality.\n\nThe best result they report is the 94.3 score on the conversational dynamics benchmark, which they link to how quickly the model can handle interruptions and resume speaking. They also say the model is better than GPT-Realtime-2 at making speech sound natural, but they do not say which test or number proves this. The abstract says the model can handle pauses and interruptions, but does not give a percentage of how often it succeeds.\n\nPeople who build systems that talk and listen at the same time, or who care about very fast speech generation, might find this useful. People who work on other types of AI, like image recognition or non-real-time text generation, might not find it as relevant. The fact that the code is open-source might be useful for people who want to build similar systems themselves.",
+        "takeaways": [
+          "The model is described as an open-source system that can listen and speak at the same time, using a large language model and a fast speech generator.",
+          "The listing does not say what computer or software was used to measure the speed and benchmark scores.",
+          "The code is said to be available at a specific website, but the listing does not confirm that the code is complete or works as described."
+        ]
+      },
+      "actions": [
+        "Verify the benchmark scores and latency measurements by reviewing the full PDF and checking the provided code repository for reproducibility scripts.",
+        "Examine the specific conditions and metrics used to compare LLaDA3.0-Live against GPT-Realtime-2 in streaming speech synthesis quality."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/inclusionAI/LLaDA3.0-Live",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-28",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.44721",
+            "upvotes": 61
+          }
+        ]
+      },
+      "trend": {
+        "votes": 61,
+        "rank": 1,
+        "of": 30,
+        "perDay": 61
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 61,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-28"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.45387",
+      "arxivId": "2612.45387",
+      "url": "https://arxiv.org/abs/2612.45387",
+      "topic": "AI",
+      "reported": "The authors report 86.8% average success rate on RoboFactory and 73.5% on bimanual tasks in RoboTwin 2.0.",
+      "metrics": [
+        "86.8% average success rates",
+        "73.5% average success rates"
+      ],
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "authors": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung, Sheng-Yu Huang, Chi-Pin Huang, Yu-Chiang Frank Wang",
+      "takeaway": "The paper introduces a multi-robot manipulation framework that separates coordination from control using a shared predictive Brain and individual Action Experts.",
+      "brief": "The authors propose a framework where a shared predictive Brain learns collaborative future predictions to guide independently adapted single-robot policies. This design aims to preserve per-robot modularity while enabling global coordination context.\n\nThe authors report 86.8% average success rate on RoboFactory and 73.5% on bimanual tasks in RoboTwin 2.0. They state these results consistently outperform decentralized and centralized baselines. The listing does not specify failure modes or computational costs.\n\nResearchers working on multi-robot coordination or modular policy architectures may find this relevant. Those focused solely on single-robot manipulation without coordination needs may find it less applicable.",
+      "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D features, and derives corresponding guidance for each Action Expert. The frozen Brain then guides independently adapted single-robot policies, enabling coordinated action while preserving their modularity. Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average success rates, respectively, consistently outperforming decentralized and centralized baselines while preserving a modular interface that enables individual experts to be replaced without retraining the Brain or other controllers.",
+      "takeaways": [
+        "The core object is a shared predictive Brain that guides modular Action Experts for multi-robot manipulation.",
+        "The listing does not establish limits regarding generalization to unseen environments or real-world deployment latency.",
+        "The artifact status is indicated by a provided GitHub repository URL, though the listing does not confirm code completeness or reproducibility."
+      ],
+      "plain": {
+        "reported": "The authors report 86.8% average success rate on RoboFactory and 73.5% on bimanual tasks in RoboTwin 2.0.",
+        "brief": "The authors propose a system where a central planning component predicts what will happen next for the whole team of robots. This prediction then guides separate, specialized controllers for each individual robot. The goal is to let robots work together without forcing them to share a single, rigid control system.\n\nThe authors state that their system achieved an 86.8% success rate in a simulated factory environment and a 73.5% success rate in a two-robot task environment. They claim these results are better than other methods that either keep robots completely independent or force them to act as one unit. The provided summary does not explain how well the system works in real-world settings or how much computing power it requires.\n\nPeople studying how multiple robots can coordinate their movements might find this useful. People only interested in controlling a single robot without any team interaction might find this less relevant.",
+        "takeaways": [
+          "The main idea is a central prediction module that helps individual robot controllers work together while staying separate.",
+          "The summary does not say how well the system handles new, unseen situations or how fast it runs in real time.",
+          "A link to a code repository is provided, but the summary does not confirm if the code is complete or easy to use."
+        ]
+      },
+      "actions": [
+        "Verify the reported success rates and baseline comparisons by reviewing the full PDF and experimental setup details.",
+        "Check the provided GitHub repository for code availability, documentation, and compatibility with the described RoboFactory and RoboTwin 2.0 environments."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-28",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.45387",
+            "upvotes": 30
+          }
+        ]
+      },
+      "trend": {
+        "votes": 30,
+        "rank": 2,
+        "of": 30,
+        "perDay": 30
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 30,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-28"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.42213",
+      "arxivId": "2612.42213",
+      "url": "https://arxiv.org/abs/2612.42213",
+      "topic": "AI",
+      "reported": "The authors report that TerraWeld achieves higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than compared reconstruction baselines on 50 scenes.",
+      "metrics": [
+        "50 scenes"
+      ],
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "authors": "Yuning Gong, Chenjie Cao, Tengfei Wang, Yisu Zhang, Xuhui Zuo, Junta Wu, Zhenwei Wang, Yuanyuan Gao, Yangfu Li, Hao Yu, Yanci Zhang, Chunchao Guo",
+      "takeaway": "TerraWeld reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by building a geometric scaffold and welding visual details into it one location at a time.",
+      "brief": "The paper presents TerraWeld, a method for reconstructing persistent 3D Gaussian scenes from sparse generated panoramas. It uses a geometric scaffold and a location-wise scene-welding strategy to integrate visual details.\n\nThe authors report higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than baselines on 50 scenes. Ablation studies support the roles of depth alignment and learned initialization. The listing does not specify the exact numerical values for these scores or errors.\n\nResearchers working on 3D scene reconstruction from generated views may find this relevant. Those not interested in 3D Gaussian splatting or world generation may ignore it.",
+      "abstract": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise scene-welding strategy (3D Spot-Welding) samples scene locations one at a time. At each location, we render directional views spanning the surroundings and restore them with a single-step, reference-conditioned diffusion transformer (TerraFix). We keep the restored targets fixed and perform multiple Gaussian updates to consolidate local texture details before moving on. Experiments on 50 scenes show higher mean visual-quality and aesthetic scores and lower mean tracking and flow-cycle errors than the compared reconstruction baselines. Ablation studies support the roles of depth alignment and learned initialization, while target reuse reduces restoration calls relative to per-step refresh. Project page: https://ealicesora.github.io/TerraWeld/",
+      "takeaways": [
+        "The object is a 3D Gaussian scene reconstruction pipeline that processes sparse generated panoramas.",
+        "A visible limit is the reliance on a single-step diffusion transformer for restoration, which may constrain fidelity or speed.",
+        "The artifact status is unclear; no code repository is provided in the listing, only a project page."
+      ],
+      "plain": {
+        "reported": "The authors state that their method, TerraWeld, produced better average scores for visual quality and aesthetics, and smaller errors in tracking and flow cycles, compared to other reconstruction methods, when tested on 50 scenes.",
+        "brief": "The paper introduces TerraWeld, a system that builds a stable 3D model of a scene from a small number of generated panoramic images. It first creates a basic 3D structure and then adds detailed visual information one spot at a time.\n\nThe authors claim their method outperforms other approaches in visual quality and consistency metrics across 50 test scenes. They also show that specific components, like depth alignment and initial setup, contribute to the performance. The abstract does not provide the exact numerical values for these improvements.\n\nPeople studying how to create consistent 3D worlds from AI-generated images might find this useful. Others not focused on 3D graphics or AI world generation might not need to look at it.",
+        "takeaways": [
+          "The main subject is a computer system that turns a few generated images into a detailed 3D model.",
+          "A potential limitation is that the system uses a specific type of AI image repair tool that might be slow or limited in quality.",
+          "It is not clear if the code is available for download; the listing only provides a website link, not a code repository."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative improvements in visual-quality and aesthetic scores by reading the full PDF.",
+        "Check the project page for any released code or additional experimental details not included in the abstract."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.42213",
+            "upvotes": 24
+          }
+        ]
+      },
+      "trend": {
+        "votes": 24,
+        "rank": 3,
+        "of": 30,
+        "perDay": 6
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 24,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.41976",
+      "arxivId": "2612.41976",
+      "url": "https://arxiv.org/abs/2612.41976",
+      "topic": "AI",
+      "reported": "The authors report that SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines.",
+      "metrics": [
+        "4B executor",
+        "27B supervisor"
+      ],
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "authors": "Rongjie Huang, Ao Qu, Kaichen Zhou, Paul Pu Liang",
+      "takeaway": "The paper introduces SpeedCUA, an asymmetric executor-supervisor agent using Collaborative Self-Play reinforcement learning to optimize real-time computer use task completion speed and success.",
+      "brief": "The authors propose SpeedCUA, an asymmetric agent pairing a 4B executor with a 27B supervisor to address inference latency in real-time computer use. They introduce Collaborative Self-Play RL where the supervisor and executor are updated alternately with the other frozen, sharing a reward that combines task success with a bonus for fewer steps.\n\nThe authors report state-of-the-art task scores on OSWorld-Verified and OSWorld 2.0 among comparable specialized models, with substantially faster completion than baselines. They also report outperformed capabilities on Realtime-Bench for interactive web and game tasks. The listing does not specify the exact numerical score improvements or the specific latency reduction values achieved.\n\nResearchers working on real-time computer-use agents or multi-agent reinforcement learning may find the asymmetric architecture and self-play training protocol relevant. Those focused solely on static benchmark performance without latency constraints may find the specific real-time optimization less applicable.",
+      "abstract": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over difficult tasks. To enhance model collaboration, we propose Collaborative Self-Play reinforcement learning (RL): each RL round collects collaborative rollouts, updates the supervisor with the executor frozen, and then updates the executor with the new supervisor frozen. To optimize completion speed alongside task success, both models share a reward that combines task success with a bonus for completing the task in fewer steps. Under the cua-speedrun protocol, SpeedCUA achieves state-of-the-art task scores among specialized CUA models with comparable size on OSWorld-Verified and OSWorld 2.0, while completing tasks substantially faster than baselines. On Realtime-Bench, it presents outperformed capabilities in interactive and real-time web and game tasks, compared to both general and specialized CUA models.",
+      "takeaways": [
+        "The core object is an asymmetric executor-supervisor system where a smaller model acts and a larger model plans and corrects, trained via alternating frozen updates.",
+        "A visible limit is that the listing claims state-of-the-art scores but does not provide the specific numerical values for task success rates or latency reductions, making the magnitude of improvement unclear.",
+        "The artifact status is not established in the listing, as no code repository or model weights are declared."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, SpeedCUA, gets the best scores among similar-sized specialized computer-use agents on the OSWorld-Verified and OSWorld 2.0 benchmarks, and it finishes tasks much faster than other systems.",
+        "brief": "The authors created a system called SpeedCUA that uses two different-sized AI models to control a computer in real-time. A smaller model (4 billion parameters) performs the actual clicks and typing, while a larger model (27 billion parameters) makes the plan and fixes mistakes. They trained these models together using a method called Collaborative Self-Play, where they take turns improving while the other stays fixed. They also gave the models a reward for finishing tasks quickly, not just correctly.\n\nThe authors say their system gets the best scores on two specific computer-use benchmarks (OSWorld-Verified and OSWorld 2.0) compared to other similar systems, and it works much faster. They also say it works better on a benchmark for real-time web and game tasks (Realtime-Bench). However, the summary does not give the exact numbers for how much better or faster it is.\n\nPeople who build AI agents that need to use computers quickly, or who study how to train multiple AI models together, might find this useful. People who only care about how well an AI does on static tests, without caring about speed, might not find it as relevant.",
+        "takeaways": [
+          "The main thing they built is a two-part AI system where a small AI does the work and a big AI gives instructions and fixes errors, and they were trained in a specific back-and-forth way.",
+          "A clear limitation is that the summary says it is the best, but it does not show the actual scores or how much faster it is, so you cannot tell how big the improvement is.",
+          "It is not stated in the summary whether the code or the AI models themselves are available for download or use."
+        ]
+      },
+      "actions": [
+        "Verify the specific numerical task success scores and latency metrics on OSWorld-Verified, OSWorld 2.0, and Realtime-Bench by reading the full PDF.",
+        "Check the paper for details on the Collaborative Self-Play RL implementation and whether code or model weights are released."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-25",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.41976",
+            "upvotes": 18
+          }
+        ]
+      },
+      "trend": {
+        "votes": 18,
+        "rank": 4,
+        "of": 30,
+        "perDay": 5
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 18,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-25"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.41458",
+      "arxivId": "2612.41458",
+      "url": "https://arxiv.org/abs/2612.41458",
+      "topic": "Security",
+      "reported": "The authors report that the proposed architecture uses the Kirchhoff-Law-Johnson-Noise scheme as the primary key renewal mechanism for unconditionally secure authentication.",
+      "metrics": [],
+      "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
+      "authors": "Lucas Truax, Laszlo B. Kish",
+      "takeaway": "The paper claims that AI emergency shutdown commands require unconditionally secure authentication with key renewal via the Kirchhoff-Law-Johnson-Noise scheme to remain secure against AI-aided adversaries.",
+      "brief": "The authors argue that shutdown commands for frontier AI models must use information-theoretically secure authentication because computationally secure methods rely on unproven hardness assumptions. They propose the Kirchhoff-Law-Johnson-Noise scheme as the primary mechanism for renewing shared secret keys in this architecture.\n\nThe listing identifies quantum key distribution as a more costly alternative and notes that authentication cannot prevent command blocking, requiring periodic authenticated permission for the controller. The authors explicitly state that detection of dangerous AI behavior and the choice of triggering authority are outside the scope of this paper.\n\nResearchers working on secure control interfaces for high-risk AI systems may find the proposed key renewal architecture relevant. Those focused on behavioral detection or policy design for AI shutdown triggers should note these topics are excluded from the current work.",
+      "abstract": "Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI systems through a stop button or similar safe-stop procedure. The command that activates such a switch is a high-value target, and its authentication must remain secure even against an adversary aided by advanced AI. Computationally secure methods, including post-quantum cryptography, depend on unproven hardness assumptions and are therefore insufficient as the sole root of trust. We argue that the shutdown command must be protected by unconditionally (information-theoretically) secure authentication, whose shared secret keys are renewed by an unconditionally secure key exchange. We propose the Kirchhoff-Law-Johnson-Noise (KLJN) scheme as the primary renewal mechanism. Quantum key distribution (QKD) is identified as an alternative key-renewal layer for the same architecture, probably at higher cost and complexity. Because authentication cannot prevent a command from being blocked, the independent controller also requires a periodic authenticated permission to operate, and enters a safe state when that permission lapses. Detection of dangerous AI behavior and the choice of triggering authority are acknowledged but outside the scope of this paper.",
+      "takeaways": [
+        "The object is a secure authentication architecture for AI shutdown commands, specifically addressing key renewal for information-theoretic security.",
+        "A visible limit is that the paper does not address the detection of dangerous AI behavior or the determination of who holds triggering authority.",
+        "The artifact status is a theoretical proposal; the listing does not indicate whether a working implementation or experimental validation is provided."
+      ],
+      "plain": {
+        "reported": "The authors report that their proposed system uses a specific noise-based method called Kirchhoff-Law-Johnson-Noise to refresh the secret codes used to verify emergency stop signals.",
+        "brief": "The authors argue that the signal to stop a powerful AI system must be protected by a type of security that is mathematically unbreakable, rather than relying on complex math problems that might eventually be solved. They suggest using a specific physical noise-based method to regularly update the secret codes needed to verify these stop signals.\n\nThe listing mentions that quantum key distribution is another option but likely more expensive and complex. It also notes that this security method cannot stop someone from physically blocking the signal, so the system needs regular permission checks to stay active. The authors state that figuring out how to detect bad AI behavior and deciding who has the authority to pull the trigger are not covered in this paper.\n\nPeople designing secure hardware or software interfaces for stopping high-risk AI systems might find this key update method useful. People interested in how to detect when an AI is acting dangerously or who should be allowed to stop it should note that this paper does not cover those topics.",
+        "takeaways": [
+          "The paper focuses on a secure way to verify emergency stop signals for AI systems, specifically how to keep the secret verification codes fresh and secure.",
+          "A clear limitation is that the paper does not discuss how to detect if the AI is behaving dangerously or who should have the power to issue the stop command.",
+          "The status of the work is a theoretical design; the provided text does not say if the authors built a working prototype or tested it in a lab."
+        ]
+      },
+      "actions": [
+        "Verify the full PDF to determine if the authors provide experimental results or a proof-of-concept implementation for the KLJN-based authentication scheme.",
+        "Check the references to confirm the specific legislative initiatives and EU AI Act provisions cited as the motivation for the shutdown command security requirements."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.41458"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.41459",
+      "arxivId": "2612.41459",
+      "url": "https://arxiv.org/abs/2612.41459",
+      "topic": "Physics",
+      "reported": "The authors report that a resonant battery with a larger initial energy can relax and discharge faster than a less energetic detuned battery, measured via trace-distance survival probability, battery energy, ergotropy, and instantaneous energy-depletion rate.",
+      "metrics": [
+        "second-order exceptional point (EP2)"
+      ],
+      "title": "Exceptional-Point-Controlled Mpemba-Like Energy Relaxation in an Open Quantum Battery",
+      "authors": "Ni-Ya Zhuang, Shun-Cai Zhao",
+      "takeaway": "The paper claims that exceptional-point-controlled dynamics in an open quantum battery enable an operating-point-dependent Mpemba-like energetic relaxation inversion.",
+      "brief": "The authors propose that environmental dissipation in a triangular bosonic battery can provide a channel for controlled discharge rather than merely reducing energy retention. They identify a second-order exceptional point in the active subsystem under resonance, which separates into fast- and slow-decaying branches beyond the exceptional point.\n\nThe strongest reported result is that a resonant battery with larger initial energy relaxes and discharges faster than a less energetic detuned battery. The authors note that this behavior differs from the conventional quantum Mpemba effect because the resonant and detuned configurations are governed by different dynamical generators. The listing does not establish specific numerical performance gains or experimental validation limits.\n\nResearchers working on open quantum systems, quantum battery theory, or exceptional point physics may find the theoretical framework relevant. Those seeking experimental implementations or numerical benchmarks for standard quantum Mpemba effects under identical dynamical maps may find the specific operating-point-dependent inversion less directly applicable.",
+      "abstract": "Environmental dissipation can either reduce energy retention or provide a channel for controlled discharge in quantum batteries. We investigate a triangular bosonic battery composed of two storage resonators coupled through a dissipative pseudomode. Within the rotating-wave approximation and the single-excitation sector, exchange symmetry reduces the dynamics to a decoupled dark mode and an active bright-mode--pseudomode subsystem. Under resonance, the active subsystem exhibits a second-order exceptional point (EP2) and, beyond the EP2, separates into fast- and slow-decaying branches. We evaluate the trace-distance survival probability, battery energy, ergotropy, and instantaneous energy-depletion rate. Comparing resonant and detuned operating points, we find that a resonant battery with a larger initial energy can relax and discharge faster than a less energetic detuned battery, while detuning suppresses pseudomode-mediated energy transfer and favors energy retention. The resulting crossovers in the trace distance, ergotropy, and depletion rate constitute an operating-point-dependent Mpemba-like energetic relaxation inversion. Since the resonant and detuned configurations are governed by different dynamical generators, this behavior differs from the conventional quantum Mpemba effect, which compares initial states evolving under the same dynamical map. Resonant EP operation and off-resonant detuning therefore provide complementary regimes for rapid discharge and energy retention.",
+      "takeaways": [
+        "The object is a theoretical model of a triangular bosonic battery coupled to a dissipative pseudomode, analyzed within the rotating-wave approximation and single-excitation sector.",
+        "A visible limit is that the resonant and detuned configurations are governed by different dynamical generators, distinguishing this from conventional quantum Mpemba effects that compare initial states under the same map.",
+        "The artifact status is theoretical; the listing provides no code, datasets, or experimental data, and the declared code field is null."
+      ],
+      "plain": {
+        "reported": "The authors report that a resonant battery with larger initial energy can relax and discharge faster than a less energetic detuned battery, measured via trace-distance survival probability, battery energy, ergotropy, and instantaneous energy-depletion rate.",
+        "brief": "The authors propose that environmental dissipation in a triangular bosonic battery can provide a channel for controlled discharge rather than merely reducing energy retention. They identify a second-order exceptional point in the active subsystem under resonance, which separates into fast- and slow-decaying branches beyond the exceptional point.\n\nThe strongest reported result is that a resonant battery with larger initial energy relaxes and discharges faster than a less energetic detuned battery. The authors note that this behavior differs from the conventional quantum Mpemba effect because the resonant and detuned configurations are governed by different dynamical generators. The listing does not establish specific numerical performance gains or experimental validation limits.\n\nResearchers working on open quantum systems, quantum battery theory, or exceptional point physics may find the theoretical framework relevant. Those seeking experimental implementations or numerical benchmarks for standard quantum Mpemba effects under identical dynamical maps may find the specific operating-point-dependent inversion less directly applicable.",
+        "takeaways": [
+          "The object is a theoretical model of a triangular bosonic battery coupled to a dissipative pseudomode, analyzed within the rotating-wave approximation and single-excitation sector.",
+          "A visible limit is that the resonant and detuned configurations are governed by different dynamical generators, distinguishing this from conventional quantum Mpemba effects that compare initial states under the same map.",
+          "The artifact status is theoretical; the listing provides no code, datasets, or experimental data, and the declared code field is null."
+        ]
+      },
+      "actions": [
+        "Verify the specific definitions of ergotropy and trace-distance survival probability used in the analysis by consulting the full PDF.",
+        "Check the full PDF for any numerical simulations or parameter ranges that quantify the crossover points between fast- and slow-decaying branches."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.41459"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.41514",
+      "arxivId": "2612.41514",
+      "url": "https://arxiv.org/abs/2612.41514",
+      "topic": "Stats",
+      "reported": "The authors report that their constructed design attains the minimax rates for both root mean squared error and expected interval length.",
+      "metrics": [],
+      "title": "Adaptive Sampling and Minimax Inference for Quantum Link Fidelity Across Sessions",
+      "authors": "Xiang Wang, Kexuan Li, Lingli Yang",
+      "takeaway": "The paper claims to construct an adaptive sampling design that attains minimax rates for estimating a binomial mixing distribution at a threshold.",
+      "brief": "The authors propose an adaptive allocation strategy for Bernoulli trials to estimate a binomial mixing distribution at a threshold, motivated by quantum link fidelity sessions. They claim this design attains minimax rates for root mean squared error and expected interval length, with finite sample coverage for every mixing distribution.\n\nThe listing states that fixing the allocation before observing groups incurs a logarithmic loss in effective budget. It also notes that allowing further sampling within a group changes the minimax rate when the mass near the threshold follows a specific power law. No specific numerical performance benchmarks or experimental datasets are provided in the abstract.\n\nResearchers working on adaptive experimental design, minimax theory, or statistical estimation in quantum networking contexts may find the theoretical bounds relevant. Those seeking immediate empirical validation or specific numerical comparisons should note the absence of reported experimental results in the listing.",
+      "abstract": "We study the allocation of a fixed budget of Bernoulli trials to estimate a binomial mixing distribution at a threshold. A motivating example is the fraction of sessions in which a quantum link falls short of a fidelity requirement. If a group must be completed before its outcomes become available, the optimal allocation depends on the amount of probability near the threshold. We construct a design that learns this allocation from earlier groups and attains the minimax rates for both root mean squared error and expected interval length. The interval has finite sample coverage for every mixing distribution. Fixing the allocation before observing any groups incurs a logarithmic loss in effective budget for uniform adaptation over a range of margin exponents. Allowing further sampling within a group changes the minimax rate. When the mass within distance $u$ of the threshold is at most $Cu^\\beta$, the critical exponent for the parametric rate decreases from two to one. We establish matching lower bounds under both sampling rules and derive an allocation that minimizes a criterion for expected interval length.",
+      "takeaways": [
+        "The object is a theoretical adaptive sampling design for estimating binomial mixing distributions at a threshold.",
+        "A visible limit is the logarithmic loss in effective budget incurred when the allocation is fixed before observing any groups.",
+        "The artifact status is theoretical; no code, datasets, or specific numerical experimental results are declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their designed method achieves the best possible theoretical error rates for two specific statistical measures.",
+        "brief": "The authors suggest a method for deciding how to distribute a fixed number of tests to estimate a specific probability, using quantum network reliability as an example. They claim this method achieves the best possible theoretical error rates for two specific statistical measures and guarantees that confidence intervals are accurate for all possible probability distributions.\n\nThe listing states that deciding the test distribution in advance, before seeing any results, leads to a slight loss in efficiency compared to the adaptive method. It also notes that allowing more tests within a single group changes the theoretical error rates under certain conditions. The abstract does not provide any specific numerical results or experimental data.\n\nPeople studying how to design experiments efficiently or the mathematical limits of statistical estimation might find this useful. People looking for ready-to-use software or specific numerical results from real-world experiments should note that the listing does not mention any such artifacts.",
+        "takeaways": [
+          "The subject is a mathematical method for distributing a fixed number of tests to estimate a probability.",
+          "A limitation is that deciding the test plan in advance is less efficient than the adaptive method described.",
+          "The work is theoretical; the listing does not mention any code, datasets, or specific numerical experimental results."
+        ]
+      },
+      "actions": [
+        "Verify the specific minimax rate constants and lower bound proofs in the full PDF to confirm the theoretical claims.",
+        "Check the full text for any simulation studies or numerical examples that demonstrate the finite sample coverage properties."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "stat.ME",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.41514"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.41591",
+      "arxivId": "2612.41591",
+      "url": "https://arxiv.org/abs/2612.41591",
+      "topic": "Health",
+      "reported": "The authors report that saturated patterns lose stability at a threshold obtained by linearizing the dynamics about the pattern, after which they breathe, go through a crisis, and become disordered.",
+      "metrics": [],
+      "title": "Delayed nonlocal competition turns vegetation patterns into an excitable medium",
+      "authors": "Federico Dimatz, Marcelo N Kuperman",
+      "takeaway": "The paper claims that delayed nonlocal competition via a slow inhibitor with exponential memory turns vegetation patterns into an excitable medium supporting propagating waves.",
+      "brief": "The authors propose a vegetation model where nonlocal competition acts through a slow inhibitor with exponential memory, arguing this delay transforms stationary patterns into an excitable medium.\n\nThey report that the memory destabilizes the uniform state via a Hopf bifurcation when the memory time exceeds a specific range of mean plant lifetimes. Saturated patterns lose stability near this threshold, eventually becoming disordered or forming traveling arcs and spirals in two dimensions. The listing does not establish whether these dynamics persist under all environmental variations or if the discrete delay comparison holds generally.\n\nResearchers modeling vegetation dynamics with time delays or studying pattern formation in excitable media may find this relevant. Those focused on instantaneous competition models or non-vegetation ecological systems may ignore it.",
+      "abstract": "We study a vegetation model with a strong Allee effect and nonlocal competition in which the competitive pressure acts through a slow inhibitor that follows the biomass in its neighborhood with an exponential memory. The memory does not change the stationary states or the Turing instability, and it destabilizes the uniform state through a Hopf bifurcation at zero wavenumber when the memory time exceeds the inverse of the local activation, which for our parameters amounts to between one and a half and two and a half mean plant lifetimes. The saturated patterns lose their stability close to this value, at a threshold that we obtain by linearizing the dynamics about the pattern, and beyond it they breathe, go through a crisis and become disordered. For longer memories bare soil becomes an excitable state, in which vegetation invades as a narrow pulse that leaves bare soil behind, and in two dimensions these pulses form traveling arcs and spirals. These waves persist when a local and instantaneous competition bounds the growth of the biomass. When the memory varies in space, stationary patterns and spirals occupy neighboring regions of the same domain. With a discrete delay of comparable length and a bounded growth, the medium also supports excitable waves, but the saturated pattern collapses as a whole instead of breaking into them, so at similar memory times the form of the memory changes the outcome. The memory thus turns the competition that selects stationary patterns into the inhibition that sustains a propagating excitation.",
+      "takeaways": [
+        "The object is a vegetation model incorporating nonlocal competition with exponential memory, distinct from instantaneous competition frameworks.",
+        "A visible limit is that the reported stability loss and pattern collapse depend on specific parameter ranges for memory time relative to plant lifetimes.",
+        "The artifact status is not established in the listing, as no code or data repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that stable vegetation patterns become unstable at a specific point calculated by simplifying the mathematical equations, after which the patterns change shape, break down, or become chaotic.",
+        "brief": "The authors suggest a model for plant growth where competition for resources happens over a distance and with a time delay, arguing this delay causes stable patterns to turn into a system that can send out waves of growth.\n\nThey say this delay causes the uniform state to become unstable when the delay is longer than a certain number of average plant lifetimes. Stable patterns then lose their stability, eventually becoming chaotic or forming moving shapes like arcs and spirals in a 2D space. The listing does not say if these results hold for all possible environmental conditions or if the comparison with a different type of delay is always valid.\n\nScientists studying how plants grow in patterns with time delays or how waves form in biological systems might find this useful. People studying plant growth without time delays or non-plant ecological systems might not need it.",
+        "takeaways": [
+          "The subject is a mathematical model of plant growth that includes competition over distance and time delays, which is different from models where competition happens instantly.",
+          "A clear limitation is that the results about pattern instability depend on specific values for the time delay compared to how long plants live.",
+          "It is not stated in the listing whether computer code or data is available, so the artifact status is unknown."
+        ]
+      },
+      "actions": [
+        "Verify the specific parameter ranges for the Hopf bifurcation threshold in the PDF to confirm the 'one and a half to two and a half' lifetime claim.",
+        "Check the PDF for details on the two-dimensional simulations to confirm the formation of traveling arcs and spirals."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "nlin.PS"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.41591"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.41605",
+      "arxivId": "2612.41605",
+      "url": "https://arxiv.org/abs/2612.41605",
+      "topic": "Engineering",
+      "reported": "The authors report that measurements demonstrate about 10-13 dB received-power enhancement across the operating band together with threshold-based sector-selective target detection.",
+      "metrics": [
+        "about 10-13 dB received-power enhancement",
+        "peak realized gains of about 20-22 dB",
+        "coupling minima of about -50 to -70 dB"
+      ],
+      "title": "Multi-Beam GRIN Luneburg Lens Antenna for Millimeter-Wave Radar Sensing",
+      "authors": "Mohammad Omid Bagheri, Veronica Leong, Justin Chow, Josh Visser, Yahia M. M. Antar, George Shaker",
+      "takeaway": "The paper presents a passive multi-beam tailored GRIN Luneburg lens antenna that allows five commercial FMCW radar modules to simultaneously excite a single shared aperture for sector-resolved sensing.",
+      "brief": "The authors propose a tailored GRIN Luneburg lens that reorganizes the composite electromagnetic response of five simultaneously excited off-axis feeds into predefined sensing sectors. They report that full-wave simulations show the tailored lens forms five dominant lobes near prescribed directions with peak realized gains of about 20-22 dB, and measurements demonstrate about 10-13 dB received-power enhancement. The listing does not establish whether the reported simulation results were fully validated by physical measurements beyond the stated power enhancement and detection capability.\n\nThe strongest reported result is the measured 10-13 dB received-power enhancement and threshold-based sector-selective target detection across the operating band. The authors attribute the improved adjacent-channel isolation to frequency-selective coupling minima of about -50 to -70 dB near 60 GHz. The listing does not specify the exact radar scenarios, target types, or environmental conditions under which the detection measurements were performed.\n\nResearchers working on millimeter-wave radar antenna design or passive beamforming may find the shared-aperture approach relevant. Those focused on active phased arrays or different frequency bands may find the specific 58-63 GHz commercial module integration less directly applicable. The passive nature of the lens means it does not require active electronic beam steering, which may be a constraint for applications requiring dynamic beam control.",
+      "abstract": "Compact millimeter-wave radar modules are attractive front ends for short-range sensing owing to their small form factor, low cost, and wide modulation bandwidth. Their embedded antennas, however, provide limited aperture, moderate gain, and broad fixed radiation characteristics, which constrain sector-resolved sensing when several radar channels operate simultaneously. This paper presents a passive multi-beam tailored GRIN Luneburg lens antenna in which five commercial FMCW radar modules simultaneously excite a single shared aperture. Although a conventional Luneburg lens focuses individual feeds effectively, its purely radial phase profile is not optimized to control the composite electromagnetic response of multiple simultaneously excited off-axis feeds. The proposed TLL introduces fabrication-aware non-radial volumetric phase control to reorganize this composite response into predefined sensing sectors while also improving adjacent-channel isolation near the design frequency. A 10-cm-diameter lens is designed and fabricated for five 58-63 GHz radar modules targeting sectors centered at -56, -28, 0, +28, and +56 degrees, corresponding to about 140 degrees of sectorized angular coverage. Under simultaneous five-port excitation, full-wave simulations show that the CLL composite response exhibits substantial central crowding and displaced sector maxima, whereas the TLL forms five dominant lobes near the prescribed directions with peak realized gains of about 20-22 dB. The TLL also produces frequency-selective adjacent-channel coupling minima of about -50 to -70 dB near 60 GHz. Measurements demonstrate about 10-13 dB received-power enhancement across the operating band together with threshold-based sector-selective target detection. These results demonstrate a passive shared-aperture approach for simultaneous multi-beam millimeter-wave radar sensing using commercial radar-module feeds.",
+      "takeaways": [
+        "The object is a passive 10-cm-diameter GRIN Luneburg lens designed for five 58-63 GHz radar modules targeting five specific angular sectors.",
+        "A visible limit is that the lens is optimized for a fixed set of predefined sectors and a specific design frequency, with adjacent-channel isolation only guaranteed near 60 GHz.",
+        "The artifact status is not established in the listing; no code, dataset, or fabrication files are declared, and the paper is described as presenting a design and fabrication."
+      ],
+      "plain": {
+        "reported": "The authors report that their physical tests showed the system received 10 to 13 decibels more signal power across the frequency range, and it could detect targets in specific sectors using a simple threshold method.",
+        "brief": "The authors built a special glass lens that helps five small radar units share one opening to look in five different directions at once. They say computer models show the lens creates five strong beams in the right directions, and real tests showed the signal got 10 to 13 decibels stronger. The summary does not say if all the computer model predictions were fully checked with real-world tests.\n\nThe best result they report is the stronger signal and the ability to pick out targets in specific directions. They also say the lens reduces interference between the radar units by 50 to 70 decibels at a specific frequency. The summary does not say what kind of targets or environments were used in the tests.\n\nPeople who design radar antennas or use passive lenses to shape radio waves might find this useful. People who use electronic beam steering or work at different radio frequencies might not find it as useful. Because the lens is passive, it cannot change its direction electronically, which might be a problem if you need to move the beam around quickly.",
+        "takeaways": [
+          "The object is a passive 10-centimeter-wide lens made for five radar units that work at 58 to 63 gigahertz, aimed at five fixed directions.",
+          "A visible limit is that the lens is set up for fixed directions and works best at one specific frequency, with interference reduction only guaranteed near 60 gigahertz.",
+          "The artifact status is not stated in the listing; no code, data, or manufacturing files are mentioned, and the paper is described as presenting a design and a built prototype."
+        ]
+      },
+      "actions": [
+        "Verify the physical measurement setup and target detection methodology by reviewing the full PDF, as the abstract only summarizes the power enhancement and detection capability.",
+        "Check the fabrication details and tolerance analysis in the PDF to assess the reproducibility of the non-radial volumetric phase control described."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.41605"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    },
+    {
+      "id": "2612.42106",
+      "arxivId": "2612.42106",
+      "url": "https://arxiv.org/abs/2612.42106",
+      "topic": "Econ",
+      "reported": "The authors report that pooled weighted least squares can reduce the average single-period variance of adjusted outcomes yet increase the asymptotic variance of the estimated jump.",
+      "metrics": [],
+      "title": "Regression Discontinuity in Time",
+      "authors": "Haojiao Zhao, Xiaojun Song",
+      "takeaway": "The paper claims to identify the average treatment effect at a policy cutoff using regression discontinuity in time under no anticipation and continuity assumptions.",
+      "brief": "The authors propose a method for estimating treatment effects when a policy starts at a known date and all units are treated thereafter. They derive limiting distributions for local linear estimators of outcome and covariate jumps under local stationarity and weak dependence. The listing does not specify a particular empirical dataset or numerical result for a specific application.\n\nThe strongest reported result is a theoretical comparison showing that pooled weighted least squares can reduce average single-period variance of adjusted outcomes while increasing the asymptotic variance of the estimated jump. The authors also state that optimal linear adjustments minimize the average long-run variance of these outcomes. No specific empirical performance metrics or benchmark comparisons are provided in the abstract.\n\nResearchers working on time-series causal inference or policy evaluation with staggered or universal adoption may find the theoretical framework relevant. Those seeking immediate empirical applications or code for specific datasets may need to consult the full paper for implementation details.",
+      "abstract": "We study regression discontinuity in time (RDiT) when a policy begins at a known date and every observed unit is treated thereafter. Under no anticipation and continuity of the unconditional potential outcome means, the jump in the observed mean identifies the average treatment effect at the cutoff. We derive the joint limiting distribution of local linear estimators of the outcome and covariate jumps under local stationarity and weak dependence. Relative to no adjustment, pooled weighted least squares (WLS) can reduce the average single-period variance of the two adjusted outcomes yet increase the asymptotic variance of the estimated jump. Among linear adjustments with a common coefficient on both sides, the optimal adjustment minimizes the average long-run variance of these outcomes. When the shock and covariate sequences are independent, both methods approximate the average of the treated and untreated conditional means at the cutoff. We estimate the optimal coefficient and the jump on the same sample and construct confidence intervals using long-run covariance estimates and robust bias correction.",
+      "takeaways": [
+        "The object is a theoretical framework for regression discontinuity in time with universal treatment after a known cutoff.",
+        "A visible limit is the reliance on assumptions of no anticipation, continuity of unconditional potential outcome means, local stationarity, and weak dependence.",
+        "The artifact status is not established in the listing, as no code or dataset is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that a specific statistical method can lower the short-term variability of adjusted data points but can increase the long-term uncertainty of the estimated effect size.",
+        "brief": "The authors propose a way to measure the impact of a policy that starts on a specific date and affects everyone from that point on. They develop mathematical rules for how to estimate the effect and how uncertain that estimate is, assuming the data follows certain smooth patterns over time. The summary does not mention a specific real-world example or a specific number from a study.\n\nThe main finding is a theoretical comparison showing that one statistical technique can make the individual data points more consistent in the short term but make the final estimate of the effect less precise in the long run. They also identify the best way to adjust for other factors to minimize long-term uncertainty. The summary does not provide specific numbers from a real-world test.\n\nPeople who study how to measure the effects of policies over time might find the mathematical framework useful. People looking for a ready-made tool or a specific case study might need to read the full document to find out if such things exist.",
+        "takeaways": [
+          "The subject is a mathematical method for measuring policy effects when the policy starts at a known time and affects everyone.",
+          "A limitation is that the method relies on specific assumptions about how the data behaves over time and that there is no prior expectation of the policy.",
+          "It is not stated in the summary whether the authors have provided computer code or a specific dataset."
+        ]
+      },
+      "actions": [
+        "Verify the specific assumptions and their testability by reading the full PDF.",
+        "Check the full paper for any empirical applications or simulation results that quantify the variance trade-offs."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.EM"
+      ],
+      "listing": {
+        "listedOn": "2026-12-29",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.42106"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-29T20:52:37.989Z"
+      }
+    }
+  ]
+}
