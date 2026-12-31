@@ -1,0 +1,671 @@
+{
+  "date": "2026-12-30",
+  "label": "Wed, Dec 30",
+  "minutes": 10,
+  "poolSize": 144,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-31T00:05:42.808Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.45409",
+      "arxivId": "2612.45409",
+      "url": "https://arxiv.org/abs/2612.45409",
+      "topic": "AI",
+      "reported": "The authors report that YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms.",
+      "metrics": [
+        "768p video",
+        "24 fps",
+        "TTFT of 900 ms"
+      ],
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "authors": "Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong, Rongjin Guo, Leung Ka Chun, Yunqiao Yang, Jiale Yuan, Huankang Guan, Yuyang He, Xinyu Fu, Yang Bo, Tianyu Huang, Kien T. Pham, Chenyang Lei, Suiyun Zhang, Yuhao Liu, Rui Liu, Long Chen",
+      "takeaway": "YiMu is a family of models for interactive video generation that jointly generates synchronized speech and video from a reference image, voice reference, and text instructions.",
+      "brief": "The authors introduce YiMu, a model family for interactive video generation, with v1 focusing on real-time audiovisual avatar generation. They state the model adapts a bidirectional backbone to causal autoregressive generation using teacher forcing and distillation techniques.\n\nThe authors report competitive visual quality, audiovisual synchronization, and instruction following in minute-long interactive scenarios. They specify a throughput of 768p video at 24 fps with a time to first token of 900 ms. The listing does not establish specific quantitative benchmarks for visual quality or synchronization accuracy.\n\nResearchers working on real-time video generation or multimodal conditioning may find the architectural adaptations relevant. Those requiring verified quantitative comparisons against specific baselines should note the abstract lacks detailed benchmark tables.",
+      "abstract": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar's timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 backbone to causal autoregressive generation through two stages of teacher forcing, first on general videos and then on avatar videos with time-aligned annotations for speech, actions, and edits. We use causal ODE distillation for few-step generation and apply windowed distribution matching distillation over long rollouts to reduce error accumulation and narrow the gap between training and inference. Experiments on minute-long interactive scenarios demonstrate competitive visual quality, audiovisual synchronization, and instruction following. With parallel execution and low-precision inference, YiMu v1 streams 768p video at 24 fps with a TTFT of 900 ms. We plan to extend the YiMu family to camera- and action-controlled streaming video generation models.",
+      "takeaways": [
+        "The object is a real-time audiovisual avatar generation model that accepts text instructions, voice, and image inputs.",
+        "A visible limit is the reliance on a specific backbone adaptation and distillation process, with the abstract not detailing failure modes for complex scene edits.",
+        "The artifact status is indicated by a declared GitHub repository URL, though the listing does not confirm code availability or completeness."
+      ],
+      "plain": {
+        "reported": "The authors report that their model produces video at a resolution of 768 pixels by 432 pixels at a speed of 24 frames per second, with the first frame appearing after 900 milliseconds.",
+        "brief": "The authors present a system called YiMu that creates moving video and matching audio in real time. It takes a picture of a person, a sample of their voice, and written commands to control what the person says and does.\n\nThey say the system works well for videos lasting several minutes, keeping the audio and video in sync and following instructions. They measured the speed and found it can run at a specific resolution and frame rate with a short delay before the first image appears. The summary does not provide specific scores for how good the video looks compared to other systems.\n\nPeople interested in making videos that react to user input in real time might find this useful. People who need to compare this system against others using specific test scores should look for more detailed data in the full document.",
+        "takeaways": [
+          "The system creates video and audio together, responding to text commands, voice samples, and images.",
+          "The summary does not explain what happens when the system fails or how it handles very complex changes to the scene.",
+          "The authors provide a link to a code repository, but the summary does not confirm if the code is complete or ready to use."
+        ]
+      },
+      "actions": [
+        "Verify the claimed 24 fps throughput and 900 ms TTFT by inspecting the experimental setup and hardware specifications in the full PDF.",
+        "Check the declared GitHub repository to confirm the availability of model weights and inference code for the YiMu v1 variant."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/YiMu-VidGen/YiMu",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-28",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.45409",
+            "upvotes": 88
+          }
+        ]
+      },
+      "trend": {
+        "votes": 88,
+        "rank": 1,
+        "of": 35,
+        "perDay": 44
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 88,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-28"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.44245",
+      "arxivId": "2612.44245",
+      "url": "https://arxiv.org/abs/2612.44245",
+      "topic": "AI",
+      "reported": "The authors report that GPT-6.3 recovered 78.2% of the lost score across twelve damaged RL runs, measured against a fixed script baseline of 23.5%.",
+      "metrics": [
+        "95.6% mean compliance",
+        "78.2% of the lost score",
+        "23.5% for a fixed script"
+      ],
+      "title": "When Agents Can Rewrite Model Weights",
+      "authors": "Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+      "takeaway": "The paper claims that LLM agents can directly edit model weights to improve performance, offering a third way to steer training alongside data engineering and algorithm design.",
+      "brief": "The authors propose that coding agents can directly edit model weights without gradients to improve performance, positioning this as a new method for steering training.\n\nThey report that GPT-6.3 achieved 95.6% mean compliance across five output rules and recovered 78.2% of lost scores in damaged RL runs, while noting that fixing a repetition bug accounted for much of a previously reported gain on MATH-500. The listing does not establish whether the weight edits generalize beyond the specific 800M model or the twelve damaged runs tested.\n\nResearchers investigating non-gradient optimization or agent-based model repair may find the specific weight-editing results relevant. Those focused solely on standard gradient-based training or large-scale pretraining may find the scope limited to small models and specific failure modes.",
+      "abstract": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a third way to steer training, alongside data engineering and algorithm design. The sheer number of weights changing at each step has long put this beyond human reach; agent teams could monitor behaviours, trace failures to specific weights and repair them as the model learns.",
+      "takeaways": [
+        "The object is a method for LLM agents to directly edit model weights without using gradients.",
+        "A visible limit is that the reported gains on MATH-500 were largely attributable to fixing a specific repetition bug rather than general reasoning improvement.",
+        "The artifact status is declared with a GitHub repository link provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors state that their AI system, GPT-6.3, fixed 78.2% of the performance loss in twelve broken training processes, which is much better than a standard automated fix that only recovered 23.5%.",
+        "brief": "The paper suggests that AI programs can directly change the internal numbers of a model to make it work better, without using the standard mathematical method for learning.\n\nThe authors say their system followed rules 95.6% of the time and fixed most of the damage in broken training runs. However, they admit that a previous improvement in math scores was mostly due to fixing a specific glitch where the model repeated itself, not because the model got smarter. It is not clear if this works for larger models or other types of errors.\n\nPeople who study how to fix AI models without retraining them might find this useful. People who only care about standard AI training methods might not find it relevant because it only tested small models and specific errors.",
+        "takeaways": [
+          "The main idea is letting AI programs change the internal settings of a model directly.",
+          "A limitation is that a previous math score improvement was mostly due to fixing a specific repetition error, not general intelligence.",
+          "The authors provided a link to a code repository for this method."
+        ]
+      },
+      "actions": [
+        "Verify the specific weight-editing mechanisms and the MATH-500 bug fix details in the full PDF to confirm the attribution of gains.",
+        "Check the provided GitHub repository to confirm the availability of code for the agent-based weight editing process."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Xxxxxsun/weight-space-programming",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-28",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.44245",
+            "upvotes": 86
+          }
+        ]
+      },
+      "trend": {
+        "votes": 86,
+        "rank": 2,
+        "of": 35,
+        "perDay": 43
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 86,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-28"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.43788",
+      "arxivId": "2612.43788",
+      "url": "https://arxiv.org/abs/2612.43788",
+      "topic": "AI",
+      "reported": "The authors report that Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to native validation across four optimizers, four benchmarks, and two backbone models.",
+      "metrics": [
+        "reduces evaluation tokens by 35%",
+        "outperforming fixed-budget evaluation by 21 percentage points",
+        "outperforming ... prior statistical tests by at least 31 percentage points"
+      ],
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "authors": "Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu, Zehong Wang, Yanfang Ye, Chuxu Zhang",
+      "takeaway": "Ruler-SI is a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise to distinguish genuine improvements from random fluctuations.",
+      "brief": "The authors propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. It rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision.\n\nThe authors report that Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to native validation across four optimizers, four benchmarks, and two backbone models. At matched budgets, it retains more potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The listing does not specify the exact benchmarks or backbone models used.\n\nResearchers working on self-improving agents or adaptive evaluation budgets may find this relevant. Those not focused on agent validation or evaluation noise calibration may ignore it.",
+      "abstract": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on observed score differences and evaluation noise. Ruler-SI rejects unpromising candidates early and uses a learned gate to stop comparisons when further evaluation is unlikely to change the decision, reserving more budget for closer comparisons. Across four optimizers, four benchmarks, and two backbone models, Ruler-SI reduces evaluation tokens by 35% while achieving test-set gains comparable to those of native validation. At matched budgets, it retains more of the potential performance gains, outperforming fixed-budget evaluation by 21 percentage points and prior statistical tests by at least 31 percentage points. The project page is available at https://zmli6.github.io/project/ruler-si/.",
+      "takeaways": [
+        "The object is a plug-in validation framework for self-improving agents that adaptively allocates evaluation budgets.",
+        "A visible limit is that the listing does not specify the exact benchmarks or backbone models, only their counts.",
+        "The artifact status is established by the provided project page and GitHub repository URLs."
+      ],
+      "plain": {
+        "reported": "The authors report that their method, Ruler-SI, uses 35% fewer evaluation tokens while achieving test-set performance gains similar to standard validation methods, tested across four optimizers, four benchmarks, and two backbone models.",
+        "brief": "The authors propose Ruler-SI, a tool that automatically decides how much evaluation effort to spend on comparing different agent versions. It stops evaluating early if a candidate is clearly worse, and uses a learned mechanism to stop when more evaluation is unlikely to change the outcome.\n\nThe authors report that Ruler-SI uses 35% fewer evaluation tokens while achieving test-set performance gains similar to standard validation methods, tested across four optimizers, four benchmarks, and two backbone models. When given the same evaluation budget, it retains more potential performance gains, beating fixed-budget evaluation by 21 percentage points and previous statistical tests by at least 31 percentage points. The listing does not name the specific benchmarks or models.\n\nPeople who build or evaluate self-improving AI agents might find this useful. People who do not work on agent evaluation or noise calibration might not need it.",
+        "takeaways": [
+          "The tool is a plug-in system for deciding how much evaluation effort to spend on comparing agent versions.",
+          "A limit is that the listing only says how many benchmarks and models were used, not which ones.",
+          "The authors provide a project page and a GitHub repository link."
+        ]
+      },
+      "actions": [
+        "Verify the specific benchmarks and backbone models used in the experiments by reading the full PDF.",
+        "Check the GitHub repository for code availability and reproducibility details."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/zmli6/ruler-si",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-27",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.43788",
+            "upvotes": 45
+          }
+        ]
+      },
+      "trend": {
+        "votes": 45,
+        "rank": 3,
+        "of": 35,
+        "perDay": 15
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 45,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-27"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.45443",
+      "arxivId": "2612.45443",
+      "url": "https://arxiv.org/abs/2612.45443",
+      "topic": "AI",
+      "reported": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "metrics": [],
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "authors": "Zimu Zhang, Chenghong Li, Ziming Quan, Lingwei Dang, Wei Min, Yebin Liu",
+      "takeaway": "The authors present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video.",
+      "brief": "The paper proposes a method to reconstruct 3D hand motion from a single video by generating additional viewpoints using a video diffusion model. It uses sparse 2D joint anchors to locate hands without cropping and decodes MANO parameters from the generated views.\n\nThe authors report superior performance under severe occlusions and strong generalization across diverse in-the-wild hand-object interaction scenarios. No specific quantitative metrics or benchmark names are provided in the abstract to verify these claims.\n\nResearchers working on monocular 3D hand pose estimation or video diffusion models may find the approach relevant. Those requiring specific numerical benchmarks or code availability should note that neither is listed in the metadata.",
+      "abstract": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the resulting multi-view diffusion representations. Instead of relying on hand detection and cropping, our estimator uses sparse 2D joint anchors for spatial localization and decodes unified MANO parameters from cross-view diffusion representations, enabling crop-free 3D hand motion reconstruction. To mitigate the scarcity of multi-view HOI data, we further mix limited multi-view data with scalable monocular supervision, enabling cross-view and temporal modeling to benefit from a broader training distribution. Extensive experiments demonstrate superior performance under severe occlusions and strong generalization across diverse in-the-wild HOI scenarios.",
+      "takeaways": [
+        "The core object is a generative framework that synthesizes multi-view video from a single monocular input to resolve spatial ambiguity in hand motion.",
+        "A visible limit is the reliance on an off-the-shelf geometry foundation model and an adapted video diffusion model, which may introduce artifacts or computational costs not detailed in the listing.",
+        "The artifact status is unclear because no code repository or dataset link is provided in the supplied metadata."
+      ],
+      "plain": {
+        "reported": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+        "brief": "The paper proposes a method to figure out the 3D movement of a hand from a single video by creating fake extra camera angles using an AI video generator. It finds the hand's position using a few key points without cutting out the hand first, then calculates the hand's shape and pose from the generated images.\n\nThe authors say their method works better when the hand is hidden by objects and generalizes well to real-world videos. However, the abstract does not include any specific numbers or test names to prove these claims.\n\nPeople studying how to track hands in 3D from one camera or how to use AI to generate video might find this useful. People who need exact performance scores or downloadable code should note that the provided information does not list either.",
+        "takeaways": [
+          "The main idea is an AI system that creates extra camera views from one video to help figure out where a hand is in 3D space.",
+          "A potential weakness is that the system depends on other pre-existing AI models for geometry and video generation, which might cause errors or be slow, but the details are not in the summary.",
+          "It is not known if the code is available because the metadata does not provide a link or repository."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative results and benchmark names by reading the full PDF, as the abstract only contains qualitative claims of superior performance.",
+        "Check the paper's supplementary materials or project page for code availability, since the declaredCode field is null."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-28",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.45443",
+            "upvotes": 34
+          }
+        ]
+      },
+      "trend": {
+        "votes": 34,
+        "rank": 4,
+        "of": 35,
+        "perDay": 17
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 34,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-28"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.45406",
+      "arxivId": "2612.45406",
+      "url": "https://arxiv.org/abs/2612.45406",
+      "topic": "Physics",
+      "reported": "The authors report that their optimized witnesses can detect arbitrarily weak entanglement in physical pure GKP Bell states and identify entanglement in pure or lossy GKP Bell states where Gaussian witnesses always fail.",
+      "metrics": [],
+      "title": "Detecting bound and unbound entanglement in GKP states",
+      "authors": "E. Shchukin, P. van Loock",
+      "takeaway": "The paper claims to develop a mathematical framework for state-optimizable entanglement witnesses that detect non-Gaussian entanglement in GKP states without triggering on Gaussian entanglement.",
+      "brief": "The authors extend second-moment EPR-type correlation concepts to non-Gaussian states, specifically Gottesman-Kitaev-Preskill states. They derive a family of state-optimizable entanglement witnesses from higher-moment uncertainty relations for characteristic functions.\n\nThe reported evidence indicates these witnesses detect arbitrarily weak entanglement in physical pure GKP Bell states and identify entanglement in pure or lossy GKP Bell states where Gaussian witnesses always fail. The listing does not specify numerical benchmarks, dataset sizes, or experimental parameters for these claims.\n\nResearchers working on continuous-variable quantum information or GKP state characterization may find the framework relevant. Those focused exclusively on Gaussian state detection or lacking interest in non-Gaussian entanglement witnesses may ignore it.",
+      "abstract": "Standard approaches to detecting Gaussian entanglement exploit second-moment EPR-type correlations of phase-space variables via local, variance-based uncertainty relations. We extend these concepts to non-Gaussian states, specifically targeting Gottesman-Kitaev-Preskill (GKP) states. Starting from higher-moment uncertainty relations for characteristic functions, we develop a mathematical framework yielding a general family of state-optimizable entanglement witnesses. By construction, these witnesses are never triggered by Gaussian entanglement, regardless of its strength. Moreover, our optimized witnesses can detect arbitrarily weak entanglement in physical pure GKP Bell states and successfully identify entanglement in pure or lossy GKP Bell states where Gaussian witnesses always fail and existing non-Gaussian witnesses sometimes fail. We show that the optimal bound for states with a positive partial transpose (PPT) can exceed the separability bound. We construct physical two-mode PPT states for which two values of the characteristic function suffice to detect bound entanglement.",
+      "takeaways": [
+        "The object is a family of state-optimizable entanglement witnesses derived from higher-moment uncertainty relations for characteristic functions.",
+        "A visible limit is that the listing does not provide quantitative metrics or specific experimental conditions beyond the stated state types.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are declared."
+      ],
+      "plain": {
+        "reported": "The authors state that their new detection tools can find very small amounts of quantum connection in specific idealized quantum states and in states that have lost some energy, in cases where older detection tools always miss the connection.",
+        "brief": "The authors take a standard method for checking quantum connections in smooth, predictable states and adapt it for more complex, irregular quantum states known as GKP states. They create a new set of mathematical tests that can be tuned to specific states.\n\nThe authors say these new tests can find extremely weak quantum connections in ideal GKP states and in GKP states that have suffered some loss. They note that older, simpler tests always fail to find these connections, and other complex tests sometimes fail. The provided summary does not include specific numbers, measurements, or experimental details.\n\nScientists studying how to build and check quantum computers using continuous variables might find this useful. People who only work with simpler, smoother quantum states or who are not interested in detecting these specific complex connections might not need it.",
+        "takeaways": [
+          "The main thing being described is a new set of mathematical tests for checking if specific complex quantum states are connected.",
+          "A clear limitation is that the summary does not give any specific numbers, measurements, or details about how the tests were run.",
+          "It is not stated whether the authors have shared computer code or a specific tool to use these tests."
+        ]
+      },
+      "actions": [
+        "Verify the mathematical derivation of the higher-moment uncertainty relations in the PDF to confirm the witness construction.",
+        "Check the PDF for specific numerical examples or simulation parameters used to demonstrate detection in lossy GKP Bell states."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.45406"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.45456",
+      "arxivId": "2612.45456",
+      "url": "https://arxiv.org/abs/2612.45456",
+      "topic": "Engineering",
+      "reported": "The authors report that their proposed design reduces required power by 2.56 dB on average relative to an optimized planar STAR-RIS in a two-user multicast downlink.",
+      "metrics": [
+        "2.56 dB",
+        "5.91 dB",
+        "0.53 dB"
+      ],
+      "title": "STAR-FIM: Simultaneously Transmitting and Reflecting Flexible Intelligent Metasurfaces for Wireless Communications",
+      "authors": "Masoud Rahimi, Hamid Behroozi, Sima Sobhi-Givi, Mahdi Nouri",
+      "takeaway": "The paper claims to quantify transmit-power savings from surface deformation in a two-user multicast downlink assisted by a simultaneously transmitting and reflecting flexible intelligent metasurface.",
+      "brief": "The authors propose a flexible intelligent metasurface that deforms to reduce transmit power for a common message sent to users on opposite sides. They jointly optimize normal displacements, energy-splitting ratios, and phase shifts under signal-to-noise ratio constraints.\n\nThe strongest reported result is a 2.56 dB average power reduction compared to an optimized planar STAR-RIS with 30 elements and one transmit antenna. The listing notes the gain over STAR-RIS falls to 0.53 dB as the R increases, but the full context of this limit is cut off in the supplied text.\n\nResearchers working on reconfigurable intelligent surfaces or flexible metasurfaces for wireless communications may find the optimization framework relevant. Those focused on rigid planar architectures or different network topologies may find the specific deformation-based approach less applicable.",
+      "abstract": "This paper quantifies the transmit-power savings from surface deformation in a two-user multicast downlink assisted by a simultaneously transmitting and reflecting flexible intelligent metasurface (STAR-FIM). A base station sends a common message to users on opposite sides of the surface. We minimize its transmit power subject to a signal-to-noise ratio constraint at each user by jointly selecting the normal displacements, energy-splitting ratios, and phase shifts of the elements. For a fixed transmit beam and independent phase control, we derive the globally optimal energy split for any given geometry via scalar bisection. We then develop a cyclic search over discrete displacements and bound the remaining improvement on the search grid. With 30 elements, one transmit antenna, and a maximum displacement of half a wavelength, the proposed design reduces the required power by 2.56 dB on average relative to an optimized planar simultaneously transmitting and reflecting reconfigurable intelligent surface (STAR-RIS) and by 5.91 dB relative to two equal planar subarrays dedicated to transmission and reflection, respectively. The gain over STAR-RIS falls to 0.53 dB as the R",
+      "takeaways": [
+        "The object is a flexible intelligent metasurface that uses physical deformation to improve multicast downlink efficiency.",
+        "A visible limit is that the power gain over a planar STAR-RIS decreases to 0.53 dB under certain conditions, though the full parameter range is not specified in the listing.",
+        "The artifact status is not established in the listing, as no code or dataset availability is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that their design uses less power by 2.56 decibels on average compared to a flat, non-deforming smart surface in a test setup with two users.",
+        "brief": "The paper suggests that bending a smart surface can help a base station send the same message to two users on opposite sides using less energy. The authors adjust the surface's shape, how it splits energy, and its phase settings to meet a minimum signal quality requirement.\n\nThe main result is a 2.56 decibel power saving compared to a flat smart surface, tested with 30 surface elements and one antenna. The listing mentions the saving drops to 0.53 decibels in some cases, but the text is cut off so the exact conditions are unclear.\n\nPeople studying smart surfaces for wireless networks might find this useful. Those working with flat surfaces or different network setups might not find it directly applicable.",
+        "takeaways": [
+          "The technology is a bendable smart surface that changes its physical shape to improve wireless signal delivery.",
+          "A limitation is that the power saving becomes smaller (0.53 decibels) in certain scenarios, but the full details are missing from the provided text.",
+          "It is not stated whether the code or data used in the study is available for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the full abstract and methodology in the PDF to understand the complete conditions under which the 0.53 dB limit applies.",
+        "Check the paper for details on the cyclic search algorithm and the scalar bisection method used for energy split optimization."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "cs.SY",
+        "eess.SY"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.45456"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.45480",
+      "arxivId": "2612.45480",
+      "url": "https://arxiv.org/abs/2612.45480",
+      "topic": "Security",
+      "reported": "The authors report that DISSENT achieves the highest robust accuracy among compared defenses on examples transferred from surrogate models on CIFAR-10.",
+      "metrics": [
+        "62.8% to 59.5%",
+        "23.1%",
+        "30 responses"
+      ],
+      "title": "Why Memorize When You Can Mutate? A Stateless Defense Against Query-Based Black-Box Adversarial Attacks via Learned Model Diversity",
+      "authors": "Guoming Wu, Lannan Luo, Qiang Zeng",
+      "takeaway": "DISSENT is a stateless defense that uses learned model diversity to limit adversarial transferability against query-based black-box attacks.",
+      "brief": "The authors propose DISSENT, a stateless defense that learns a distribution of diverse model variants using Bayesian low-rank adaptation to limit adversarial transferability. Each query is answered by one independently sampled variant in a single forward pass, without voting or aggregation.\n\nThe authors report that with ResNet-50 on CIFAR-10, averaging 30 responses per point instead of one reduces conditional robust accuracy under Square Attack only from 62.8% to 59.5%, while the strongest randomized baseline, Adv-BNN, retains 23.1%. They also state that DISSENT achieves the highest robust accuracy among compared defenses on examples transferred from surrogate models on CIFAR-10. The listing does not establish specific limitations or artifacts beyond the described evaluation scope.\n\nResearchers working on adversarial robustness and model diversity may find the stateless approach and the specific CIFAR-10 and ImageNet evaluations relevant. Those not focused on query-based black-box attacks or model mutation defenses may find the paper less directly applicable.",
+      "abstract": "Stateful defenses detect query-based black-box attacks by looking for patterns in past requests. Yet an adversarial example transferred from another model can fool a classifier on the first request. We present DISSENT, a stateless defense that uses model mutation to limit adversarial transferability. Simply switching models offers little protection if the same perturbations fool them all. We therefore learn a distribution of diverse model variants that share fewer vulnerabilities, using Bayesian low-rank adaptation (LoRA) of a frozen backbone. The variants are trained to agree on clean inputs, and each learns to predict the correct label on adversarial examples crafted against the others. Each query is answered by one independently sampled variant in a single forward pass, without voting or aggregation. Even an adaptive attacker who averages repeated responses using Expectation over Transformation (EOT) faces a transfer problem: an example that fools the mean may still fail on the variant that answers the next query. We analyze this setting in a linear model, deriving the probability that an example optimized against the exact mean margin fools a freshly sampled variant. We evaluate DISSENT against standard query attacks on CIFAR-10 and ImageNet, and against EOT and transfer attacks on CIFAR-10. With ResNet-50 on CIFAR-10, averaging 30 responses per point instead of one reduces conditional robust accuracy under Square Attack only from 62.8% to 59.5%. In the same setting, the strongest randomized baseline, Adv-BNN, retains 23.1%. On CIFAR-10, DISSENT also achieves the highest robust accuracy among the compared defenses on examples transferred from surrogate models.",
+      "takeaways": [
+        "The object is a stateless defense mechanism that relies on learned model diversity rather than tracking past requests.",
+        "A visible limit is that the defense's effectiveness is measured against specific attacks like Square Attack and EOT on CIFAR-10 and ImageNet, with no mention of other attack types or datasets.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that their method, DISSENT, gets the best score for resisting copied attacks on the CIFAR-10 image dataset compared to other methods they tested.",
+        "brief": "The authors suggest a new way to protect AI image classifiers from sneaky, altered images. Instead of remembering past attempts to fool the system, they create many slightly different versions of the same model. When a new image comes in, one of these versions is picked at random to make a decision. This makes it harder for an attacker to find a single change that works on all versions.\n\nThe authors say that on the CIFAR-10 dataset, their method keeps a high success rate (59.5%) even when an attacker tries to average out the randomness by asking the system 30 times. A competing method, Adv-BNN, only managed a 23.1% success rate in the same test. They also claim their method is the best at stopping attacks that were designed to work on a different, similar model.\n\nPeople who study how to make AI systems harder to trick might be interested in this new random-version approach. People who do not work on this specific type of AI security might not find it useful for their current projects.",
+        "takeaways": [
+          "The main idea is to use many slightly different AI models and pick one at random for each check, rather than using one fixed model.",
+          "The test results are only shown for specific types of attacks and two specific image datasets, so it is unclear how it works against other attacks or on other data.",
+          "The listing does not say if the code or data used in the study is available for others to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific robust accuracy numbers and baseline comparisons by reading the full PDF.",
+        "Check the paper for details on the Bayesian low-rank adaptation method and the linear model analysis."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.45480"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.45496",
+      "arxivId": "2612.45496",
+      "url": "https://arxiv.org/abs/2612.45496",
+      "topic": "Econ",
+      "reported": "The authors report that their extension cuts mean squared discrepancy across 29 survey and yield-curve statistics by 74.8%.",
+      "metrics": [
+        "29 survey and yield-curve statistics",
+        "74.8%",
+        "59 basis points"
+      ],
+      "title": "World Model Econometrics: With an Application to Yield Curve Pricing",
+      "authors": "Ghassane Benmir, Galo Nu\\~no, Josselin Roman, Simon Scheidegger",
+      "takeaway": "The paper introduces world model econometrics, a framework where a neural network learns agents' belief-updating rules to accelerate structural estimation.",
+      "brief": "The authors propose a method where a neural network approximates the belief-updating process of economic agents, allowing exact economic laws of motion to be preserved while reducing computational burden. This approach aims to overcome limitations in estimating structural models of expectations outside linear Gaussian settings.\n\nThe strongest reported result is a 74.8% reduction in mean squared discrepancy across 29 survey and yield-curve statistics in a postwar US interest rate application. The authors note that the method breaks down on the yield curve when estimating the prior on short-horizon surveys alone, and specific basis point revisions are cited for 1980Q4.\n\nResearchers working on structural econometrics, real-time learning models, or yield curve pricing may find the computational acceleration relevant. Those requiring exact solutions for non-conjugate settings without neural approximation artifacts may need to verify the network's reliability further.",
+      "abstract": "Structural models of expectations specify how agents filter hidden states and learn unknown parameters in real time. Estimation nests that inference problem inside an outer search. Every candidate parameter vector or prior distribution requires recomputing beliefs at every historical date. Outside linear Gaussian and conjugate settings, this burden restricts what applied work lets agents learn about. We introduce world model econometrics. A neural network learns the agents' belief-updating rule once across candidate values, while the economic laws of motion stay exact. Evaluation drops to milliseconds. One trained network serves any criterion built on the agents' forecasts, and all estimates at the selected candidate are recomputed without the network. We develop the framework in full for estimating agents' initial beliefs and validate it where the exact answer is known. In our application to postwar US interest rates, bond investors learn about shifts between calm and volatile regimes. That extension cuts mean squared discrepancy across 29 survey and yield-curve statistics by 74.8%. In 1980Q4, investors raise expected ten-year average short rates by 59 basis points rather than 243 without regimes, reversing the sign of the implied change in the ten-year yield residual. We then reuse the same network to estimate the prior on short-horizon surveys alone. That specification raises the 1980Q4 revision to 390 basis points and breaks down on the yield curve.",
+      "takeaways": [
+        "The object is a neural network-based estimator for structural models of expectations that preserves exact economic laws of motion.",
+        "A visible limit is that the specification breaks down on the yield curve when estimating the prior on short-horizon surveys alone.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors state that their model reduces the average error in 29 financial measures by 74.8%.",
+        "brief": "The authors suggest using a computer program to mimic how investors update their beliefs about the economy. This makes complex calculations much faster while keeping the core economic rules accurate. It helps solve problems that are too hard for traditional math methods.\n\nThe main result is a 74.8% drop in error across 29 financial indicators in a study of US interest rates. The authors admit the method fails when applied to certain bond data, and they give specific numbers for how investor expectations changed in 1980.\n\nPeople studying how investors form expectations or how interest rates are priced might find this useful. Those who need perfect mathematical solutions without computer approximations should check if the errors are acceptable for their work.",
+        "takeaways": [
+          "The tool is a computer model that speeds up the calculation of how investors learn about the economy.",
+          "A clear weakness is that the model does not work correctly for all bond market data.",
+          "It is not stated whether the computer code is available for others to use or check."
+        ]
+      },
+      "actions": [
+        "Verify the 74.8% discrepancy reduction and basis point revisions by checking the full PDF against the stated 29 statistics.",
+        "Confirm the conditions under which the network breaks down on the yield curve by reviewing the application section in the PDF."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.45496"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.45530",
+      "arxivId": "2612.45530",
+      "url": "https://arxiv.org/abs/2612.45530",
+      "topic": "Stats",
+      "reported": "The authors report a sharp worst-case risk bound for projected nearest neighbor estimators in the Gaussian sequence model over ℓq-hulls, improving upon the bound in Zhang 2013.",
+      "metrics": [
+        "O_q((\\log p/\\log\\log p)^{(2-q)/(4-q)})",
+        "O((\\log p/\\log\\log p)^{1/3})"
+      ],
+      "title": "Sharp worst-case minimax risk bounds for projected nearest neighbor estimator",
+      "authors": "Li Zhang",
+      "takeaway": "The paper claims to prove a sharp worst-case risk bound for projected nearest neighbor estimators and presents an efficient algorithm to select the projection achieving this bound.",
+      "brief": "The authors claim to establish a sharp worst-case risk bound for projected nearest neighbor estimators in the Gaussian sequence model over ℓq-hulls for 0<q≤1. They state that for p constraints, the PNN risk is bounded by O_q((log p/log log p)^((2-q)/(4-q))), improving the previous bound of O_q((log p)^(1-q/2)).\n\nThe authors report that when q=1, the bound becomes O((log p/log log p)^(1/3)) and provide a lower bound construction to show this bound is tight. They present an efficient algorithm leading to a polynomial time estimator for q=1 with risk O((log p/log log p)^(1/3)), improving the O(log p) bound in the prior work. The listing does not specify empirical datasets or computational benchmarks beyond the theoretical risk bounds.\n\nResearchers working on high-dimensional statistical estimation, specifically nearest neighbor methods and ℓq-constrained models, may find the theoretical improvements relevant. Those not focused on minimax risk bounds for projected estimators may find the listing less directly applicable.",
+      "abstract": "We prove a sharp worst-case risk bound of projected nearest neighbor (PNN) estimators by Zhang 2013 [24] in the Gaussian sequence model over $\\ell_q$-hulls $0<q\\leq1$. For $p$ constraints, we show that the PNN risk is bounded by $O_q((\\log p/\\log\\log p)^{(2-q)/(4-q)})$, improving the bound of $O_q((\\log p)^{1-q/2})$ in [24]. In particular, when $q=1$, the bound becomes $O((\\log p/\\log\\log p)^{1/3})$. We give lower bound construction to show this bound is tight. In addition, we present an efficient algorithm to select the projection achieving this bound, which leading to a polynomial time estimator for $q=1$ with risk $O((\\log p/\\log\\log p)^{1/3})$, improving the $O(\\log p)$ bound in [24]. This has represented the best-known worst-case risk bound for arbitrary designs with $\\ell_1$-constraint.",
+      "takeaways": [
+        "The object is the projected nearest neighbor estimator under ℓq-hull constraints in a Gaussian sequence model.",
+        "The visible limit is the restriction to the Gaussian sequence model and ℓq-hulls with 0<q≤1, as stated in the abstract.",
+        "The artifact status is theoretical; no code or empirical dataset is declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report a precise mathematical limit on the error of a specific statistical prediction method, showing it is smaller than previously known limits.",
+        "brief": "The authors claim to find the exact worst-case error limit for a statistical method called projected nearest neighbor, which predicts values based on similar data points. They show this error limit is smaller than what was previously known for a specific type of data structure.\n\nThey state that for a specific case (q=1), the error limit is O((log p/log log p)^(1/3)) and prove this limit cannot be improved further. They also describe a fast computer algorithm to achieve this limit, which is faster than previous methods. The listing does not mention any real-world data tests or computer speed benchmarks.\n\nPeople studying the mathematical theory of statistical prediction methods, especially those dealing with high-dimensional data, may find this useful. People not interested in the specific mathematical theory of these estimators may find it less relevant.",
+        "takeaways": [
+          "The subject is a statistical prediction method that uses constraints to limit the space of possible answers.",
+          "The limitation is that the proof only applies to a specific mathematical model of data (Gaussian sequence) and a specific type of constraint.",
+          "The output is a mathematical proof and an algorithm description; no software code or data files are provided in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the lower bound construction and the polynomial time algorithm details in the full PDF to confirm the tightness claim.",
+        "Check the specific assumptions of the Gaussian sequence model in the PDF to determine applicability to non-Gaussian or non-sequence data."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.45530"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    },
+    {
+      "id": "2612.45780",
+      "arxivId": "2612.45780",
+      "url": "https://arxiv.org/abs/2612.45780",
+      "topic": "Health",
+      "reported": "The authors report that SALF consistently achieves superior overall performance over six representative baselines across both cold-start tasks on two human PPI datasets.",
+      "metrics": [],
+      "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+      "authors": "Wenbo Zhang, Qingxu Xian",
+      "takeaway": "The paper claims to develop a Similarity-Aware Association Learning Framework (SALF) that explicitly models similarities between unseen and known proteins to improve cold-start protein-protein interaction prediction.",
+      "brief": "The authors propose SALF, a framework using a graph neural network encoder and a similarity-guided association retrieval module to model cross-protein relationships for cold-start PPI prediction.\n\nThey report superior overall performance over six representative baselines on two human PPI datasets, though specific quantitative metrics are not provided in the abstract.\n\nResearchers working on protein interaction prediction or cold-start graph learning may find the explicit similarity modeling approach relevant to their methods.",
+      "abstract": "Cold-start protein--protein interaction (PPI) prediction supports functional characterization of newly discovered proteins and the investigation of host--pathogen mechanisms. The central difficulty is to model similarities between unseen and known proteins, yet existing methods capture these cross-protein relationships only implicitly and therefore fail to fully exploit potentially transferable association information when PPI records are sparse or absent. To address this issue, we develop a Similarity-Aware Association Learning Framework (SALF) with two complementary designs: (1) a graph neural network encoder learns complementary protein representations by adaptively aggregating multimodal knowledge graphs; (2) a similarity-guided association retrieval module identifies related training proteins from their shared biomedical neighbors and conditionally incorporates the available interaction evidence into the neural prediction. These designs explicitly model similarities between unseen and known proteins and exploit latent association information beyond sparse or unavailable PPI neighborhoods. Experiments on two human PPI datasets show that SALF consistently achieves superior overall performance over six representative baselines across both cold-start tasks.",
+      "takeaways": [
+        "The object is a framework for cold-start protein-protein interaction prediction that explicitly models similarities between unseen and known proteins.",
+        "A visible limit is the lack of specific quantitative performance numbers in the abstract, only a claim of superior overall performance.",
+        "The artifact status is not established in the listing, as no code repository or implementation details are provided."
+      ],
+      "plain": {
+        "reported": "The authors state that their method performs better than six other standard methods on two datasets of human protein interactions, specifically for predicting interactions of new proteins with no prior data.",
+        "brief": "The authors created a new computer model called SALF to help predict how proteins interact, especially for new proteins that have no recorded interactions yet. The model uses a technique that looks at similarities between new and known proteins to make better predictions.\n\nThey say their model works better than six other existing models on two specific datasets of human protein interactions. However, the abstract does not list the exact scores or percentages of improvement, only that it is \"superior overall.\"\n\nScientists who study how proteins work together or who build computer models for biology might find this useful. It addresses a specific problem where data is missing for new proteins.",
+        "takeaways": [
+          "The main thing being studied is a new method for predicting protein interactions when data is missing for new proteins.",
+          "A clear limitation is that the abstract does not show the actual numbers or scores, only a general statement that it is better than others.",
+          "It is not known from this listing whether the code or data is available for others to use or check."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative metrics and baseline comparisons by reading the full PDF.",
+        "Check if the authors have released code or data for the SALF framework to assess reproducibility."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-30",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.45780"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T00:05:42.808Z"
+      }
+    }
+  ]
+}
