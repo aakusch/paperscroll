@@ -1,0 +1,665 @@
+{
+  "date": "2026-12-31",
+  "label": "Thu, Dec 31",
+  "minutes": 10,
+  "poolSize": 149,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2026-12-31T20:37:40.044Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.47164",
+      "arxivId": "2612.47164",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "topic": "AI",
+      "reported": "The authors report that their 9B model achieves 93.1% success on RoboMME after 401 H200 GPU-hours of training.",
+      "metrics": [
+        "93.1% success on RoboMME",
+        "33.8 on the Mind2Act World Clean validation split",
+        "71.5% success on LIBERO-PRO"
+      ],
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim, Tongmin Kim, Jin Hyeon Kim, Junsu Kim, Kyochul Jang, Junhyeok Choi, Hyunkoo Lee, Seungryong Kim, Youngjae Yu, Sunghwan Hong, Yunsung Lee",
+      "takeaway": "WoRV-0 is a compact 9B vision-language model trained in simulation to remember, reason, and act for native robot control.",
+      "brief": "The authors introduce WoRV-0, a 9B vision-language model trained on simulated demonstrations to handle robot tasks requiring memory and reasoning. They report that the model achieves 93.1% success on RoboMME and 71.5% on LIBERO-PRO using 401 H200 GPU-hours of training. The listing states that model weights, code, and data are available at a provided URL.\n\nThe strongest reported result is 93.1% success on RoboMME, measured on that specific benchmark. The authors also report a score of 33.8 on the Mind2Act World Clean validation split. The listing does not establish whether these results transfer to physical robots or other unseen environments beyond the simulated training data.\n\nResearchers working on vision-language models for robotics or simulated robot control may find the training efficiency and benchmark results relevant. Those focused on physical robot deployment without simulation access may find the simulated training approach less directly applicable.",
+      "abstract": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
+      "takeaways": [
+        "The object is a 9B vision-language model specifically trained for robot control tasks requiring memory and reasoning.",
+        "A visible limit is that the model is trained on simulated demonstrations, and the listing does not confirm performance on physical robots.",
+        "The artifact status is that the authors state model weights, code, and data are available at a provided URL."
+      ],
+      "plain": {
+        "reported": "The authors report that their 9B model achieves 93.1% success on RoboMME after 401 H200 GPU-hours of training.",
+        "brief": "The authors introduce WoRV-0, a 9B vision-language model trained on simulated demonstrations to handle robot tasks requiring memory and reasoning. They report that the model achieves 93.1% success on RoboMME and 71.5% on LIBERO-PRO using 401 H200 GPU-hours of training. The listing states that model weights, code, and data are available at a provided URL.\n\nThe strongest reported result is 93.1% success on RoboMME, measured on that specific benchmark. The authors also report a score of 33.8 on the Mind2Act World Clean validation split. The listing does not establish whether these results transfer to physical robots or other unseen environments beyond the simulated training data.\n\nResearchers working on vision-language models for robotics or simulated robot control may find the training efficiency and benchmark results relevant. Those focused on physical robot deployment without simulation access may find the simulated training approach less directly applicable.",
+        "takeaways": [
+          "The object is a 9B vision-language model specifically trained for robot control tasks requiring memory and reasoning.",
+          "A visible limit is that the model is trained on simulated demonstrations, and the listing does not confirm performance on physical robots.",
+          "The artifact status is that the authors state model weights, code, and data are available at a provided URL."
+        ]
+      },
+      "actions": [
+        "Verify the reported RoboMME and LIBERO-PRO results by checking the provided code repository and data availability.",
+        "Confirm whether the model weights are actually accessible and whether the training procedure can be reproduced with the stated GPU-hours."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/worv-ai/WoRV-0",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.47164",
+            "upvotes": 106
+          }
+        ]
+      },
+      "trend": {
+        "votes": 106,
+        "rank": 1,
+        "of": 44,
+        "perDay": 53
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 106,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.48994",
+      "arxivId": "2612.48994",
+      "url": "https://arxiv.org/abs/2612.48994",
+      "topic": "AI",
+      "reported": "The authors report that top-ranked Claude Opus 5.6 averages only 62.34/100 across three rounds of 17 frontier model-harness configurations on the OmniALE benchmark.",
+      "metrics": [
+        "62.34/100",
+        "70.5%"
+      ],
+      "title": "Omni Agents' Last Exam",
+      "authors": "Jiahao Wang, Yize Zhang, Yukai Huang, Tong Wu, Qize Yang, Jiafu Tang, Zhongmou Ji, Jiaming Wang, An Ping, Junxian Zhang, Yinlong Zhou, Siyi Xie, Bofan Hua, Yiyan Ji, Jiangtao Wu, Yuxuan Wang, Jin Xu, Dayiheng Liu, Jiaheng Liu",
+      "takeaway": "The paper introduces OmniALE, a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains where both sound and vision are essential to delivering production-ready artifacts.",
+      "brief": "The authors propose OmniALE to evaluate agents on professional audio-visual workflows, arguing that existing benchmarks fail to capture interdependent decisions and production standards. The benchmark comprises 88 tasks across 8 domains, executed in a unified GPU environment with professional media software and 24 local specialist models.\n\nThe authors report that the top-ranked configuration, Claude Opus 5.6, averages 62.34/100 across three rounds of 17 model-harness configurations. They state that 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source. The listing does not establish specific limitations of the benchmark design or the generalizability of these results beyond the tested configurations.\n\nResearchers evaluating multimodal agents on complex, production-grade media tasks may find this benchmark relevant. Those focused on isolated audio-visual question answering or software tasks without joint audio-visual necessity may find the scope less applicable.",
+      "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
+      "takeaways": [
+        "The object is a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains requiring joint audio-visual perception and tool execution.",
+        "A visible limit is that the reported results are based on three rounds of 17 frontier model-harness configurations, and the listing does not specify whether these configurations represent the current state of the art or a limited subset.",
+        "The artifact status is indicated by a declared code repository URL, but the listing does not confirm the availability or completeness of the code, data, or verifiers."
+      ],
+      "plain": {
+        "reported": "The authors report that the best-performing system, Claude Opus 5.6, scored an average of 62.34 out of 100 on their new test suite, which was run three times with 17 different combinations of models and tools.",
+        "brief": "The authors created a new test suite called OmniALE to check if AI agents can handle complex, real-world video and audio editing jobs. They argue that current tests are too simple because they don't require the AI to use both sound and sight together to finish a professional job. The new suite has 88 tasks across 8 different areas, and the AI agents work in a standard computer environment with professional editing software and 24 specialized AI models.\n\nThe authors say the best system, Claude Opus 5.6, only got an average score of 62.34 out of 100. They also note that 70.5% of the times the AI got a zero score, it was because the final file was missing or didn't pass the automatic checks. They add that the AI mostly failed because it couldn't properly see or understand the content. The summary does not say if the test suite has any flaws or if the results apply to other AI systems not tested.\n\nPeople who study how AI handles complex media editing might find this useful. People who only care about simple questions about audio or video, or basic software tasks that don't need both sound and sight, might not find it relevant.",
+        "takeaways": [
+          "The main thing being tested is a set of 88 complex video and audio editing tasks that require the AI to use both sound and sight to finish a professional job.",
+          "A clear limitation is that the results only come from testing 17 specific combinations of AI models and tools, and it is not clear if these are the best available or just a small sample.",
+          "The authors provide a link to a code repository, but the summary does not confirm if the code, data, or checking tools are actually available and complete."
+        ]
+      },
+      "actions": [
+        "Verify the availability and functionality of the code repository at https://github.com/NJU-LINK/OmniALE to confirm the benchmark's reproducibility and the implementation of the host-side verifiers.",
+        "Review the full PDF to examine the specific task definitions, the criteria for 'production-ready artifacts,' and the detailed breakdown of error sources beyond the reported 70.5% of zero scores."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/NJU-LINK/OmniALE",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.48994",
+            "upvotes": 92
+          }
+        ]
+      },
+      "trend": {
+        "votes": 92,
+        "rank": 2,
+        "of": 44,
+        "perDay": 92
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 92,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.45391",
+      "arxivId": "2612.45391",
+      "url": "https://arxiv.org/abs/2612.45391",
+      "topic": "AI",
+      "reported": "The authors report that Reelvolve improves both spatiotemporal control and video quality through evolution, with overall scores exceeding the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5.",
+      "metrics": [
+        "7.1% with MiniMax H3",
+        "6.0% with Seedance 2.5"
+      ],
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
+      "takeaway": "The paper proposes Reelvolve, a framework for recursively self-evolving code-video agents that extends code to support controlled experiments and encode evolvable production strategies.",
+      "brief": "The authors propose Reelvolve to address under-following and over-following in code-video agents by allowing the division of control between code and the video model to evolve with experience. They report that the framework improves spatiotemporal control and video quality, with overall scores exceeding the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. The listing does not specify the exact benchmark metrics used for the overall score or the specific limitations of the recursive evolution process.\n\nThe strongest reported evidence is the improvement in overall scores on the introduced CVRSI-Bench, measured against the initial agent using MiniMax H3 and Seedance 2.5. The authors state that Reelvolve preserves validated production capabilities and insights through dual inheritance of programs and knowledge. The listing does not establish whether the improvements are statistically significant or if the framework generalizes beyond the specific tasks evaluated in CVRSI-Bench.\n\nResearchers working on video generation agents, code-based scene staging, or recursive self-improvement in AI systems may find this relevant. Those not interested in the specific intersection of code execution and video model conditioning may ignore it. The paper introduces a new benchmark, CVRSI-Bench, for evaluating recursive self-improvement in this domain.",
+      "abstract": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve scene construction and video conditioning. Through dual inheritance of programs and knowledge, Reelvolve preserves both validated production capabilities and insights gained during exploration. We further introduce CVRSI-Bench to evaluate recursive self-improvement in code-video agents. Experiments show that Reelvolve improves both spatiotemporal control and video quality through evolution. Its overall score exceeds that of the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Project page: https://reelvolve.github.io/",
+      "takeaways": [
+        "The object is a framework for code-video agents that uses recursive self-evolution to adjust the control division between code and video models.",
+        "A visible limit is the lack of specified benchmark details for the 'overall score' and no mention of statistical significance or generalization tests beyond the introduced CVRSI-Bench.",
+        "The artifact status is indicated by a project page and a GitHub repository URL, but the listing does not confirm the availability of code or models."
+      ],
+      "plain": {
+        "reported": "The authors report that their system, Reelvolve, makes videos better match the timing and look of the code instructions, with overall scores 7.1% higher than the starting system when using the MiniMax H3 video model and 6.0% higher when using the Seedance 2.5 model.",
+        "brief": "The authors created a system called Reelvolve to help computer programs and video-generating AI work together better. The problem is that the video AI sometimes ignores the timing in the code or copies the rough look of a sample video too closely. Reelvolve lets the system learn from its own experiments to decide how much control the code should have over the video. The authors say this makes the videos better in terms of timing and quality, with scores 7.1% higher than the original system using one video model and 6.0% higher using another. The text does not say exactly what the 'overall score' measures or if the results are reliable across different types of tasks.\n\nThe main proof given is the higher scores on a new test set called CVRSI-Bench, compared to the starting system using two different video models. The authors say the system keeps what it has learned and can reuse tools and instructions. The text does not say if the improvements are statistically significant or if the system works well for tasks not included in the new test set.\n\nPeople who build AI systems that use code to make videos or who study how AI can improve itself might find this useful. People who do not work on video generation or code-based AI might not need it. The paper also introduces a new way to test how well these systems can improve themselves over time.",
+        "takeaways": [
+          "The thing being described is a system that uses code to direct video AI and learns to adjust how much control the code has based on past results.",
+          "A clear gap is that the text does not explain what the 'overall score' is made of or if the results hold up for other types of videos or tasks.",
+          "The text mentions a website and a code repository link, but it does not confirm that the code or the test set are actually available for download."
+        ]
+      },
+      "actions": [
+        "Verify the specific metrics and baseline comparisons in the PDF to confirm the 7.1% and 6.0% improvements.",
+        "Check the GitHub repository to confirm the availability of the Reelvolve code and CVRSI-Bench evaluation scripts."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/merrick-lei/reelvolve",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-28",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.45391",
+            "upvotes": 74
+          }
+        ]
+      },
+      "trend": {
+        "votes": 74,
+        "rank": 3,
+        "of": 44,
+        "perDay": 25
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 74,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-28"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.47620",
+      "arxivId": "2612.47620",
+      "url": "https://arxiv.org/abs/2612.47620",
+      "topic": "AI",
+      "reported": "The authors report that frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization.",
+      "metrics": [
+        "506.4 million clinical events",
+        "2.09 million stays",
+        "606 prediction and retrieval tasks"
+      ],
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "authors": "The LYNIC Project Team",
+      "takeaway": "The paper presents LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories to create unified patient representations.",
+      "brief": "The authors propose LYNIC, a self-supervised model trained on a large corpus of clinical events to learn unified patient representations. They report that these frozen representations supported various clinical applications, including patient phenotyping and risk assessment, across two hospital cohorts. The listing does not specify quantitative performance improvements or specific benchmark scores for these applications.\n\nThe strongest reported evidence is the successful application of frozen representations across 606 tasks involving 37,074 patients. The authors state that LYNIC can also serve as a clinical search engine for identifying similar trajectories. No specific limitations regarding model bias, data privacy, or generalizability beyond the two cohorts are detailed in the abstract.\n\nResearchers working on clinical data integration or patient representation learning may find this relevant. Those seeking specific quantitative benchmarks for individual clinical tasks or code availability should note that the listing does not provide these details.",
+      "abstract": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the generalizability of these patient representations, we evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts. Frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization. Beyond clinical prediction, we demonstrate the potential of LYNIC as a clinical search engine for identifying patients with similar clinical trajectories and retrieving candidate cohorts based on free-text eligibility criteria. By learning transferable patient representations from longitudinal clinical records, LYNIC provides a foundation for advancing clinical prediction and data-driven medical research.",
+      "takeaways": [
+        "The object is a self-supervised medical world model designed to learn dynamics from heterogeneous inpatient clinical data.",
+        "A visible limit is that the abstract reports broad application support but does not list specific quantitative performance metrics for individual clinical tasks.",
+        "The artifact status is unclear as no code repository or dataset link is provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their model's fixed internal data summaries helped with many medical tasks, such as identifying patient types and predicting health risks, during and after hospital stays.",
+        "brief": "The authors created a computer model called LYNIC that learns from a huge amount of hospital data to create a single, unified summary of each patient's health journey. They say this summary worked well for many different medical tasks, like predicting outcomes or finding similar patients, using data from two hospitals. The summary does not say how much better the model was compared to other methods, using specific numbers.\n\nThe main proof they give is that the model's summaries were useful for 606 different medical tasks involving about 37,000 patients. They also say the model can act like a search engine to find patients with similar health histories. The summary does not mention any problems with the model, such as unfairness or privacy issues, or if it works well in other hospitals.\n\nPeople who study how to combine different types of medical data or how to create computer summaries of patient health might find this useful. People who want to see specific test scores or download the computer code should know that this summary does not include that information.",
+        "takeaways": [
+          "The thing being described is a computer program that learns from hospital records to understand how a patient's health changes over time.",
+          "A clear weakness is that the summary says the model worked for many tasks but does not give specific numbers showing how well it worked for each task.",
+          "It is not clear if the computer code or data can be downloaded because the summary does not provide a link."
+        ]
+      },
+      "actions": [
+        "Verify the specific quantitative performance metrics for the 606 tasks by reading the full PDF.",
+        "Check the paper's supplementary materials or repository for code and data availability details."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.47620",
+            "upvotes": 65
+          }
+        ]
+      },
+      "trend": {
+        "votes": 65,
+        "rank": 4,
+        "of": 44,
+        "perDay": 65
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 65,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.47206",
+      "arxivId": "2612.47206",
+      "url": "https://arxiv.org/abs/2612.47206",
+      "topic": "Security",
+      "reported": "The authors report that protecting 66 and 136 weights stops AttentionBreaker on the 8B and 3B models.",
+      "metrics": [
+        "protecting 66 and 136 weights stops AttentionBreaker",
+        "5,589 and 5,295 weights stop SilentStriker",
+        "2,238 and 4,226 weights stop TFL"
+      ],
+      "title": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+      "authors": "Zhen Gao, Kexin Liang, Anees Ullah, Javier Conde, Shanshan Liu, Fabrizio Lombardi, Pedro Reviriego",
+      "takeaway": "CAM-Shield is a hardware primitive that stores critical weight addresses and values in a Content Addressable Memory to neutralize stealthy bit-flip attacks before they reach computing units.",
+      "brief": "The authors propose CAM-Shield, a hardware primitive that stores the addresses and correct values of critical weights in a small Content Addressable Memory (CAM) and restores them in parallel with the memory read, so that flipped weights are neutralized before they reach the computing units.\n\nThe authors evaluated CAM-Shield on Llama-3.1-8B-Instruct, Llama-3.2-3B-Instruct, and Llama-3.2-1B-Instruct under three state-of-the-art BFAs: AttentionBreaker, SilentStriker, and TFL. They report that each evaluated attack saturates under the tested configuration, with specific weight counts required to stop each attack on the respective models. The listing does not establish whether the protection generalizes to other model architectures or attack variants beyond the three profiled.\n\nResearchers working on hardware security for large language models or FPGA-based inference accelerators should open this paper to examine the CAM implementation details and attack saturation results. Those focused on software-only defenses or non-FPGA hardware may ignore it, as the solution is tightly coupled to specific FPGA resources and a limited set of evaluated models.",
+      "abstract": "Bit-Flip Attacks (BFAs) exploit hardware vulnerabilities such as RowHammer to change a small number of model weights in memory, and recent attacks to Large Language Models (LLMs) need only a few to a few tens of flips to degrade the model or to control its answers. Protecting the full model memory with Error Correction Codes is expensive, while the set of bits that an attacker can actually use is very small. This paper proposes CAM-Shield, a hardware primitive that stores the addresses and correct values of the critical weights in a small Content Addressable Memory (CAM) and restores them in parallel with the memory read, so that flipped weights are neutralized before they reach the computing units. We evaluate CAM-Shield on Llama-3.1-8B-Instruct, Llama-3.2-3B-Instruct, and Llama-3.2-1B-Instruct under three state-of-the-art BFAs: AttentionBreaker, SilentStriker, and TFL. By iterating each attack with incremental protection and mapping its selected bits to distinct weights, we find that each evaluated attack saturates under the tested configuration: protecting 66 and 136 weights stops AttentionBreaker on the 8B and 3B models, 5,589 and 5,295 weights stop SilentStriker, and 2,238 and 4,226 weights stop TFL on the 1B and 3B models. Each of these sets fits individually in an 8,192-entry CAM (the sum of the three profiled 3B weight-set sizes is 9,657 entries) that needs at most 2,262 LUTs and 20 BRAM tiles (0.51% and 2.98% of one SLR of an Alveo U280 FPGA), meets timing at 250 MHz, and has an estimated dynamic power of 0.157 W, showing that selective protection of the critical weights is a feasible and low-overhead defense for LLMs.",
+      "takeaways": [
+        "The object is a hardware primitive (CAM-Shield) that uses a Content Addressable Memory to protect a small subset of critical LLM weights from bit-flip attacks.",
+        "A visible limit is that the evaluation is restricted to three specific Llama models and three specific bit-flip attacks, with no evidence provided for generalization to other architectures or attack types.",
+        "The artifact status is not established in the listing; no code, dataset, or repository URL is declared or mentioned."
+      ],
+      "plain": {
+        "reported": "The authors report that protecting 66 and 136 weights stops AttentionBreaker on the 8B and 3B models.",
+        "brief": "The authors propose CAM-Shield, a hardware component that keeps a list of important model settings and their correct values in a special type of memory (Content Addressable Memory). This component checks and fixes these settings at the same time the computer reads them from main memory, so that any tampered settings are corrected before they are used for calculations.\n\nThe authors tested CAM-Shield on three specific versions of the Llama language model (8B, 3B, and 1B parameters) against three known types of hardware tampering attacks (AttentionBreaker, SilentStriker, and TFL). They report that for each attack, there is a specific number of important settings that, when protected, completely stops the attack from working on the tested models. The listing does not say whether this protection works for other language models or other types of hardware tampering attacks.\n\nPeople who study how to keep hardware-based language models safe from physical tampering, or who build these models on FPGA chips, should open this paper to see how the special memory component is built and how it stops the attacks. People who only care about software-based security or who use different types of hardware chips may ignore it, because the solution is designed for specific FPGA chips and was only tested on a few specific language models.",
+        "takeaways": [
+          "The object is a hardware component (CAM-Shield) that uses a special memory to protect a small number of important language model settings from hardware tampering.",
+          "A visible limit is that the testing was only done on three specific Llama models and three specific hardware tampering attacks, with no evidence that it works for other models or attacks.",
+          "The artifact status is not established in the listing; no code, dataset, or website link is declared or mentioned."
+        ]
+      },
+      "actions": [
+        "Verify the CAM implementation details and resource utilization claims by reading the full PDF, as the abstract only provides high-level FPGA metrics.",
+        "Check whether the authors have released code or a dataset for the attack saturation experiments, since the listing declares no code and provides no repository URL."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.AI"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-31",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.47206"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-31"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.47228",
+      "arxivId": "2612.47228",
+      "url": "https://arxiv.org/abs/2612.47228",
+      "topic": "Physics",
+      "reported": "The authors report proving the Spin-Geometry Theorem, which states that between δ-classical open ends, proto-probabilities are parameterised by network-generated angles satisfying every constraint of 3D Euclidean geometry, and their rule reduces to the Born rule.",
+      "metrics": [],
+      "title": "The Spin-Geometry Theorem and a possibility for subquantum physics",
+      "authors": "Nathan Cohen, Luis C. Barbado, Esteban Castro-Ruiz, \\v{C}aslav Brukner",
+      "takeaway": "The paper claims to prove that a single combinatorial structure with an intrinsic rational proto-probability rule emerges from bare relational logic, reducing to the Born rule under specific conditions.",
+      "brief": "The authors argue that Penrose's spin-networks, built from bare relational logic without presupposing specific physical instantiations, determine a single combinatorial structure carrying an intrinsic rational proto-probability rule. They prove that for the simplest operation, between δ-classical open ends, these proto-probabilities are parameterised by network-generated angles satisfying every constraint of 3D Euclidean geometry, and their rule reduces to the Born rule. The listing does not establish experimental validation or specific numerical benchmarks for this theoretical framework.\n\nThe strongest reported result is the proof of the Spin-Geometry Theorem, which shows that Euclidean geometry and quantum probabilities emerge together from a common discrete foundation. The authors state that their proof is self-contained and purely combinatorial. The listing does not specify the scope of the 'simplest operation' or provide empirical data to test the subquantum regime.\n\nResearchers interested in foundational quantum mechanics, discrete geometry, or subquantum theories may find this relevant. Those seeking experimental physics results or standard quantum information applications may find the listing insufficient for their needs.",
+      "abstract": "In quantum mechanics, the Born rule assigns probabilities as functions of parameters relating preparation and measurement. These real-valued parameters presuppose classical reference structures of effectively unbounded precision, e.g. two sharp directions in space. This idealisation loses its operational footing when the resources needed to define such structures are finite. We argue that Penrose's spin-networks are a natural framework for this regime. Departing from his construction, we build them from the bare logic of relations, presupposing no specific physical instantiation (such as spin), spacetime, Hilbert spaces, or continua. We prove that this determines a single combinatorial structure carrying an intrinsic rational \"proto-probability\" rule, well defined even where determining probabilities from relative frequencies in a fixed \"classical context\" breaks down. Here, \"system\" and \"context\" are not independently defined: each operation modifies the network and may change the proto-probabilities between trials. Following Moussouris and Penrose, we introduce $\\delta$-classicality of a network's open ends, singling out the regime where proto-probabilities are stable under repetition. Only there do repeated experiments and the system-context separation acquire their usual operational meaning. For the simplest operation, we prove the Spin-Geometry Theorem: between $\\delta$-classical open ends, the proto-probabilities are parameterised by network-generated angles satisfying every constraint of 3D Euclidean geometry, and their rule reduces to the Born rule. Our proof is self-contained and purely combinatorial. Euclidean geometry and quantum probabilities thus emerge together from a common discrete foundation, suggesting that standard quantum mechanics could be the infinite-resource limit of a more primitive theory. We thereby take a first step towards the regime we call subquantum.",
+      "takeaways": [
+        "The object is a purely combinatorial proof linking discrete spin-networks to Euclidean geometry and the Born rule.",
+        "A visible limit is the restriction to the 'simplest operation' and the requirement of δ-classicality for operational meaning.",
+        "The artifact status is theoretical, with no code or experimental data provided in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report proving a theorem called the Spin-Geometry Theorem, which shows that in a specific stable regime, the probabilities calculated by their new method match the standard quantum probability rule and follow the rules of three-dimensional flat space.",
+        "brief": "The authors suggest that a new type of mathematical structure, based on simple relationships rather than physical assumptions, can define a basic probability rule. They prove that in a specific stable condition, this rule matches the standard quantum probability rule and follows the geometry of flat three-dimensional space. The listing does not provide experimental tests or specific numerical results for this theory.\n\nThe main result is a proof showing that standard geometry and quantum probabilities can both come from the same discrete mathematical foundation. The authors say their proof is complete and uses only combinatorial logic. The listing does not explain exactly what the 'simplest operation' is or provide data to test this new subquantum idea.\n\nPeople studying the foundations of quantum mechanics or discrete mathematics might find this useful. People looking for experimental physics results or practical quantum computing applications might not find enough information in this listing.",
+        "takeaways": [
+          "The work is a mathematical proof connecting discrete networks to standard geometry and quantum probability rules.",
+          "A limitation is that the proof only covers the simplest type of operation and requires a specific stability condition.",
+          "The work is purely theoretical, with no computer code or experimental data mentioned in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the definition of δ-classicality and the scope of the 'simplest operation' in the full PDF.",
+        "Check the self-contained combinatorial proof for assumptions about the underlying relational logic."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "gr-qc",
+        "hep-th",
+        "math-ph",
+        "math.MP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-31",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.47228"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-31"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.47244",
+      "arxivId": "2612.47244",
+      "url": "https://arxiv.org/abs/2612.47244",
+      "topic": "Econ",
+      "reported": "The authors report identifying a critical threshold of formality before or after which the slope of the New Keynesian Phillips Curve flattens or steepens, based on their analytical characterization of the model.",
+      "metrics": [],
+      "title": "Monetary Policy and Informal Labor Markets",
+      "authors": "Satadru Das, Chetan Ghate, Subhadeep Halder, Debojyoti Mazumder, Sreerupa Sengupta, Satyarth Singh",
+      "takeaway": "The paper claims to build a medium-scale NK-DSGE model with segmented labor markets to characterize how high self-employment and public employment jointly affect monetary policy transmission in emerging markets.",
+      "brief": "The authors construct a New Keynesian Dynamic Stochastic General Equilibrium model featuring dual labor markets with search frictions. They derive the Phillips Curve and identify a formality threshold that changes its slope.\n\nThe strongest reported result is the analytical identification of this threshold. The listing does not provide quantitative calibration results, specific Indian data points, or empirical validation metrics. It is unclear if the model's predictions match actual Indian monetary policy outcomes.\n\nResearchers modeling labor market heterogeneity in emerging economies may find the structural framework relevant. Those seeking empirical estimates of Indian policy transmission without a theoretical model may find the listing insufficient.",
+      "abstract": "Emerging market and developing economy labor markets are characterized by two salient yet ignored features: high self-employment in informal employment shares, and large public employment shares in formal employment. How do these features \\textit{jointly interact} to affect monetary policy transmission (MPT)? Incorporating both features, we build a medium-scale NK-DSGE model with segmented (dual) labor markets and search and matching frictions. We derive the New Keynesian Phillips Curve (NKPC) and characterize analytically how its slope changes with the degree of formality in the economy. We identify a critical threshold of formality before/after which the slope of the NKPC flattens/steepens. We calibrate the model to India and identify the mechanism behind how MPT can be unbundled and works through both formal and informal labor markets in the presence of public employment and self-employment. Our analysis highlights new mechanisms behind the transmission of monetary policy in the presence of heterogeneous labor markets in EMDEs like India.",
+      "takeaways": [
+        "The object is a theoretical NK-DSGE model incorporating informal self-employment and formal public employment.",
+        "A visible limit is the absence of reported quantitative calibration values or empirical fit statistics in the abstract.",
+        "The artifact status is unknown; no code or data repository is declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors state they found a specific level of formal employment where the relationship between inflation and economic activity changes, using their mathematical model.",
+        "brief": "The authors created a complex economic computer model that separates workers into informal self-employed groups and formal public sector groups. They used math to find a tipping point where the economy's reaction to interest rates changes.\n\nThe main result is this mathematical tipping point. The summary does not show actual numbers from Indian data or prove the model matches real-world events. It is not known if the model accurately predicts what happened in India.\n\nPeople studying how money policy works in developing countries with many informal workers might find this useful. People who just want to see real data on Indian inflation might not find enough information here.",
+        "takeaways": [
+          "The main thing is a theoretical computer model of the economy with different types of workers.",
+          "A clear weakness is that the summary does not show any real numbers or test results.",
+          "It is not known if the authors shared their computer code or data files."
+        ]
+      },
+      "actions": [
+        "Verify the specific calibration parameters and data sources used for India in the full PDF.",
+        "Check the supplementary materials for the analytical derivation of the Phillips Curve slope threshold."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.GN",
+        "q-fin.EC"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-31",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.47244"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-31"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.47287",
+      "arxivId": "2612.47287",
+      "url": "https://arxiv.org/abs/2612.47287",
+      "topic": "Stats",
+      "reported": "The authors report that in simulations, their proposed interval keeps its level at nearly oracle length for a small working model, whereas coverage of the matching-adjusted interval falls as trials grow.",
+      "metrics": [],
+      "title": "Sharp Bounds and Inference for Treatment Effects in a Population Known Only Through Aggregate Data",
+      "authors": "Xin Luo, Margaret Gamalo",
+      "takeaway": "The paper claims to provide sharp bounds and uniformly valid inference for treatment effects transported from individual participant data to a population known only through aggregate data.",
+      "brief": "The authors propose a method for indirect treatment comparisons where the target population is known only through aggregate data. They derive bounds using convex programs and efficient influence functions for a prespecified working model.\n\nThe strongest reported result is from simulations, where their interval maintains coverage at nearly oracle length for a small working model. The listing does not establish specific numerical error rates or real-world dataset performance, and the method relies on convex restrictions on the density ratio.\n\nResearchers working on causal inference with aggregate data or partial identification may find the geometric bounds and influence function derivation relevant. Those requiring individual-level target data or non-convex restrictions should note the method's specific assumptions.",
+      "abstract": "We consider indirect treatment comparisons that carry an effect from a trial with individual participant data to a population known only through aggregate data. They do not determine the target's joint covariate distribution, so the transported effect is only partially identified. Under any convex restriction on the target-to-source density ratio the bounds solve a small convex program, and restrictions on its dispersion and on its smoothness belong to one family. Under a floor on the effective sample size, the identified interval is a chord of a convex body between a concentration ellipsoid of the source and the convex hull of its support. It lies within a regression estimate plus or minus the root of the divergence the data leave unexplained times the standard deviation of the non-linear part of the conditional effect. The geometry gives the floor at which a conclusion fails and the value of a further summary, such as a published control-arm response. We derive the efficient influence function of each endpoint and, for a prespecified working model, a uniformly valid confidence interval. In simulations it keeps its level at nearly oracle length for a small working model, whereas coverage of the matching-adjusted interval falls as trials grow.",
+      "takeaways": [
+        "The object is a statistical inference framework for partially identified treatment effects using aggregate target data.",
+        "A visible limit is the reliance on convex restrictions for the target-to-source density ratio and a floor on effective sample size.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that in computer simulations, their statistical interval keeps its accuracy level close to the best possible length for a simple model, while the accuracy of a standard matching method drops as the number of trials increases.",
+        "brief": "The authors propose a way to estimate the effect of a treatment when you only have summary numbers for the target group, not individual records. They use mathematical geometry to find the possible range of effects and create confidence intervals.\n\nThe best result they show comes from simulations, where their method stays accurate for a simple model. The listing does not give specific numbers for how wrong the estimates might be in real life, and the method assumes certain smoothness conditions about the data.\n\nPeople studying how to compare medical treatments using only summary data might find this useful. People who have individual patient records for both groups or who cannot assume smooth data relationships should note these specific assumptions.",
+        "takeaways": [
+          "The object is a statistical tool for estimating treatment effects when only group summaries are available.",
+          "A visible limit is the need to assume the relationship between the two groups is smooth and bounded in a specific mathematical way.",
+          "The artifact status is unknown because the listing does not mention any available code or data files."
+        ]
+      },
+      "actions": [
+        "Verify the simulation setup and 'oracle length' definition in the PDF to confirm the baseline comparison.",
+        "Check the PDF for the specific convex restrictions assumed on the density ratio to assess applicability to your data."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "stat.ME"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-31",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.47287"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-31"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.47321",
+      "arxivId": "2612.47321",
+      "url": "https://arxiv.org/abs/2612.47321",
+      "topic": "Health",
+      "reported": "The authors report that experiments with synthetic trajectories show accurate recovery of the main parameters, reduced uncertainty with additional trajectories, and robustness to MCMC tuning and prior choices.",
+      "metrics": [],
+      "title": "Bridging scales to learn cell-cell adhesion from partial trajectory data",
+      "authors": "Jose A. Carrillo, Gissell Estrada-Rodriguez, Susana N. Gomes",
+      "takeaway": "The paper claims to develop a Bayesian framework that infers cell-cell adhesion parameters from partial cell trajectories by linking microscopic stochastic dynamics with macroscopic population densities.",
+      "brief": "The authors propose a Bayesian method to estimate adhesion strengths, repulsion radii, and nonlinear diffusion coefficients from partial cell trajectory data. They link microscopic stochastic dynamics to macroscopic population densities to create a likelihood function for parameter estimation.\n\nValidation on synthetic trajectories indicates accurate recovery of main parameters and reduced uncertainty as more trajectories are added. The method was tested on one population and then on two interacting populations across four distinct dynamical regimes. The listing does not specify performance on experimental cell-trajectory data, only that the framework provides a basis for such inference.\n\nResearchers working on cell migration modeling or Bayesian inference for biological dynamics may find the framework relevant. Those requiring validated results on experimental data rather than synthetic benchmarks should note the current evidence is limited to synthetic trajectories.",
+      "abstract": "Cell-cell adhesion drives collective behaviors such as segregation, mixing, and invasion, but the underlying interaction parameters are not directly observable. We develop a Bayesian framework that infers these parameters from partial cell trajectories by linking microscopic stochastic dynamics with macroscopic population densities. The resulting likelihood enables estimation of adhesion strengths, repulsion radii, and nonlinear diffusion coefficients, with uncertainty quantified through preconditioned Crank-Nicolson MCMC sampling. We validate the method for one population and then estimate six parameters for two interacting populations across four distinct dynamical regimes. Experiments with synthetic trajectories show accurate recovery of the main parameters, reduced uncertainty with additional trajectories, and robustness to MCMC tuning and prior choices. The framework provides a basis for inferring quantitative interaction laws from experimental cell-trajectory data.",
+      "takeaways": [
+        "The object is a Bayesian inference framework for cell-cell adhesion parameters using partial trajectory data.",
+        "A visible limit is that validation relies on synthetic trajectories, with no reported metrics on experimental cell data.",
+        "The artifact status is not established in the listing, as no code or repository is declared."
+      ],
+      "plain": {
+        "reported": "The authors report that experiments with synthetic trajectories show accurate recovery of the main parameters, reduced uncertainty with additional trajectories, and robustness to MCMC tuning and prior choices.",
+        "brief": "The authors propose a statistical method to estimate how cells stick to each other and how they move, using incomplete video data of cell movements. They connect the random movement of individual cells to the overall density of the cell group to create a way to calculate the most likely values for these physical properties.\n\nTests using computer-generated cell movements show that the method correctly finds the main values and becomes more certain as more data is added. The method was tested on one group of cells and then on two groups interacting in four different movement patterns. The listing does not say how well it works on real lab data, only that it could be used for that purpose.\n\nScientists studying how cells move in groups or using statistical methods to analyze biological data might find this useful. People who need proof that the method works on real lab data should note that the current evidence only comes from computer simulations.",
+        "takeaways": [
+          "The tool is a statistical method for figuring out cell interaction rules from partial movement data.",
+          "A clear limitation is that the tests used computer-generated data, not real lab experiments.",
+          "It is not stated in the listing whether the code is available for download or use."
+        ]
+      },
+      "actions": [
+        "Verify the PDF to confirm whether the 'four distinct dynamical regimes' are defined and how the synthetic data generation was configured.",
+        "Check the PDF for any supplementary material or code availability statements not included in the abstract."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM",
+        "math.AP",
+        "math.DS"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-31",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.47321"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-31"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    },
+    {
+      "id": "2612.47462",
+      "arxivId": "2612.47462",
+      "url": "https://arxiv.org/abs/2612.47462",
+      "topic": "Engineering",
+      "reported": "The authors report that their proposed method attains up to 1.32 times the effective sum rate of greedy selection with compressed uploads and about 1.5 times that of a local association design, measured via simulation.",
+      "metrics": [
+        "up to 1.32 times the effective sum rate",
+        "about 1.5 times that of a local association design"
+      ],
+      "title": "Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks",
+      "authors": "Seunghun Lee, Jaebum Park, Hyuncheol Park, Robert W. Heath Jr",
+      "takeaway": "The paper proposes a distributed beam configuration method where base stations use graph neural networks to nominate beam pairs, which a central processor resolves to improve effective sum rate in cell-free MIMO networks.",
+      "brief": "The authors propose a distributed beam configuration method for cell-free MIMO networks with hybrid beamforming. Each base station runs a graph neural network on its own channels to nominate beam pairs to a central processor, which resolves conflicts. The base stations then refine selected pairs using a local swap search with interference information returned by the central processor.\n\nThe authors report simulation results showing the method attains up to 1.32 times the effective sum rate of greedy selection with compressed uploads and about 1.5 times that of a local association design. The evaluation uses an effective sum rate metric that accounts for pilots, exchanged bits, and latency against the coherence block. The listing does not specify the simulation parameters, network topologies, or hardware assumptions used to generate these results.\n\nResearchers working on distributed optimization for large-scale MIMO systems or graph neural networks in wireless communications may find this relevant. Those focused on centralized processing architectures or different network topologies may find the specific distributed GNN approach less applicable.",
+      "abstract": "Cell-free MIMO networks with hybrid beamforming must decide jointly which base stations (BSs) serve each user equipment (UE) and which analog beams carry each stream. A central processor can make this decision with the channels of all BSs. Collecting these channels, however, takes a growing share of each coherence block as the network grows. Decisions taken at each BS alone avoid this cost but ignore the interference caused to the UEs of other BSs. In this paper, we propose a distributed beam configuration method in which each BS runs a graph neural network (GNN) on its own channels and nominates beam pairs to the central processor. The central processor resolves the conflicts between the BSs. The BSs then refine the selected pairs by a local swap search with the interference information returned by the central processor. We evaluate all methods by an effective sum rate that charges the pilots, the exchanged bits, and the latency of each exchange against the coherence block. Simulation results show that the proposed method attains up to 1.32 times the effective sum rate of greedy selection with compressed uploads and about 1.5 times that of a local association design. A single trained model serves networks of different sizes and with different BS hardware without retraining.",
+      "takeaways": [
+        "The method uses a distributed GNN approach where each base station processes local channel information to nominate beam pairs, reducing the need for central channel collection.",
+        "The reported performance gains are based on simulation results with an effective sum rate metric that includes overhead costs, but the specific simulation setup and assumptions are not detailed in the listing.",
+        "The listing does not indicate whether code or datasets are available, and the generalizability of the single trained model across different network sizes and hardware is claimed but not verified in the provided text."
+      ],
+      "plain": {
+        "reported": "The authors report that their proposed method achieves up to 1.32 times the effective data rate of a simple greedy selection method with compressed data uploads, and about 1.5 times that of a local association design, based on computer simulations.",
+        "brief": "The authors propose a way to configure beams in cell-free MIMO networks, which are wireless systems where many base stations serve users without clear cell boundaries. Instead of a central computer collecting all channel information (which is slow), each base station uses a graph neural network (a type of AI model) to suggest which beams to use. A central processor then resolves any conflicts between these suggestions. The base stations then fine-tune their choices using information about interference from other base stations.\n\nThe authors show in simulations that their method achieves up to 1.32 times the effective data rate of a simpler greedy method and about 1.5 times that of a local association design. The effective data rate accounts for the time and data used for communication overhead. However, the listing does not provide details about the specific simulation conditions, such as network size or hardware used.\n\nEngineers and researchers working on large-scale wireless networks or AI-based optimization for communications may find this useful. Those focused on different network architectures or who require detailed simulation parameters may need to consult the full paper.",
+        "takeaways": [
+          "The method uses a distributed AI approach where each base station makes local decisions, reducing the burden on a central processor.",
+          "The performance improvements are based on simulations that include overhead costs, but the specific simulation details are not provided in the listing.",
+          "It is unclear if code or data is available, and the claim that one model works for different network sizes is not verified in the provided text."
+        ]
+      },
+      "actions": [
+        "Verify the simulation setup, including network size, number of base stations, and hardware assumptions, by reviewing the full PDF to assess the robustness of the reported performance gains.",
+        "Check if the authors provide code or datasets to reproduce the results, as the listing does not declare code availability."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP"
+      ],
+      "listing": {
+        "listedOn": "2026-12-31",
+        "publishedOn": "2026-12-31",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.47462"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-31"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2026-12-31T20:37:40.044Z"
+      }
+    }
+  ]
+}
