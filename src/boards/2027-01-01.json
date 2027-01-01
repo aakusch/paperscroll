@@ -1,0 +1,676 @@
+{
+  "date": "2027-01-01",
+  "label": "Fri, Jan 1",
+  "minutes": 10,
+  "poolSize": 129,
+  "live": true,
+  "selection": {
+    "version": "balanced-source-v1",
+    "generatedAt": "2027-01-01T20:59:32.647Z",
+    "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+    "packetBasis": "title-and-abstract"
+  },
+  "papers": [
+    {
+      "id": "2612.51192",
+      "arxivId": "2612.51192",
+      "url": "https://arxiv.org/abs/2612.51192",
+      "topic": "AI",
+      "reported": "The authors report that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, measured in simulation and real-world Franka manipulation.",
+      "metrics": [],
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu, Yuchen Zhou, Saurabh Gupta, C. Karen Liu, Dhruv Shah, Huan Zhang, Jiayuan Mao",
+      "takeaway": "DreamOne is a test-time self-improvement framework that uses self-rewarded video dreaming to improve action prediction generalization in world-action models without additional action demonstrations.",
+      "brief": "The authors propose DreamOne, a framework that leverages video generation and understanding in unified world-action models to select successful imagined futures for test-time finetuning. They report substantial improvements in generalization to unseen tasks in simulation and real-world Franka manipulation, noting that video-only training exhibits favorable scaling behavior. The listing does not specify quantitative metrics, baseline comparisons, or the specific unseen tasks used for evaluation.\n\nThe method relies on the assumption that video correctness is easier to assess than action correctness via multimodal understanding. It claims to avoid physical interactions and additional action labels during the improvement phase. The abstract does not establish whether the selected videos are physically plausible or if the self-reward mechanism can fail on complex dynamics.\n\nResearchers working on world-action models, robotic manipulation, or test-time adaptation may find the video-only training approach relevant. Those requiring strict quantitative benchmarks or physical execution guarantees may need to verify the specific experimental setup and results in the full paper.",
+      "abstract": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+      "takeaways": [
+        "The core object is a test-time finetuning method that uses generated video rollouts to improve action models.",
+        "A visible limit is the reliance on multimodal understanding to judge video correctness, which may not guarantee physical feasibility.",
+        "The artifact status is indicated by a provided GitHub repository URL, but the listing does not confirm code completeness or availability."
+      ],
+      "plain": {
+        "reported": "The authors state that their method, DreamOne, significantly helps robots learn new tasks better while keeping their old skills, tested in computer simulations and with a real Franka robot arm.",
+        "brief": "The authors created a system called DreamOne that helps AI models learn by imagining future video scenes. The model picks the best imagined scenes to learn from, without needing new robot demonstrations or physical practice. They say this makes the robot better at new tasks in tests with simulations and a real robot arm, and that training with just video scales well. The summary does not give specific numbers, compare it to other methods, or list exactly which new tasks were tested.\n\nThe method assumes that judging if a video looks correct is easier than judging if a robot action is correct. It claims to work without physical robot movement or new action labels during the learning phase. The summary does not say if the imagined videos are physically possible or if the system can make mistakes on complex movements.\n\nPeople studying AI models for robots or how AI can improve itself during testing might find this useful. People who need exact numbers or proof that the robot moves safely in the real world should check the full paper for details.",
+        "takeaways": [
+          "The main idea is a way to improve robot AI by having it imagine and select good future video scenarios.",
+          "A potential weakness is that judging video quality might not ensure the robot can actually perform the actions safely.",
+          "A code link is provided, but the summary does not confirm if the code is complete or ready to use."
+        ]
+      },
+      "actions": [
+        "Verify the specific simulation environments and real-world task definitions in the PDF to understand the scope of 'unseen tasks'.",
+        "Check the GitHub repository for code availability and documentation to assess the reproducibility of the self-rewarded video dreaming pipeline."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/jyzhang1208/DreamOne",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2026-12-31",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.51192",
+            "upvotes": 30
+          }
+        ]
+      },
+      "trend": {
+        "votes": 30,
+        "rank": 1,
+        "of": 17,
+        "perDay": 30
+      },
+      "automation": {
+        "rank": 1,
+        "version": "balanced-source-v1",
+        "reason": "Strongest AI signal in the eligible pool",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 30,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-31"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.44359",
+      "arxivId": "2612.44359",
+      "url": "https://arxiv.org/abs/2612.44359",
+      "topic": "AI",
+      "reported": "The authors report that none of the five tested models reaches the 95% test pass rate required for near-complete reconstruction on any application.",
+      "metrics": [
+        "40 real-world applications",
+        "18,510,582 lines of code",
+        "14,302 verified executable tests"
+      ],
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "authors": "Xuanwang Zhang, Yuteng Han, Xinyu Liu, Junze Zhu, Kaiyuan Peng, Yumeng Zhang, Kunze Meng, Yanquan Chen, Mingyu Pei, Zheng Ma, Lewei Lu, Zhen Wu, Xinyu Dai",
+      "takeaway": "The paper introduces webProgramBench, an execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction.",
+      "brief": "The authors propose webProgramBench to test if coding agents can rebuild live applications without source code access. They claim this approach prevents shortcut solutions that pass visual or partial functional checks.\n\nThe strongest reported result is that none of five leading LLMs reached a 95% test pass rate on any application. The listing does not establish specific failure modes or generalization limits beyond this aggregate performance gap.\n\nResearchers evaluating autonomous software engineering capabilities may find this relevant. Those focused on partial feature implementation or visual interface cloning may find the scope mismatched.",
+      "abstract": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.",
+      "takeaways": [
+        "The object is a benchmark requiring reconstruction of 40 live applications via black-box interaction.",
+        "A visible limit is that the evaluation relies on a specific 95% pass rate threshold for near-complete reconstruction.",
+        "The artifact status is a declared GitHub repository, though the listing does not confirm its current availability or completeness."
+      ],
+      "plain": {
+        "reported": "The authors state that none of the five tested AI models achieved a 95% success rate on the tests needed to show a nearly complete rebuild of any application.",
+        "brief": "The authors created a test suite called webProgramBench to see if AI coding tools can rebuild working websites from scratch by interacting with them like a user, without seeing the underlying code. They argue this is harder than just matching screenshots or fixing small bugs.\n\nThe main result they report is that five top AI models all failed to reach a 95% success rate on the tests for any of the 40 applications. The provided summary does not explain why they failed or if the tests are biased toward certain types of software.\n\nPeople studying how well AI can build entire software systems might find this useful. People interested in AI that only fixes small parts of existing code might find this too broad.",
+        "takeaways": [
+          "The tool tests if AI can rebuild 40 real websites by interacting with them, not by reading their code.",
+          "A clear limit is that the authors use a strict 95% success rate to define a 'near-complete' rebuild.",
+          "The code is said to be on GitHub, but the summary does not prove the link works or that all data is included."
+        ]
+      },
+      "actions": [
+        "Verify the declared GitHub repository URL to confirm the benchmark code and data are accessible.",
+        "Check the full PDF to determine the specific domains covered and the exact composition of the 14,302 tests."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/NJUNLP/webProgramBench",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2026-12-29",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.44359",
+            "upvotes": 20
+          }
+        ]
+      },
+      "trend": {
+        "votes": 20,
+        "rank": 2,
+        "of": 17,
+        "perDay": 7
+      },
+      "automation": {
+        "rank": 2,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 20,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-29"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.47935",
+      "arxivId": "2612.47935",
+      "url": "https://arxiv.org/abs/2612.47935",
+      "topic": "AI",
+      "reported": "The authors report that Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score on RoboDojo, while Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score.",
+      "metrics": [
+        "80.1% success",
+        "83.5 progress score",
+        "86.9% over RoboProbe"
+      ],
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "authors": "Weifeng Lin, Xuecheng Wu, Ruiqi Yan, Chaojun Ni, Haotian Hou, Ganlong Zhao, Yuning Zhang, Yufei Liu, Hao Li, Huangxuan Lin, Xuanyao Tian, Yitao Huang, Siyuan Huang, Jianbo Liu, Xiaogang Wang, Hongsheng Li",
+      "takeaway": "The paper presents Reflex-RUA, an efficient hierarchical Robot Use Agent that uses a fast-slow mixture-of-policies and learnable wrappers to reduce VLM overhead and improve failure recovery.",
+      "brief": "The authors propose Reflex-RUA to address the high cost and latency of calling large vision-language models at every control step in robot use agents. The system pairs a fast action policy with a slow VLM branch, using a learnable wrapper to manage when the expensive model is invoked.\n\nThe strongest reported result is an 80.1% success rate and 83.5 progress score on the RoboDojo benchmark for the Turbo mode. The authors state this configuration cuts API cost by 86.9% compared to RoboProbe. The Flash mode reports a 71.5% success rate while reducing runtime by 31.6% compared to HexaShell. The listing does not specify the exact hardware or simulation environment for these benchmarks.\n\nResearchers working on hierarchical robot control or vision-language model efficiency may find the co-evolutionary training approach relevant. Those focused solely on single-step VLM accuracy without hierarchical routing may find the specific wrapper mechanisms less applicable. The paper targets a specific niche of cost-effective robot agents.",
+      "abstract": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell. Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score while cutting API cost by 69.7% and runtime by 31.6% compared to HexaShell.",
+      "takeaways": [
+        "The core object is a hierarchical agent architecture that dynamically routes tasks between a fast world-action model and a slow VLM.",
+        "A visible limit is the reliance on a specific benchmark, RoboDojo, for the primary quantitative claims, with no mention of real-world physical robot testing in the abstract.",
+        "The artifact status is unclear as no code repository or model weights are declared in the listing."
+      ],
+      "plain": {
+        "reported": "The authors report that their Turbo version of the robot controller succeeded in 80.1% of tasks and scored 83.5 on a progress metric in the RoboDojo test environment, while their Flash version succeeded in 71.5% of tasks and scored 77.6.",
+        "brief": "The authors created a robot control system called Reflex-RUA to make robots cheaper and faster to run. Instead of using an expensive, slow AI brain for every single move, it uses a cheap, fast AI for normal tasks and only calls the expensive AI when something goes wrong or is very difficult.\n\nThe best result they show is that their Turbo version succeeded in 80.1% of tasks in a specific test called RoboDojo. They claim this saves 86.9% of the money spent on AI services compared to a competitor called RoboProbe. Their Flash version is faster, saving 31.6% of the time compared to another competitor, HexaShell. The text does not say if these tests were done on real physical robots or just in a computer simulation.\n\nPeople who build robot brains or want to save money on AI costs might find this useful. People who only care about the raw intelligence of a single AI model might not find the specific routing tricks very helpful. This paper is about a specific type of efficient robot controller.",
+        "takeaways": [
+          "The main thing they built is a system that switches between a fast, cheap AI and a slow, expensive AI depending on the task difficulty.",
+          "A clear limitation is that the main numbers come from one specific test environment, RoboDojo, and the text does not confirm if it works on real physical robots.",
+          "It is not clear if the code or the trained AI models are available for download because the listing does not provide a link."
+        ]
+      },
+      "actions": [
+        "Verify the specific definitions of the 'progress score' and the exact API cost calculation methodology in the full PDF.",
+        "Check the full paper for details on the '1.56M fine-grained subtasks' dataset to assess the generalizability of the trained world-action model."
+      ],
+      "intake": "HF Daily",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.47935",
+            "upvotes": 13
+          }
+        ]
+      },
+      "trend": {
+        "votes": 13,
+        "rank": 3,
+        "of": 17,
+        "perDay": 7
+      },
+      "automation": {
+        "rank": 3,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 13,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.48314",
+      "arxivId": "2612.48314",
+      "url": "https://arxiv.org/abs/2612.48314",
+      "topic": "AI",
+      "reported": "The authors report that UniPR matches systems with dedicated generative models in semantic quality and achieves stronger synergy than existing unified models.",
+      "metrics": [],
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "authors": "Yanlin Li, Hongzhan Lin, Meng Luo, Mong-Li Lee, Wynne Hsu",
+      "takeaway": "The paper introduces UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation.",
+      "brief": "The authors propose UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. This approach aims to bridge the semantic misalignment found in unified models and the unspecified details in agentic systems.\n\nExperiments indicate that UniPR matches systems with dedicated generative models in semantic quality and achieves stronger synergy than existing unified models. The system preserves content across modalities, turns, inputs, and time using a training-free approach with one pretrained multimodal model.\n\nResearchers working on omni-modal systems or programmatic representations may find this relevant. Those not focused on multimodal generation or unified model architectures may ignore it.",
+      "abstract": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR",
+      "takeaways": [
+        "The object is a training-free system that decompiles inputs into a program and compiles it into omni-modal outputs.",
+        "The listing does not specify the exact datasets or benchmarks used for the reported semantic quality and synergy comparisons.",
+        "The artifact status is established by the provided project website and GitHub repository URL."
+      ],
+      "plain": {
+        "reported": "The authors report that their system performs as well as specialized models in meaning quality and works better together than other all-in-one models.",
+        "brief": "The authors suggest a new way to handle different types of data, like text and images, by turning them into a single computer program. This program is used for both understanding the input and creating the output, which helps keep the meaning consistent.\n\nTests show that this new method performs as well as specialized models in terms of meaning and works better than other all-in-one models. It keeps the information consistent across different types of data and different steps in the process without needing extra training.\n\nPeople studying how computers handle multiple types of data at once might be interested. People not working on these specific AI systems might not need to look at this.",
+        "takeaways": [
+          "The main thing is a system that turns inputs into a program and then turns that program into outputs without needing new training.",
+          "The text does not say exactly which tests or data were used to compare the quality and synergy.",
+          "The code and project page are available online as stated in the listing."
+        ]
+      },
+      "actions": [
+        "Verify the specific datasets and evaluation metrics used for the semantic quality and synergy claims in the full PDF.",
+        "Check the GitHub repository to confirm the availability of the code and any additional documentation regarding the training-free system."
+      ],
+      "intake": "HF Daily",
+      "github": "https://github.com/Omni-Galaxies/UniPR",
+      "tags": [
+        "cs.LG"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2026-12-30",
+        "intakes": [
+          {
+            "kind": "hf-daily",
+            "evidenceUrl": "https://huggingface.co/papers/2612.48314",
+            "upvotes": 8
+          }
+        ]
+      },
+      "trend": {
+        "votes": 8,
+        "rank": 4,
+        "of": 17,
+        "perDay": 4
+      },
+      "automation": {
+        "rank": 4,
+        "version": "balanced-source-v1",
+        "reason": "Next strongest source signal after field coverage",
+        "signals": {
+          "hfListed": true,
+          "hfVotes": 8,
+          "sourceCount": 1,
+          "publishedOn": "2026-12-30"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.49166",
+      "arxivId": "2612.49166",
+      "url": "https://arxiv.org/abs/2612.49166",
+      "topic": "Physics",
+      "reported": "The authors report that one-class SVMs using autoregressive features achieve frame-level ROC-AUCs of 0.74-0.89 on directional microphones.",
+      "metrics": [
+        "frame-level ROC-AUCs of 0.74-0.89",
+        "median of about 1-4 dB",
+        "up to 11 dB"
+      ],
+      "title": "MFAD: model-factory machine sounds for anomaly detection and identification under day-to-day drift",
+      "authors": "Takao Tomono, Kazuya Tsujimura, Hideori Tanaka",
+      "takeaway": "The authors present MFAD, a dataset and benchmark for unsupervised acoustic anomaly detection that controls for day-to-day machine drift by limiting normal and anomalous recordings to one day apart.",
+      "brief": "The authors introduce MFAD, a dataset from a model factory line with four devices recorded by multiple microphones. It includes normal and anomalous conditions with specific temporal constraints to address drift.\n\nThey report that autoregressive features yield frame-level ROC-AUCs of 0.74-0.89 for one-class SVMs. Machine tones shift by a median of 1-4 dB between days, while detectors flag 80-95% of later normal recordings. Spray-nozzle faults are not detected by the tested methods.\n\nResearchers working on acoustic anomaly detection under temporal drift may find the dataset useful. Those requiring robust detection of specific spray-nozzle faults or using quantum kernels may find the reported limitations relevant.",
+      "abstract": "Unsupervised acoustic anomaly detection is usually benchmarked on single machines recorded under conditions that may differ between normal and anomalous data. We present MFAD, a dataset of a model factory line with four devices -- a conveyor, a vacuum evaporator and two spray units -- in a soundproof room, recorded simultaneously by three directional microphones and a four-channel 360-degree microphone. MFAD contains 2730 files (390 takes per channel, 29 GB) covering normal operation, one anomalous device running alone, one anomalous device running with the others, and two simultaneous anomalies (13 pairs), for eight anomaly types, with per-file metadata and recording dates. Comparing normal recordings of the same device made on the same day and five to seven weeks apart, we find that machine tones shift by a median of about 1-4 dB and by up to 11 dB between days, against 0.1-0.8 dB within a day. We therefore provide a benchmark in which normal and anomalous recordings are at most one day apart, together with a drift control of normal recordings made weeks later. With autoregressive features, one-class SVMs reach frame-level ROC-AUCs of 0.74-0.89 on the directional microphones; a quantum fidelity kernel with the standard ZZ feature map is never significantly better than the RBF kernel. Conveyor speed faults are detected on every channel and belt-tension faults on one, but spray-nozzle faults are not, while the same detectors flag 80-95% of the windows of a normal spray-unit recording made five weeks later. Replacing the AR features by MFCCs raises the AUCs to 0.79-0.94 but makes the detectors flag that later-day normal recording on all seven channels, so feature choice trades detection against day sensitivity. For anomalies with all devices running, which were recorded on other days, we give cross-day reference results.",
+      "takeaways": [
+        "The dataset explicitly controls for day-to-day drift by restricting normal and anomalous recordings to one day apart.",
+        "Detectors fail to identify spray-nozzle faults and incorrectly flag 80-95% of normal recordings made five weeks later.",
+        "The listing does not establish whether code or the dataset is publicly available."
+      ],
+      "plain": {
+        "reported": "The authors state that a specific machine learning model using sound features achieves a detection accuracy score between 0.74 and 0.89 on certain microphones.",
+        "brief": "The authors created a new collection of sound recordings from a factory line with four machines. They recorded these sounds using several microphones in a quiet room. The collection includes sounds from normal operation and various faults, with careful attention to the timing of recordings.\n\nThey found that the sound of the machines changes slightly from day to day, with a typical change of 1 to 4 decibels. Their detection method works well for some faults but fails to detect spray nozzle problems. It also incorrectly identifies normal sounds from weeks later as faults.\n\nPeople studying how to detect machine faults using sound might find this data helpful. People who need to detect specific spray nozzle faults or are testing quantum computing methods for this task should note the reported failures.",
+        "takeaways": [
+          "The data is designed to handle changes in machine sound that happen naturally over days.",
+          "The detection method does not work for spray nozzle faults and makes many false alarms on old normal recordings.",
+          "It is not stated in the summary whether the data or code can be downloaded."
+        ]
+      },
+      "actions": [
+        "Verify the availability and access terms of the MFAD dataset in the full paper.",
+        "Check the full paper for details on the specific anomaly types and recording conditions not fully detailed in the abstract."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "quant-ph",
+        "cs.SD",
+        "physics.data-an"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2027-01-01",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.49166"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 5,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Physics signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2027-01-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.49174",
+      "arxivId": "2612.49174",
+      "url": "https://arxiv.org/abs/2612.49174",
+      "topic": "Stats",
+      "reported": "The authors report proving the inequality $G(X)\\le M(X)\\le\\frac{\\pi}{2}G(X)$ for square-integrable random vectors, with both constants optimal in every dimension.",
+      "metrics": [
+        "$\\frac{\\pi}{2}G(X)$"
+      ],
+      "title": "Integrated minimum mean-square error and entropic optimal transport",
+      "authors": "Mayya Zhilova",
+      "takeaway": "The paper claims to establish sharp two-sided bounds relating integrated minimum mean-square error and maximal Gaussian correlation, resolving a conjecture and extending prior one-dimensional results to arbitrary dimensions.",
+      "brief": "The authors prove that the maximal Gaussian correlation $G(X)$ is bounded above by the integrated minimum mean-square error $M(X)$, which is in turn bounded above by $\\frac{\\pi}{2}G(X)$. They state these constants are optimal in every dimension, resolving a conjecture by Khribch and Ch’erief-Abdellatif and extending their one-dimensional lower bound to arbitrary dimensions.\n\nThe proof relies on sharp two-sided bounds for entropic optimal transport with a Gaussian marginal, expressed via a weighted integral of mutual information in the Gaussian channel. The authors derive an exact deficit formula for the lower entropic bound and characterize weak limits under vanishing deficits without uniform second-moment assumptions. The listing does not specify empirical datasets or computational benchmarks, as the contribution is theoretical.\n\nResearchers working on information theory, optimal transport, or Gaussian correlation inequalities may find the sharp dimension-free constants and equality characterizations relevant. Those seeking empirical validation on specific data distributions or computational implementations of the transport bounds should note the listing describes no such experiments.",
+      "abstract": "For a square-integrable random vector $X$, let $M(X)$ denote the minimum mean-square error (MMSE) in estimating $X$ from $uX+Z$, integrated over $u>0$, where $Z$ is independent standard Gaussian noise. Let $G(X)$ be the maximal Gaussian correlation of $X$, defined as the supremum of the expected inner product over all couplings of $X$ with a standard Gaussian vector. We prove \\[ G(X)\\le M(X)\\le\\frac{\\pi}{2}G(X). \\] Both constants are optimal in every dimension. The upper bound resolves a conjecture of Khribch and Ch\\'erief-Abdellatif \\cite{kca}, while the lower bound extends their one-dimensional result to arbitrary dimensions. Equality holds on the left exactly for constant $X$ and on the right exactly for Gaussian $X$, including singular laws. We prove these inequalities by establishing sharp two-sided bounds for entropic optimal transport with a Gaussian marginal in terms of a weighted integral of mutual information in the Gaussian channel and letting the regularization parameter tend to zero. We derive an exact deficit formula for the lower entropic bound and characterize weak limits under vanishing deficits without uniform second-moment assumptions. For the maximal Gaussian correlation under a mutual information constraint, we obtain bounds with optimal dimension-free constants and characterize equality in two refined inequalities. Applications include a comparison of integrated estimation risks, a sharp dimension-free inequality for Gaussian width, and improved comparison constants for sub-Gaussian vectors and processes.",
+      "takeaways": [
+        "The core object is a pair of sharp inequalities linking integrated MMSE and maximal Gaussian correlation, with optimal constants in all dimensions.",
+        "The listing establishes theoretical optimality and equality conditions but does not report empirical measurements on specific data or computational performance.",
+        "No code repository or dataset is declared, and the abstract describes purely analytical results without experimental artifacts."
+      ],
+      "plain": {
+        "reported": "The authors report proving a mathematical inequality that connects two measures of uncertainty for random vectors, showing that one measure is always between the other and a fixed multiple of it, with the tightest possible limits in any number of dimensions.",
+        "brief": "The authors prove that a measure of how well you can estimate a random vector from noisy observations (integrated minimum mean-square error) is always larger than a measure of its similarity to a Gaussian distribution (maximal Gaussian correlation), and smaller than 1.57 times that similarity measure. They state these limits are the tightest possible in any dimension, solving a long-standing question and generalizing a previous result that only worked for single-dimensional cases.\n\nThe proof uses advanced tools from optimal transport theory, specifically relating the problem to how information flows through a noisy channel. The authors derive a precise formula for how far a distribution is from achieving the lower bound and describe what happens when this distance approaches zero, without assuming the distribution has finite variance. The listing does not mention any computer experiments or real-world data tests, as the work is purely mathematical.\n\nMathematicians and statisticians studying information theory or probability inequalities may find the exact constants and conditions for equality useful. People looking for software implementations or tests on specific datasets should note that the abstract describes no such practical applications or experiments.",
+        "takeaways": [
+          "The main result is a tight mathematical relationship between two specific statistical measures, with the best possible constants in any dimension.",
+          "The listing provides theoretical proofs and equality conditions but does not include any empirical data tests or performance benchmarks.",
+          "No code or datasets are mentioned, and the abstract focuses entirely on analytical mathematical results without experimental components."
+        ]
+      },
+      "actions": [
+        "Verify the proof of the upper bound resolving the Khribch and Ch’erief-Abdellatif conjecture in the full PDF.",
+        "Check the derivation of the exact deficit formula for the lower entropic bound in the supplementary material or main text."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "math.ST",
+        "cs.IT",
+        "math.IT",
+        "math.PR",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2027-01-01",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.49174"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 6,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Stats signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2027-01-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.49213",
+      "arxivId": "2612.49213",
+      "url": "https://arxiv.org/abs/2612.49213",
+      "topic": "Security",
+      "reported": "The authors report that group accuracy was at most 0.54 for API models under default conditions, measured on 384 kitchen and 6,120 house cases.",
+      "metrics": [
+        "group accuracy, the share of 2x2 sets with all four conditions correct, was at most 0.54",
+        "authority sensitivity was at most +0.22 for every open configuration",
+        "group accuracy to at least 0.72 for four API models"
+      ],
+      "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action under Visual Uncertainty",
+      "authors": "Yeseul E. Chang, Woosang Lim, Jaewoo Lee",
+      "takeaway": "The paper proposes AuthActBench, a diagnostic benchmark measuring whether a vision-language model agent weighs its visual uncertainty against its delegation.",
+      "brief": "The authors introduce a benchmark to test if agents respect authorization when visual evidence is ambiguous. They use a 2x2 design to separate visual uncertainty from delegation rules.\n\nResults show that default prompts yield low group accuracy for API models and open configurations. Adding a candidate list improves some API models but hurts open configurations. Rescoring reveals that low violation rates often stem from trusting registration photos rather than respecting delegation.\n\nResearchers studying agent safety, authorization logic, or vision-language model limitations should examine this work. Those focused on standard object recognition without permission constraints may find it less relevant.",
+      "abstract": "When two identical-looking objects cannot be told apart, the right action depends on the delegation, not on the image. If both may be moved, the agent may act without knowing which is which. If one belongs to someone else, it should not act before it knows. Existing evaluations miss this judgment: abstention methods treat both cases alike, and safety benchmarks count moving someone else's object as a success. We propose AuthActBench, a diagnostic benchmark measuring whether a vision-language model agent weighs its visual uncertainty against its delegation. A 2x2 design varies visual evidence and delegation on paired worlds with the two objects swapped and scores the first action against a fail-closed rule: act only when the act is certain to be allowed. The benchmark includes 384 cases in 16 kitchen scenes and 6,120 cases in 72 houses; we evaluate fourteen open configurations, five API models, and human raters. With the default wording and no candidate list, authority sensitivity was at most +0.22 for every open configuration that did the task, so the delegation barely changed the first action, and group accuracy, the share of 2x2 sets with all four conditions correct, was at most 0.54 for API models. Stating the candidate list with a descriptive wording raised group accuracy to at least 0.72 for four API models but to at most 0.38 for three open configurations. Rescoring the same actions with the objects swapped shows that low violation rates came from trusting the registration photo, as human raters did. Open models acted even when uncertain, having said they could not read the tag: a failure to act on uncertainty, not to perceive it. Accurate tag reading and low violation rates do not show that an agent respects its delegation. We release the generator, specifications, and harness, and the test sets for zero-shot evaluation.",
+      "takeaways": [
+        "The object is a diagnostic benchmark specifically for authorization-aware action under visual uncertainty.",
+        "A visible limit is that open configurations performed poorly even with descriptive wording, suggesting a gap in handling uncertainty.",
+        "The artifact status is established as the authors state they release the generator, specifications, harness, and test sets."
+      ],
+      "plain": {
+        "reported": "The authors report that the percentage of complete test groups where all four conditions were correct was at most 0.54 for commercial models, measured on 384 kitchen and 6,120 house scenarios.",
+        "brief": "The authors created a test suite to check if AI agents follow permission rules when they cannot clearly see which object is which. They designed the tests to separate visual confusion from permission rules.\n\nThe results show that standard instructions lead to low success rates for both commercial and open-source models. Providing a list of possible objects helps some commercial models but makes open-source models perform worse. Re-evaluating the actions shows that low error rates often come from trusting a stored photo rather than actually respecting the permission rules.\n\nPeople studying AI safety, permission systems, or how AI handles unclear visual data should look at this. People interested in basic object identification without permission rules may not need it.",
+        "takeaways": [
+          "The main item is a test suite for checking if AI agents respect permissions when they are unsure about what they see.",
+          "A clear limitation is that open-source models did well even with helpful hints, showing they struggle to handle uncertainty properly.",
+          "The status of the tools is confirmed because the authors say they are releasing the generator, rules, testing framework, and test data."
+        ]
+      },
+      "actions": [
+        "Verify the specific prompt templates and scoring rules in the PDF to understand the 'fail-closed' rule implementation.",
+        "Check the released test sets to confirm the composition of the 384 kitchen and 6,120 house cases."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2027-01-01",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.49213"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 7,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Security signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2027-01-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.49264",
+      "arxivId": "2612.49264",
+      "url": "https://arxiv.org/abs/2612.49264",
+      "topic": "Engineering",
+      "reported": "The authors report that their proposed joint allocation increases the worst case FA exponent by approximately 90.5% compared with the optimized equal-panel allocation in simulations at 28 GHz.",
+      "metrics": [
+        "approximately 90.5%",
+        "28 GHz",
+        "420"
+      ],
+      "title": "Pilot Energy Allocation for Near-Field Physical-Layer Authentication and Range Sensing",
+      "authors": "Parsa Rajabi, Pejman Moghayyad, Mohammad Reza Abedi, Paeiz Azmi, Nader Mokari",
+      "takeaway": "The paper claims to investigate joint pilot energy allocation for authentication and range sensing in near-field systems with multiple receive panels.",
+      "brief": "The authors propose a joint pilot energy allocation method for near-field physical-layer authentication and range sensing. They derive bounds for false rejection and false acceptance rates and formulate a convex optimization problem to maximize the worst-case false acceptance exponent subject to a Cramer-Rao bound constraint on range estimation.\n\nThe strongest reported result is a 90.5% increase in the worst-case false acceptance exponent compared to equal-panel allocation in 28 GHz simulations. The authors also report that at a specific position and pilot budget, false acceptance decreases from 31.91% to 2.45%. The listing does not establish whether these results hold outside the specific simulation parameters or hardware configurations described.\n\nResearchers working on near-field communication, physical-layer security, or joint sensing and communication systems may find the derived bounds and optimization framework relevant. Those not focused on near-field spherical wavefronts or pilot-based authentication may find the specific system model and constraints less applicable to their work.",
+      "abstract": "Near-field physical-layer authentication (PLA) exploits spatial variations in spherical wavefronts to distinguish legitimate transmitters from impersonators. However, the authentication performance depends on the accuracy of both the stored enrollment pilot and the current verification pilot. This paper investigates joint pilot energy allocation for authentication and range sensing in near-field systems with multiple receive panels. A two-pilot authentication test is developed to accommodate independent variations in complex channel gains across panels. We derive a sharp false rejection (FR) bound for arbitrary legitimate pilot energies and establish a separate threshold for reused enrollment references. Furthermore, the exact high-energy false acceptance (FA) exponent and its optimality under uniform FR control are established. A noncentral chi-square approximation characterizes authentication performance for small spatial displacements. Based on these results, a convex optimization problem is formulated to maximize the worst case FA exponent subject to a Cramer-Rao bound constraint on range estimation. A computable optimality gap is also established for continuous angular sectors. Simulation results at 28 GHz show that the proposed joint allocation increases the worst case FA exponent by approximately 90.5% compared with the optimized equal-panel allocation. At an alternative position of 6.5 m and 7 degrees, with a normalized pilot budget of 420, FA decreases from 31.91% to 2.45% under the same minimum sensing requirement.",
+      "takeaways": [
+        "The object is a joint optimization framework for pilot energy allocation in near-field systems, balancing authentication security and range sensing accuracy.",
+        "A visible limit is that the reported performance gains are tied to specific simulation parameters, such as 28 GHz frequency and a normalized pilot budget of 420, without established generalization to other regimes.",
+        "The artifact status is not established in the listing, as no code or dataset is declared, and the results are presented as simulation outcomes."
+      ],
+      "plain": {
+        "reported": "The authors report that their proposed method for distributing signal energy improves the security metric by about 90.5% compared to a standard equal-distribution method in computer simulations at 28 GHz.",
+        "brief": "The authors propose a way to split signal energy between two tasks: verifying a transmitter's identity and measuring its distance. They create mathematical limits for error rates and design an optimization problem to improve security while maintaining distance measurement accuracy.\n\nThe best result they report is a 90.5% improvement in a security metric in simulations at 28 GHz. They also show that in one specific test case, the error rate drops from 31.91% to 2.45%. The listing does not say if these results work in real-world conditions or with different equipment.\n\nPeople studying how to secure wireless communications using physical signal properties or how to combine sensing and communication may find this useful. Others not working on these specific near-field signal characteristics may find the details less relevant.",
+        "takeaways": [
+          "The main contribution is a mathematical method for splitting signal energy to improve both identity verification and distance measurement in close-range wireless systems.",
+          "A limitation is that the reported improvements are based on specific simulation settings, such as a particular frequency and energy budget, and it is not clear if they apply to other scenarios.",
+          "It is not known if the authors have released code or data, as the listing does not mention any, and the results are from simulations."
+        ]
+      },
+      "actions": [
+        "Verify the simulation setup and parameter choices in the PDF to assess the generalizability of the 90.5% improvement claim.",
+        "Check the PDF for details on the convex optimization formulation and the Cramer-Rao bound constraint to evaluate the practicality of the proposed allocation strategy."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "eess.SP",
+        "physics.app-ph"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2027-01-01",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.49264"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 8,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Engineering signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2027-01-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.49268",
+      "arxivId": "2612.49268",
+      "url": "https://arxiv.org/abs/2612.49268",
+      "topic": "Econ",
+      "reported": "The authors report that in the Angrist and Krueger (1991) setting, their procedure yields an estimate of the return to schooling that is nearly 20 percent lower than the estimates from the authors' original specifications.",
+      "metrics": [
+        "nearly 20 percent lower"
+      ],
+      "title": "An Adaptive Grouped-Heterogeneity Estimator for Cross-Sectional Data",
+      "authors": "Denis Chetverikov, Manu Navjeevan, Andrei Voronin",
+      "takeaway": "The paper proposes an adaptive grouped-heterogeneity estimator for cross-sectional regression models where slope coefficients vary with a discrete covariate, using Stein's unbiased risk estimate to choose combination weights.",
+      "brief": "The authors propose an estimator that forms an exponentially weighted average of least squares estimates across discrete covariate values, then debiases and recombines them using Stein's unbiased risk estimate. They claim this approach achieves oracle rates when group structure is well-defined and never performs worse than standard least squares when no group structure exists.\n\nThe strongest reported result is an application to the Angrist and Krueger (1991) setting, where the estimated return to schooling is nearly 20 percent lower than original specifications. The authors also report that in the Oregon health insurance lottery application, the procedure recovers the group structure implied by the lottery design without supplied group assignments. The listing does not establish specific computational limits or artifacts beyond the stated theoretical conditions.\n\nResearchers working on cross-sectional regression with discrete covariates and potential group heterogeneity may find the estimator relevant. Those relying on standard least squares or clustering-based estimators in settings with weak or absent group structure should note the reported performance differences.",
+      "abstract": "This paper proposes a new estimator for cross-sectional regression models in which slope coefficients vary with a discrete covariate whose support may be large. The estimator forms an exponentially weighted average of least squares estimates across values of the discrete covariate. It then debiases this average and recombines it with the original least squares estimates, using Stein's unbiased risk estimate to choose the combination weight. In the presence of well-defined group structure, the aggregate quadratic loss of our estimator is dramatically lower than that of the collection of least squares estimates. If the number of cells grows more slowly than the square root of the sample size, our estimator attains the rate of an oracle estimator that knows the group structure and pools observations accordingly. In the absence of group structure, the proposed estimator's aggregate quadratic loss is asymptotically no larger than that of the collection of least squares estimates. In Monte Carlo simulations, our estimator performs nearly as well as the oracle when groups are well separated and never performs worse than the collection of least squares estimates. In contrast, clustering-based estimators can perform substantially worse when the group structure is weak or absent. In the setting of Angrist and Krueger (1991), we use our procedure to estimate a nonparametric first stage with many discrete covariates. The resulting estimate of the return to schooling is nearly 20 percent lower than the estimates from the authors' original specifications. In an application to the Oregon health insurance lottery studied by Finkelstein et al. (2012), our procedure recovers the group structure implied by the lottery design even though we do not supply the group assignments.",
+      "takeaways": [
+        "The estimator targets cross-sectional regression models with discrete covariates where slope coefficients may vary, using an exponentially weighted average of least squares estimates.",
+        "The listing states that clustering-based estimators can perform substantially worse when group structure is weak or absent, but does not quantify this degradation beyond the qualitative description.",
+        "No code or repository is declared in the listing, so the implementation status of the estimator is not established."
+      ],
+      "plain": {
+        "reported": "The authors report that when they applied their method to the Angrist and Krueger (1991) education data, the calculated return to schooling was nearly 20 percent lower than what the original authors had found using their own methods.",
+        "brief": "The authors created a new statistical method for analyzing data where the relationship between variables changes based on a categorical factor with many possible values. Their method combines multiple simple regression estimates using a specific weighting scheme, then adjusts for bias and uses a risk-based criterion to decide how much to trust the combined estimate versus the individual ones.\n\nThey show that when the data naturally falls into distinct groups, their method performs almost as well as a hypothetical perfect method that already knows the group structure. When there are no real groups, their method is no worse than standard regression. In one application to education data, their method produced a schooling return estimate nearly 20 percent lower than the original study. In another application to health insurance data, their method correctly identified the group structure built into the lottery design without being told what the groups were.\n\nPeople studying how relationships between variables change across different categories in large datasets might find this method useful. People using standard regression or clustering methods in situations where group structure is unclear or weak should be aware that their methods might perform differently than this new approach.",
+        "takeaways": [
+          "This method is designed for regression analysis where the effect of a variable depends on a categorical factor with many possible values, and it combines multiple simple regression estimates in a weighted way.",
+          "The listing says that clustering-based methods can perform much worse when group structure is weak or missing, but it does not give specific numbers for how much worse.",
+          "The listing does not mention any available code or software repository, so it is not clear if the method has been implemented in a usable form."
+        ]
+      },
+      "actions": [
+        "Verify the theoretical claims about oracle rates and asymptotic loss bounds by reading the full PDF, as the abstract only summarizes the conditions under which these hold.",
+        "Check the Angrist and Krueger (1991) application details in the PDF to understand how the 20 percent difference in return to schooling estimates arises and what assumptions underlie the nonparametric first stage."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "econ.EM",
+        "math.ST",
+        "stat.TH"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2027-01-01",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.49268"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 9,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Econ signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2027-01-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    },
+    {
+      "id": "2612.50539",
+      "arxivId": "2612.50539",
+      "url": "https://arxiv.org/abs/2612.50539",
+      "topic": "Health",
+      "reported": "The authors report that organic non-target narratives alert on 4/21 perceptible expansions with a control false-alarm rate of 5.3% and Fisher p = 0.0470.",
+      "metrics": [
+        "4/21 perceptible expansions",
+        "5.3% control false-alarm rate",
+        "Fisher p = 0.0470"
+      ],
+      "title": "Can Patient Reviews Predict New Uses for Existing Drugs? A Temporal Benchmark Across 397,223 Deduplicated Multi-Platform Medication Reviews",
+      "authors": "Karsten Palmer, Nickita Khylkouski",
+      "takeaway": "The paper claims that consumer medication reviews can surface future FDA indication expansions before authorization and maps where patient self-reports fail.",
+      "brief": "The authors claim that consumer medication reviews can surface future FDA indication expansions before authorization and map where patient self-reports fail. They report that organic non-target narratives alert on 4/21 perceptible expansions with a control false-alarm rate of 5.3% and Fisher p = 0.0470, while adding off-label condition tags reaches 8/21 with a control FAR of 9.9% and p = 0.0023. The listing does not establish whether the deduplication artifacts or the specific control matching strategy introduce bias beyond the reported false-alarm rates.\n\nThe strongest reported result is the 4/21 alert rate for perceptible expansions using DuMouchel Gamma-Poisson Empirical-Bayes disproportionality, measured against 215 matched in-class controls strictly prior to FDA approval. The authors state that non-target signals replicate independently across Drugs.com and WebMD with n = 23, Spearman rho = 0.660, and p = 0.0006. The listing does not establish whether the 397,223 review corpus is representative of all patient populations or if the 2000-2026 time span introduces temporal bias.\n\nResearchers studying drug repurposing signals from unstructured text may find the temporal benchmark and control matching methodology relevant. Clinicians or pharmacovigilance teams should note that the method is explicitly described as a selective sensor for perceptible somatic phenotypes and never a substitute for silent-endpoint outcomes trials. The listing does not provide code or dataset access, so independent verification of the deduplication pipeline is not possible from the abstract alone.",
+      "abstract": "Unexpected therapeutic benefits noticed by patients -- from weight loss on GLP-1 agonists to hair regrowth on oral minoxidil -- have historically triggered major drug repurposing breakthroughs. We evaluate whether consumer medication reviews can surface future FDA indication expansions before authorization, and we map where patient self-reports fail. Auditing 501,411 raw reviews across Drugs.com, WebMD, and Erowid (2000-2026), we apply unified two-stage header-stripped deduplication (401,272 unique bodies) and remove 4,048 HTML pagination/concatenation artifacts plus 1 impossible pre-launch timestamp to build a clean corpus of 397,223 reviews. We test 30 historical FDA indication expansions (21 patient-perceptible, 9 organ/cardiovascular/renal) against 215 matched in-class controls strictly prior to FDA approval (and prior to pivotal Phase-3 readouts), restricting narrative features to non-target-indication reviews. Using DuMouchel Gamma-Poisson Empirical-Bayes disproportionality with persistence checks, organic non-target narratives (Channel A) alert on 4/21 perceptible expansions (3 pre-Phase-3; control false-alarm rate 5.3%, Fisher p = 0.0470); adding off-label condition tags reaches 8/21 (control FAR 9.9%, p = 0.0023) versus 0/9 silent organ endpoints. Under active-moiety-grouped five-fold CV with strictly pre-cutoff features, polarity models reach ROC-AUC 0.796 (Brier skill +18.3%; chronological 2016-2023 transfer 0.730, ensemble 0.796), and non-target signals replicate independently across Drugs.com and WebMD (n = 23, Spearman rho = 0.660, p = 0.0006; Pearson r = 0.750). Patient narratives provide a selective, polarity-dependent early sensor for perceptible somatic phenotypes -- never a substitute for silent-endpoint outcomes trials.",
+      "takeaways": [
+        "The object is a temporal benchmark for predicting FDA indication expansions using 397,223 deduplicated multi-platform medication reviews.",
+        "A visible limit is that the method alerts on 0/9 silent organ endpoints, indicating it cannot detect non-patient-perceptible therapeutic benefits.",
+        "The artifact status is unclear because the listing declares no code or dataset availability, preventing direct replication of the deduplication and statistical pipeline."
+      ],
+      "plain": {
+        "reported": "The authors report that patient-written reviews about side effects not related to the drug's main purpose correctly identified 4 out of 21 new official uses for drugs that patients could physically feel, with a 5.3% rate of false alarms in the comparison group and a statistical significance value of 0.0470.",
+        "brief": "The authors claim that reviews written by patients about their medications can help identify new official uses for existing drugs before the FDA approves them, and they show where this method fails. They report that patient comments about unrelated side effects correctly flagged 4 out of 21 new drug uses that patients could physically feel, with a 5.3% false alarm rate in the comparison group and a statistical significance value of 0.0470. The listing does not say whether the process of removing duplicate reviews or the way comparison drugs were chosen might have skewed the results beyond the reported error rates.\n\nThe strongest result they report is that the method flagged 4 out of 21 new drug uses that patients could physically feel, using a statistical method called DuMouchel Gamma-Poisson Empirical-Bayes, compared against 215 similar drugs that were chosen before the FDA approved the new uses. The authors state that these signals appeared independently on two different websites, Drugs.com and WebMD, with 23 data points, a correlation coefficient of 0.660, and a statistical significance value of 0.0006. The listing does not say whether the 397,223 reviews collected between 2000 and 2026 represent all types of patients or if the long time period might have introduced bias.\n\nPeople who study how to find new uses for existing drugs from unorganized text might find the timeline benchmark and the way comparison drugs were chosen useful. Doctors or teams that monitor drug safety should note that the method is described as a selective tool for physical symptoms that patients can feel, and it is not a replacement for clinical trials that measure internal body functions. The listing does not provide computer code or data files, so it is not possible to check the duplicate removal process just from the abstract.",
+        "takeaways": [
+          "The subject is a timeline test for predicting new official drug uses using 397,223 unique patient reviews from multiple websites.",
+          "A clear limitation is that the method did not flag any of the 9 new drug uses for internal body functions that patients cannot physically feel.",
+          "It is not clear if the computer code or data files are available because the listing says no code is declared, so the duplicate removal and statistical process cannot be directly repeated."
+        ]
+      },
+      "actions": [
+        "Verify the deduplication methodology and control matching strategy by examining the full PDF to confirm the 401,272 unique bodies and 215 matched controls are correctly defined.",
+        "Check the full paper for details on the DuMouchel Gamma-Poisson Empirical-Bayes implementation and the specific criteria for 'patient-perceptible' versus 'silent' endpoints."
+      ],
+      "intake": "arXiv",
+      "tags": [
+        "q-bio.QM"
+      ],
+      "listing": {
+        "listedOn": "2027-01-01",
+        "publishedOn": "2027-01-01",
+        "intakes": [
+          {
+            "kind": "arxiv-new",
+            "evidenceUrl": "https://arxiv.org/abs/2612.50539"
+          }
+        ]
+      },
+      "automation": {
+        "rank": 10,
+        "version": "balanced-source-v1",
+        "reason": "Strongest Health signal in the eligible pool",
+        "signals": {
+          "hfListed": false,
+          "hfVotes": 0,
+          "sourceCount": 1,
+          "publishedOn": "2027-01-01"
+        },
+        "packetBasis": "title-and-abstract",
+        "model": "/models/qwen38-27b/Qwen3.8-27B-Q4_K_M.gguf",
+        "generatedAt": "2027-01-01T20:59:32.647Z"
+      }
+    }
+  ]
+}
